@@ -36,5 +36,5 @@ Two distinct reviewers record their checks before this dossier counts toward the
 
 | Reviewer | Date | Revision | Records checked and discrepancies |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author self-review | 2026-12-06 | [bcd14591](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/bcd14591edecca7b0f9480cfc2ead77931000d5d) | Repeated all six requests in [sources.tsv](sources.tsv). The downloaded records matched the saved evidence for the checks performed. Verified three RefSeq mappings, two model sequences and confidence values, family, RNA and network records. |
 | | | | |

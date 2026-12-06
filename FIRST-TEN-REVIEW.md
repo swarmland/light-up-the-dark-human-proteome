@@ -5,7 +5,7 @@ Each row links the dossier in this checkout and the individual revision it came 
 | Dossier | Source revision | Dossier tree |
 | --- | --- | --- |
 | [FAM83H](dossiers/FAM83H/README.md) | [cb070b4528](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/cb070b4528c874a31a1301b6bb46250f95952128) | `dea34cb304517e8de9123544a8fe3e722a36893c` |
-| [KPLCE](dossiers/KPLCE/README.md) | [4d89ca03ca](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/4d89ca03cadfd264eb08249ed4681acc7a62ee93) | `0c35e259c68c3cdafad4f8b0abc3b901c40180cb` |
+| [KPLCE](dossiers/KPLCE/README.md) | [52e7437a8c](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/52e7437a8c612fc042d834152919ea85f4a4835e) | `23a44b1db3623c5f3aa501973343321e4f7a0e17` |
 | [KRTAP20-2](dossiers/KRTAP20-2/README.md) | [e893d03661](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/e893d036619ac4d6eb031b1bd72f1c0dadec7f8e) | `ccc763fa2f5aeb582aa38ebe713d89b4ed4136d4` |
 | [LGSN](dossiers/LGSN/README.md) | [acd611a40f](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/acd611a40f9d80fa791adb9f00d47ec0a83920da) | `b619c238e5909529e87ef594fb90196e09e4dbd8` |
 | [LRMDA](dossiers/LRMDA/README.md) | [e2fcd38d4f](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/e2fcd38d4f0a8b70f04dc883d4eca2f4531102bf) | `8338ab262dd7122045bf7119789a7d7129e6550d` |

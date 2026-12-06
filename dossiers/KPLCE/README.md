@@ -4,6 +4,8 @@
 
 **Identity.** KPLCE, C1orf68, LEP7 and XP32 refer to human UniProt Q5T750, entry version 133, sequence version 1. All 250 residues match RefSeq NP_001019850.1 and the AlphaFold sequence. UniProt flags an older translation, AAB83961.1, for a frameshift. [Canonical record](https://www.uniprot.org/uniprotkb/Q5T750/entry) · [RefSeq comparison sequence](evidence/refseq.fa)
 
+**Historical XP32 sequence.** NCBI labels AAB83961.1 as a partial human protein. Its first 104 residues match canonical KPLCE residues 131–234 exactly and occur only once in the reference. The sequences first differ at historical Lys105 and canonical Arg235. The historical record ends with KSRSPALL at 105–112, while canonical residues 235–250 read RSRGPACCDHEDDCCC. UniProt annotates the historical translation with a frameshift caution. The protein comparison maps the overlap but does not locate a nucleotide-level change. [Historical translation](evidence/historical.fa) · [UniProt caution](evidence/identity.json) · [Current RefSeq](evidence/refseq.fa)
+
 | Evidence | Observation | Interpretation |
 | --- | --- | --- |
 | Expression in human biopsies | Table 1 reports mean C1orf68 RNA expression of 385.8 FPKM across three skin samples. The highest mean in other sampled tissues was 0.1 FPKM. | This establishes skin enrichment in the sampled panel. Table 1 classifies cellular location by prediction. It provides no protein-localization assay for XP32. [Edqvist et al., Table 1](https://doi.org/10.1369/0022155414562646) |
@@ -14,7 +16,7 @@
 
 ## Reproduce the records
 
-Snapshots were retrieved on 2026-12-06 UTC. From this directory, fetch all six [source requests](sources.tsv) into a fresh directory and check the records.
+Snapshots were retrieved on 2026-12-06 UTC. From this directory, fetch all seven [source requests](sources.tsv) into a fresh directory and check the records.
 
 ```sh
 out=$(mktemp -d)

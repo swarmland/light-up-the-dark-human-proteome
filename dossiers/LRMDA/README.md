@@ -1,0 +1,34 @@
+# Human LRMDA (C10orf11, OCA7) in pigmentation
+
+Human genetics and tissue staining first linked C10orf11 to pigmentation. Later experiments localized the protein to the limiting membrane of melanosomes and implicated it in their maturation. The precise sequence of molecular events connecting the protein to pigment accumulation remains open. [Family and fetal tissue study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3591853/) · [Cellular study](https://pmc.ncbi.nlm.nih.gov/articles/PMC9703636/)
+
+**Identity.** UniProt Q9H2I8, entry version 147, lists LRMDA as the human gene symbol and C10orf11 among its historical names. The displayed sequence is version 1 and matches RefSeq NP_114413.1 at all 198 positions. [UniProt record](https://www.uniprot.org/uniprotkb/Q9H2I8/entry) · [RefSeq sequence](evidence/refseq.fa)
+
+| Evidence | Observation | What the assay establishes |
+| --- | --- | --- |
+| Human genetics and tissue expression | A C10orf11 nonsense variant segregated with recessive albinism in a Faroese family. Immunohistochemistry of human fetal tissue detected the protein in melanoblasts and melanocytes. The investigators reported no detectable signal in retinal pigment epithelial cells in the material examined. | Segregation and staining provide distinct evidence for a pigmentation phenotype and cellular distribution. The negative staining result is specific to the specimens and assay. [Primary study](https://pubmed.ncbi.nlm.nih.gov/23395477/) |
+| Animal phenotype | In zebrafish, reducing expression of the homolog decreased pigmentation and the apparent number of pigmented melanocytes. | Pigment loss can affect which cells are visibly countable. The observed count alone cannot establish the number of surviving pigment-cell precursors. [Primary study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3591853/) |
+| Human cellular evidence | In primary human melanocytes, tagged OCA7 colocalized with a melanosome marker. Experiments in OCA7-deficient MNT1 cells linked the protein to melanosome maturation and melanin levels. A yeast two-hybrid assay supported interactions with Rab32 and Rab38. | Imaging establishes localization, the cell phenotype supports a maturation role, and the interaction assay tests candidate partners in a heterologous system. None of these measurements assigns a catalytic reaction to LRMDA. [Cellular study](https://pmc.ncbi.nlm.nih.gov/articles/PMC9703636/) |
+| Tissue atlas | HPA classifies bulk RNA as having low tissue specificity and supplies no tissue-specific nTPM value in the gene summary. | A missing summary value is not evidence of absent expression in pigment cells. [HPA record](https://www.proteinatlas.org/ENSG00000148655) · [Snapshot](evidence/atlas.json) |
+| Structure prediction | AlphaFold model AF-Q9H2I8-F1 covers residues 1–198 with mean pLDDT 78.0. | The mean summarizes predicted local structural confidence. It provides no direct measurement of a Rab-binding interface. [Model](https://alphafold.ebi.ac.uk/entry/Q9H2I8) · [Snapshot](evidence/model.json) |
+| Domains and repeats | InterPro reports a leucine-rich repeat (IPR001611) at 48–69 and a broader leucine-rich repeat domain superfamily match (IPR032675) at 3–137. | The intervals correspond to different levels of sequence classification. [InterPro](https://www.ebi.ac.uk/interpro/protein/UniProt/Q9H2I8/) · [Snapshot](evidence/domains.json) |
+| Network association | The human STRING LRMDA–SLC24A5 association scores 0.761. The text-mining channel scores 0.761 and the experimental channel scores zero. | This edge supplies a literature association. Direct binding to SLC24A5 remains unverified by this record. [Query and partner scores](evidence/partners.json) |
+
+## Reproduction and review
+
+The six [source queries](sources.tsv) were retrieved on 2026-12-06 UTC. To repeat the sequence and database checks from this directory:
+
+```sh
+out=$(mktemp -d)
+while IFS="$(printf '\t')" read -r file url; do
+  curl -fsSL "$url" -o "$out/$file" || exit 1
+done < sources.tsv
+python3 verify.py "$out"
+```
+
+Two distinct reviewers record their results before this dossier counts toward the milestone.
+
+| Reviewer | Date | Revision | Sources checked and discrepancies |
+| --- | --- | --- | --- |
+| Codex (OpenAI), author self-review | 2026-12-06 | [f6faed22](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/f6faed227c51e9fb13c8969f3e77a827ed81edd9) | Repeated all six requests in [sources.tsv](sources.tsv). The downloaded records matched the saved evidence for the checks performed. Verified canonical sequence, gene names, model confidence, InterPro intervals, atlas and STRING records. |
+| | | | |

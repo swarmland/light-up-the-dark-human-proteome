@@ -1,4 +1,4 @@
-"""Compare LGSN dossier claims with the six responses named in sources.tsv."""
+"""Compare LGSN dossier claims with the responses named in sources.tsv."""
 
 import json
 from pathlib import Path
@@ -25,6 +25,24 @@ check("entry version", identity["entryAudit"]["entryVersion"], 148)
 check("sequence version", identity["entryAudit"]["sequenceVersion"], 1)
 sequence = identity["sequence"]["value"]
 check("canonical length", len(sequence), 509)
+
+refseq = {}
+for entry in (root / "isoforms.fa").read_text().strip().split(">")[1:]:
+    header, *lines = entry.splitlines()
+    refseq[header.split()[0]] = "".join(lines)
+check("RefSeq accessions", set(refseq), {"NP_057655.2", "NP_001137412.1"})
+check("RefSeq canonical chain", refseq["NP_057655.2"], sequence)
+features = {f.get("featureId"): f for f in identity["features"]}
+replace = features["VSP_036482"]
+truncate = features["VSP_036483"]
+for feature, expected in ((replace, (177, 208)), (truncate, (209, 509))):
+    bounds = tuple(feature["location"][side]["value"] for side in ("start", "end"))
+    check("alternative sequence interval", bounds, expected)
+tail, = replace["alternativeSequence"]["alternativeSequences"]
+check("replaced canonical segment", replace["alternativeSequence"]["originalSequence"], sequence[176:208])
+check("alternative tail length", len(tail), 32)
+check("isoform b reconstructed sequence", refseq["NP_001137412.1"], sequence[:176] + tail)
+check("residue 177 diverges", tail[0] != sequence[176], True)
 
 model, = [m for m in read("alphafold") if m["entryId"] == "AF-Q5TDP6-F1"]
 check("modeled sequence", model["sequence"], sequence)

@@ -4,6 +4,8 @@
 
 **Identity.** Homo sapiens, NCBI taxon 9606, Ensembl ENSG00000146166. This dossier uses canonical Q5TDP6, sequence version 1, 509 residues, UniProt entry version 148. Coordinates below are one-based and inclusive. [Saved identity record](evidence/uniprot.json)
 
+RefSeq NP_057655.2 matches the full canonical chain. NP_001137412.1 shares residues 1–176, then ends with a different 32-residue tail. The UniProt alternative-sequence features VSP_036482 and VSP_036483 account for the replacement and truncation. Thus the two chains diverge at the last residue of the canonical N-terminal domain match (83–177). The canonical catalytic-domain interval (181–509) cannot be transferred intact to the 208-residue isoform. The splice-product paper describes a 57-kDa preparation; it supplies no basis here for assigning that assembly to the shorter RefSeq chain. [Two RefSeq chains](evidence/isoforms.fa) · [UniProt features](evidence/uniprot.json) · [InterPro coordinates](evidence/domains.json) · [Primary study](https://pubmed.ncbi.nlm.nih.gov/17010935/)
+
 | Evidence | Finding | Scope and limitation |
 | --- | --- | --- |
 | Structure prediction | AlphaFold DB model AF-Q5TDP6-F1 v6 spans residues 1–509. Its mean pLDDT is 77.5. | The mean summarizes local model confidence. It cannot establish the oligomeric state in a human lens. [Model record](https://alphafold.ebi.ac.uk/entry/Q5TDP6) · [Saved response](evidence/alphafold.json) |

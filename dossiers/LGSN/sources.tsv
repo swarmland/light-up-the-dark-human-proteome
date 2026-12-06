@@ -4,3 +4,4 @@ domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q
 interactions.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000359691&species=9606&limit=5&required_score=400
 atlas.json	https://www.proteinatlas.org/ENSG00000146166.json
 lens-studies.xml	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=12107413,17010935&retmode=xml
+isoforms.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_057655.2,NP_001137412.1&rettype=fasta&retmode=text

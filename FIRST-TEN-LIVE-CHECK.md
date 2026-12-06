@@ -1,5 +1,9 @@
 # First-ten source repeatability check
 
+At the [updated first-ten revision](https://github.com/swarmland/light-up-the-dark-human-proteome/tree/5c34161b948190327ec55196523da0b58ba32a6b), all ten verifiers passed on 68 fresh responses. Requests ran from 17:49:57 to 17:50:27 UTC on 2026-12-06. The two added primary-study citation records for OTOGL and RP1L1 matched byte for byte. Across the ten dossiers, 54 records matched byte for byte, ten FASTA records differed only in outer whitespace, and four JSON responses had equivalent parsed contents.
+
+## Earlier run with 66 responses
+
 The [updated first-ten checkout](https://github.com/swarmland/light-up-the-dark-human-proteome/tree/c7e690710897488ad744a85f582bd01662d254a6) includes the FAM83H kinase assay citations and the LGSN isoform and mouse cryo-EM records. All ten dossier verifiers passed on 66 fresh responses.
 
 Requests ran from 2026-12-06 17:40:14 UTC to 2026-12-06 17:40:43 UTC.

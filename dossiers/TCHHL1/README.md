@@ -13,9 +13,11 @@ Two immunohistochemistry studies found TCHHL1 in different compartments of human
 
 **Functional scope.** The epidermis study also observed perinuclear staining in cultured growing keratinocytes. Tissue staining and cell-culture localization provide context for a possible role in growth. They leave the direct biochemical activity open. [Primary study](https://pubmed.ncbi.nlm.nih.gov/23376073/)
 
+A later study tested the growth hypothesis in normal human keratinocytes. With reduced TCHHL1 expression, fewer cells stained for Ki67, more stained positive in the TUNEL assay, and annexin V analysis showed an increased early-apoptotic fraction. In reconstructed epidermis, the investigators observed a thinner, poorly developed epidermis with fewer Ki67-positive basal cells. Filaggrin, transglutaminase 1 and keratin 10 remained detectable. These experiments support a role in keratinocyte growth and survival under the conditions studied. They leave the direct molecular activity and the basis for the earlier differences in tissue staining unresolved. [Cell assays, Fig. 2 and reconstructed epidermis, Fig. 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC7591909/) · [Citation record](evidence/study.json)
+
 ## Reproduction and review
 
-The [six database queries](sources.tsv) were run on 2026-12-06 UTC. Repeat them from this directory to check the sequence, structural coverage and database measurements.
+The [seven source queries](sources.tsv) were run on 2026-12-06 UTC. Repeat them from this directory to check the sequence, structural coverage and database measurements.
 
 ```sh
 out=$(mktemp -d)

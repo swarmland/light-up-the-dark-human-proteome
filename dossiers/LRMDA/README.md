@@ -14,9 +14,15 @@ Human genetics and tissue staining first linked C10orf11 to pigmentation. Later 
 | Domains and repeats | InterPro reports a leucine-rich repeat (IPR001611) at 48–69 and a broader leucine-rich repeat domain superfamily match (IPR032675) at 3–137. | The intervals correspond to different levels of sequence classification. [InterPro](https://www.ebi.ac.uk/interpro/protein/UniProt/Q9H2I8/) · [Snapshot](evidence/domains.json) |
 | Network association | The human STRING LRMDA–SLC24A5 association scores 0.761. The text-mining channel scores 0.761 and the experimental channel scores zero. | This edge supplies a literature association. Direct binding to SLC24A5 remains unverified by this record. [Query and partner scores](evidence/partners.json) |
 
+## PMEL processing and organelle acidity
+
+In human MNT1 cells lacking OCA7, immunoblots showed accumulation of the soluble PMEL Mα intermediate and less core amyloid fragment in the insoluble fraction. Full-length PMEL remained at a similar steady-state level. This pattern places the observed defect downstream of Mα formation. It leaves open whether OCA7 affects that step directly. [Fig. 7](https://pmc.ncbi.nlm.nih.gov/articles/PMC9703636/#fig7) · [Citation record](evidence/study.json)
+
+A melanosome-targeted pH sensor gave a lower fluorescence signal in the deficient cells, consistent with more acidic melanosomes. The authors note that this sensor preferentially samples more mature melanosomes and is less sensitive to acidification than to alkalinization. Acridine orange gave a stronger signal in the deficient cells, but this dye also labels acidic endolysosomal compartments. The two readouts support a change in organelle acidity without establishing that OCA7 transports protons. [Fig. 9](https://pmc.ncbi.nlm.nih.gov/articles/PMC9703636/#fig9)
+
 ## Reproduction and review
 
-The six [source queries](sources.tsv) were retrieved on 2026-12-06 UTC. To repeat the sequence and database checks from this directory:
+The seven [source queries](sources.tsv) were retrieved on 2026-12-06 UTC. To repeat the sequence and database checks from this directory:
 
 ```sh
 out=$(mktemp -d)

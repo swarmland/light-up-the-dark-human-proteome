@@ -35,3 +35,8 @@ assert atlas["RNA tissue specific nTPM"] is None
 edge, = [row for row in read("partners") if row["preferredName_B"] == "SLC24A5"]
 assert edge["score"] == edge["tscore"] == 0.761 and edge["escore"] == 0
 print("Verified canonical sequence, gene names, model confidence, InterPro intervals, atlas and STRING records.")
+
+study = read("study")["result"]["36334630"]
+identifiers = {item["idtype"]: item["value"] for item in study["articleids"]}
+assert identifiers["pmc"] == "PMC9703636" and identifiers["doi"] == "10.1016/j.jbc.2022.102669"
+print("Verified the PMEL processing and organelle pH study identifiers.")

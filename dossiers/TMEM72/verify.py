@@ -39,3 +39,8 @@ assert read("atlas")["RNA tissue specific nTPM"] == {"kidney": "76.7", "choroid 
 edge, = [row for row in read("partners") if row["preferredName_B"] == "TMEM213"]
 assert [edge[k] for k in ("score", "tscore", "ascore", "escore")] == [0.516, 0.499, 0.075, 0]
 print("Verified isoform identities, sequence and model confidence, family interval, tissue RNA and association scores.")
+
+study = read("study")["result"]["41308066"]
+ids = {i["idtype"]: i["value"] for i in study["articleids"]}
+assert ids["doi"] == "10.1159/000549598" and ids["pmc"] == "PMC12782617"
+print("Verified identifiers for the clinical cohort and isoform proteomics study.")

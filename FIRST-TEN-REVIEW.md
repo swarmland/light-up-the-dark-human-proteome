@@ -4,10 +4,10 @@ Each row links the dossier in this checkout and the individual revision it came 
 
 | Dossier | Source revision | Dossier tree |
 | --- | --- | --- |
-| [FAM83H](dossiers/FAM83H/README.md) | [daeae62f75](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/daeae62f7540e5b7de29329be6f6ff2d264628a5) | `5ffebbb529030b6a5f8c4a5f8c00c68d8f09aacb` |
+| [FAM83H](dossiers/FAM83H/README.md) | [cb070b4528](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/cb070b4528c874a31a1301b6bb46250f95952128) | `dea34cb304517e8de9123544a8fe3e722a36893c` |
 | [KPLCE](dossiers/KPLCE/README.md) | [4d89ca03ca](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/4d89ca03cadfd264eb08249ed4681acc7a62ee93) | `0c35e259c68c3cdafad4f8b0abc3b901c40180cb` |
 | [KRTAP20-2](dossiers/KRTAP20-2/README.md) | [e893d03661](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/e893d036619ac4d6eb031b1bd72f1c0dadec7f8e) | `ccc763fa2f5aeb582aa38ebe713d89b4ed4136d4` |
-| [LGSN](dossiers/LGSN/README.md) | [7804398b16](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/7804398b16c7a8b6f9d9eb510c6ff15a1e5960d2) | `a37835e4143d601e9f68e446e759f47638ae920b` |
+| [LGSN](dossiers/LGSN/README.md) | [acd611a40f](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/acd611a40f9d80fa791adb9f00d47ec0a83920da) | `b619c238e5909529e87ef594fb90196e09e4dbd8` |
 | [LRMDA](dossiers/LRMDA/README.md) | [e2fcd38d4f](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/e2fcd38d4f0a8b70f04dc883d4eca2f4531102bf) | `8338ab262dd7122045bf7119789a7d7129e6550d` |
 | [ODAPH](dossiers/ODAPH/README.md) | [df93411cdb](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/df93411cdb8196e9675bc39c6c5fe61cf56f643f) | `cd43d028a387b42f8a6ec796082de5f6f11b0dbb` |
 | [OTOGL](dossiers/OTOGL/README.md) | [a06d4fb0ab](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/a06d4fb0aba27493c2cb4fb81ba7048f77f8bae6) | `5e0ad5fac13c37ede04fdf1c536cd69296b99976` |

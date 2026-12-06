@@ -39,3 +39,8 @@ assert read("atlas")["RNA tissue specific nTPM"] == {"heart muscle": "4.1", "int
 edge, = [row for row in read("partners") if row["preferredName_B"] == "STRC"]
 assert [edge[k] for k in ("score", "dscore", "tscore", "escore")] == [0.947, 0.8, 0.743, 0.063]
 print("Verified three RefSeq chains, model coverage and confidence, domain intervals, RNA and STRING scores.")
+
+study = read("study")["result"]["31776257"]
+citations = {(item["idtype"], item["value"]) for item in study["articleids"]}
+assert {("pubmed", "31776257"), ("pmc", "PMC6926040"), ("doi", "10.1073/pnas.1902781116")} <= citations
+print("Verified the primary postnatal microscopy citation.")

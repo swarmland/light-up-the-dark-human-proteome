@@ -10,8 +10,8 @@ Each row links the dossier in this checkout and the individual revision it came 
 | [LGSN](dossiers/LGSN/README.md) | [acd611a40f](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/acd611a40f9d80fa791adb9f00d47ec0a83920da) | `b619c238e5909529e87ef594fb90196e09e4dbd8` |
 | [LRMDA](dossiers/LRMDA/README.md) | [e2fcd38d4f](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/e2fcd38d4f0a8b70f04dc883d4eca2f4531102bf) | `8338ab262dd7122045bf7119789a7d7129e6550d` |
 | [ODAPH](dossiers/ODAPH/README.md) | [df93411cdb](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/df93411cdb8196e9675bc39c6c5fe61cf56f643f) | `cd43d028a387b42f8a6ec796082de5f6f11b0dbb` |
-| [OTOGL](dossiers/OTOGL/README.md) | [a06d4fb0ab](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/a06d4fb0aba27493c2cb4fb81ba7048f77f8bae6) | `5e0ad5fac13c37ede04fdf1c536cd69296b99976` |
-| [RP1L1](dossiers/RP1L1/README.md) | [a7f4a91164](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/a7f4a91164de59a50e78162e5308d826a16a6cc9) | `4d217c88615ee434d8327f95cbb5724c4260a061` |
+| [OTOGL](dossiers/OTOGL/README.md) | [71ebc4297f](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/71ebc4297fdc790caea090d59162078d6077750a) | `cee594807c8e36ab9bd3971675b94a3ad5168771` |
+| [RP1L1](dossiers/RP1L1/README.md) | [e2b0d08f52](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/e2b0d08f521235f1bd576c73c91f7a5342308692) | `0d89a189e034cb54f3dd6316ef06d5e335546e89` |
 | [TCHHL1](dossiers/TCHHL1/README.md) | [ca40dffe68](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/ca40dffe68c3e591b2408f942c65855b35214e33) | `7353a6245685af9b18da4ef527c3516a935e8015` |
 | [TMEM72](dossiers/TMEM72/README.md) | [e700636575](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/e7006365750bdbf57610a95a31512820ff944ce0) | `61ebbc9ecb343b65f166ecbb42168fa6487398e8` |
 

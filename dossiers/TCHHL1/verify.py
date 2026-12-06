@@ -33,3 +33,8 @@ assert set(atlas["RNA tissue cell type enrichment"]) == {"Skin - Hair cortex cel
 edge, = [r for r in read("partners") if r["preferredName_B"] == "SPRR4"]
 assert [edge[k] for k in ("score", "tscore", "ascore", "escore")] == [0.663, 0.651, 0.074, 0]
 print("Verified sequence, model, domain intervals, bulk and cell-type RNA fields, and association scores.")
+
+study = read("study")["result"]["33133644"]
+identifiers = {item["idtype"]: item["value"] for item in study["articleids"]}
+assert identifiers["pmc"] == "PMC7591909" and identifiers["doi"] == "10.1038/s41420-020-00344-5"
+print("Verified the primary human keratinocyte and reconstructed epidermis study identifiers.")

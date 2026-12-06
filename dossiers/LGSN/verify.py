@@ -60,6 +60,32 @@ for accession, interval in (("IPR008147", (83, 177)), ("IPR008146", (181, 509)))
     ]
     check(accession, intervals, [interval])
 
+em_map = read("map")
+entry = read("entry")
+entity = read("entity")
+assembly = read("assembly")
+identifiers = entry["rcsb_entry_container_identifiers"]
+check("PDB entry", identifiers["entry_id"], "2J9I")
+check("PDB map link", identifiers["emdb_ids"], ["EMD-1290"])
+check("PDB primary paper", identifiers["pubmed_id"], 17161372)
+check("EMDB accession", em_map["emdb_id"], "EMD-1290")
+map_links = em_map["crossreferences"]["pdb_list"]["pdb_reference"]
+check("EMDB fitted model", [r["pdb_id"].upper() for r in map_links], ["2J9I"])
+sample, = em_map["sample"]["macromolecule_list"]["macromolecule"]
+check("map source taxon", int(sample["natural_source"]["organism"]["ncbi"]), 10090)
+check("entity source taxon", entity["rcsb_entity_source_organism"][0]["ncbi_taxonomy_id"], 10090)
+determination, = em_map["structure_determination_list"]["structure_determination"]
+processing, = determination["image_processing"]
+reconstruction = processing["final_reconstruction"]
+check("map resolution", float(reconstruction["resolution"]["valueOf_"]), 17.0)
+check("map cutoff", reconstruction["resolution_method"], "FSC 0.5 CUT-OFF")
+pdb_reconstruction, = entry["em_3d_reconstruction"]
+check("PDB map resolution", pdb_reconstruction["resolution"], 17.0)
+check("fitted homology model", "HOMOLOGY MODEL" in pdb_reconstruction["details"].upper(), True)
+check("modeled mouse chain length", entity["entity_poly"]["rcsb_sample_sequence_length"], 421)
+check("assembly subunits", assembly["pdbx_struct_assembly"]["oligomeric_count"], 12)
+check("assembly polymer instances", assembly["rcsb_assembly_info"]["polymer_entity_instance_count"], 12)
+
 atlas = read("atlas")
 check("HPA gene", atlas["Ensembl"], "ENSG00000146166")
 for tissue, value in (("liver", "3.5"), ("kidney", "1.8"), ("placenta", "1.0")):
@@ -77,4 +103,4 @@ for channel, value in (("score", 0.932), ("tscore", 0.932), ("escore", 0)):
 studies = ElementTree.parse(root / "lens-studies.xml")
 pmids = sorted(p.text for p in studies.findall("./PubmedArticle/MedlineCitation/PMID"))
 check("study identifiers", pmids, ["12107413", "17010935"])
-print("Verified LGSN identity, model, domains, tissue RNA, interaction scores and study identifiers.")
+print("Verified LGSN identity, human model, mouse map and assembly, domains, tissue RNA, interaction scores and study identifiers.")

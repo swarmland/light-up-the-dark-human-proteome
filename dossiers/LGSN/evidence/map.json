@@ -1,0 +1,412 @@
+{
+  "_id": "5f3a8d01043d5cc5a75c8a26",
+  "admin": {
+    "authors_list": {
+      "author": [
+        {
+          "instance_type": "author",
+          "valueOf_": "Wyatt K"
+        },
+        {
+          "instance_type": "author",
+          "valueOf_": "White HE"
+        },
+        {
+          "instance_type": "author",
+          "valueOf_": "Wang L"
+        },
+        {
+          "instance_type": "author",
+          "valueOf_": "Bateman OA"
+        },
+        {
+          "instance_type": "author",
+          "valueOf_": "Slingsby C"
+        },
+        {
+          "instance_type": "author",
+          "valueOf_": "Orlova EV"
+        },
+        {
+          "instance_type": "author",
+          "valueOf_": "Wistow G"
+        }
+      ]
+    },
+    "current_status": {
+      "code": {
+        "valueOf_": "REL"
+      },
+      "processing_site": "PDBe"
+    },
+    "key_dates": {
+      "deposition": "2006-11-09T00:00:00",
+      "header_release": "2006-11-09T00:00:00",
+      "map_release": "2007-03-20T00:00:00",
+      "update": "2011-05-26T00:00:00"
+    },
+    "keywords": "\n         ",
+    "sites": {
+      "deposition": "PDBe",
+      "last_processing": "PDBe"
+    },
+    "title": "Lengsin is a survivor of an ancient family of class I glutamine synthetases re-engineered by evolution for a role in the vertebrate lens."
+  },
+  "crossreferences": {
+    "citation_list": {
+      "primary_citation": {
+        "citation_type": {
+          "author": [
+            {
+              "instance_type": "author",
+              "order": 1,
+              "valueOf_": "Wyatt K"
+            },
+            {
+              "instance_type": "author",
+              "order": 2,
+              "valueOf_": "White HE"
+            },
+            {
+              "instance_type": "author",
+              "order": 3,
+              "valueOf_": "Wang L"
+            },
+            {
+              "instance_type": "author",
+              "order": 4,
+              "valueOf_": "Bateman OA"
+            },
+            {
+              "instance_type": "author",
+              "order": 5,
+              "valueOf_": "Slingsby C"
+            },
+            {
+              "instance_type": "author",
+              "order": 6,
+              "valueOf_": "Orlova EV"
+            },
+            {
+              "instance_type": "author",
+              "order": 7,
+              "valueOf_": "Wistow G"
+            }
+          ],
+          "external_references": [
+            {
+              "instance_type": "external_references",
+              "type_": "PUBMED",
+              "valueOf_": "17161372"
+            },
+            {
+              "instance_type": "external_references",
+              "type_": "DOI",
+              "valueOf_": "doi:10.1016/j.str.2006.10.008"
+            }
+          ],
+          "first_page": "1823",
+          "journal": "Structure",
+          "journal_abbreviation": "Structure",
+          "last_page": "1834",
+          "published": true,
+          "title": "Lengsin is a survivor of an ancient family of class I glutamine synthetases re-engineered by evolution for a role in the vertebrate lens.",
+          "volume": "14",
+          "year": "2006"
+        }
+      }
+    },
+    "pdb_list": {
+      "pdb_reference": [
+        {
+          "instance_type": "pdb_reference",
+          "pdb_id": "2j9i",
+          "relationship": {
+            "in_frame": "FULLOVERLAP"
+          }
+        }
+      ]
+    }
+  },
+  "emdb_id": "EMD-1290",
+  "interpretation": {
+    "modelling_list": {
+      "modelling": [
+        {
+          "details": "Protocol: Rigid Body. The domains were docked manually using COOT",
+          "initial_model": [
+            {
+              "access_code": "1F52",
+              "instance_type": "initial_model"
+            }
+          ],
+          "instance_type": "modelling",
+          "refinement_protocol": "RIGID BODY FIT",
+          "software_list": {
+            "software": [
+              {
+                "instance_type": "software",
+                "name": "URO"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "map": {
+    "annotation_details": "Lengsin",
+    "axis_order": {
+      "fast": "X",
+      "medium": "Y",
+      "slow": "Z"
+    },
+    "cell": {
+      "a": {
+        "units": "Å",
+        "valueOf_": "174"
+      },
+      "alpha": {
+        "units": "deg",
+        "valueOf_": "90"
+      },
+      "b": {
+        "units": "Å",
+        "valueOf_": "174"
+      },
+      "beta": {
+        "units": "deg",
+        "valueOf_": "90"
+      },
+      "c": {
+        "units": "Å",
+        "valueOf_": "174"
+      },
+      "gamma": {
+        "units": "deg",
+        "valueOf_": "90"
+      }
+    },
+    "contour_list": {
+      "contour": [
+        {
+          "instance_type": "contour",
+          "level": 0.299,
+          "primary": true
+        }
+      ]
+    },
+    "data_type": "IMAGE STORED AS FLOATING POINT NUMBER (4 BYTES)",
+    "details": "::::EMDATABANK.org::::EMD-1290::::",
+    "dimensions": {
+      "col": 120,
+      "row": 120,
+      "sec": 120
+    },
+    "file": "emd_1290.map.gz",
+    "format": "CCP4",
+    "origin": {
+      "col": -60,
+      "row": -60,
+      "sec": -60
+    },
+    "pixel_spacing": {
+      "x": {
+        "units": "Å",
+        "valueOf_": "1.45"
+      },
+      "y": {
+        "units": "Å",
+        "valueOf_": "1.45"
+      },
+      "z": {
+        "units": "Å",
+        "valueOf_": "1.45"
+      }
+    },
+    "size_kbytes": 6751,
+    "spacing": {
+      "x": 120,
+      "y": 120,
+      "z": 120
+    },
+    "statistics": {
+      "average": 0.0221071,
+      "maximum": 0.900813,
+      "minimum": -0.608063,
+      "std": 0.125035
+    },
+    "symmetry": {
+      "space_group": "1"
+    }
+  },
+  "sample": {
+    "macromolecule_list": {
+      "macromolecule": [
+        {
+          "instance_type": "protein_or_peptide",
+          "macromolecule_id": 1,
+          "name": {
+            "valueOf_": "Lengsin"
+          },
+          "natural_source": {
+            "database": "NCBI",
+            "organism": {
+              "ncbi": 10090,
+              "valueOf_": "Mus musculus"
+            },
+            "synonym_organism": "mouse"
+          },
+          "number_of_copies": "1",
+          "oligomeric_state": "dodecamer",
+          "recombinant_exp_flag": true,
+          "recombinant_expression": {
+            "database": "NCBI",
+            "recombinant_organism": {
+              "ncbi": 562,
+              "valueOf_": "Escherichia coli"
+            }
+          },
+          "sequence": {}
+        }
+      ]
+    },
+    "name": {
+      "valueOf_": "Lengsin"
+    },
+    "supramolecule_list": {
+      "supramolecule": [
+        {
+          "instance_type": "sample_supramolecule",
+          "molecular_weight": {
+            "experimental": {
+              "units": "MDa",
+              "valueOf_": "0.51"
+            },
+            "theoretical": {
+              "units": "MDa",
+              "valueOf_": "0.62032"
+            }
+          },
+          "name": {
+            "valueOf_": "Lengsin"
+          },
+          "number_unique_components": 1,
+          "oligomeric_state": "dodecamer",
+          "supramolecule_id": 1000
+        }
+      ]
+    }
+  },
+  "structure_determination_list": {
+    "structure_determination": [
+      {
+        "aggregation_state": "particle",
+        "image_processing": [
+          {
+            "ctf_correction": {
+              "details": "phase flipping"
+            },
+            "final_reconstruction": {
+              "algorithm": "OTHER",
+              "applied_symmetry": {
+                "point_group": "D6"
+              },
+              "resolution": {
+                "res_type": "BY AUTHOR",
+                "units": "Å",
+                "valueOf_": "17.0"
+              },
+              "resolution_method": "FSC 0.5 CUT-OFF",
+              "software_list": {
+                "software": [
+                  {
+                    "instance_type": "software",
+                    "name": "IMAGIC"
+                  }
+                ]
+              }
+            },
+            "final_two_d_classification": {
+              "number_classes": 150
+            },
+            "image_processing_id": 1,
+            "instance_type": "singleparticle_processing"
+          }
+        ],
+        "instance_type": "structure_determination",
+        "method": "singleParticle",
+        "microscopy_list": {
+          "microscopy": [
+            {
+              "acceleration_voltage": {
+                "units": "kV",
+                "valueOf_": "200"
+              },
+              "details": "Low dose  mode",
+              "electron_source": "FIELD EMISSION GUN",
+              "illumination_mode": "FLOOD BEAM",
+              "image_recording_list": {
+                "image_recording": [
+                  {
+                    "digitization_details": {
+                      "sampling_interval": {
+                        "units": "µm",
+                        "valueOf_": "7"
+                      },
+                      "scanner": "ZEISS SCAI"
+                    },
+                    "film_or_detector_model": {
+                      "category": "FILM",
+                      "valueOf_": "KODAK SO-163 FILM"
+                    },
+                    "instance_type": "image_recording"
+                  }
+                ]
+              },
+              "imaging_mode": "BRIGHT FIELD",
+              "instance_type": "single_particle_microscopy",
+              "microscope": "FEI TECNAI 20",
+              "microscopy_id": 1,
+              "nominal_defocus_max": {
+                "units": "µm",
+                "valueOf_": "0.32"
+              },
+              "nominal_defocus_min": {
+                "units": "µm",
+                "valueOf_": "0.17"
+              },
+              "nominal_magnification": 50000.0,
+              "specimen_holder": "Gatan single tilt negative stain holder",
+              "specimen_holder_model": "OTHER"
+            }
+          ]
+        },
+        "specimen_preparation_list": {
+          "specimen_preparation": [
+            {
+              "buffer": {
+                "details": "25 mM malonic acid",
+                "ph": 6.0
+              },
+              "concentration": {
+                "units": "mg/mL",
+                "valueOf_": "0.3"
+              },
+              "grid": {
+                "details": "400 mesh copper grid"
+              },
+              "instance_type": "single_particle_preparation",
+              "preparation_id": 1,
+              "vitrification": {
+                "cryogen_name": "ETHANE"
+              }
+            }
+          ]
+        },
+        "structure_determination_id": 1
+      }
+    ]
+  },
+  "version": "3.0.1.1"
+}

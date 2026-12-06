@@ -5,3 +5,7 @@ interactions.json	https://string-db.org/api/json/interaction_partners?identifier
 atlas.json	https://www.proteinatlas.org/ENSG00000146166.json
 lens-studies.xml	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=12107413,17010935&retmode=xml
 isoforms.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_057655.2,NP_001137412.1&rettype=fasta&retmode=text
+entry.json	https://data.rcsb.org/rest/v1/core/entry/2J9I
+entity.json	https://data.rcsb.org/rest/v1/core/polymer_entity/2J9I/1
+assembly.json	https://data.rcsb.org/rest/v1/core/assembly/2J9I/1
+map.json	https://www.ebi.ac.uk/emdb/api/entry/EMD-1290

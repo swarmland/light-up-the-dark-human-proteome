@@ -1,0 +1,337 @@
+{
+  "pdbx_struct_assembly": {
+    "details": "author_and_software_defined_assembly",
+    "id": "1",
+    "method_details": "PQS",
+    "oligomeric_count": 12,
+    "oligomeric_details": "dodecameric",
+    "rcsb_candidate_assembly": "Y",
+    "rcsb_details": "author_and_software_defined_assembly"
+  },
+  "pdbx_struct_assembly_gen": [
+    {
+      "assembly_id": "1",
+      "asym_id_list": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L"
+      ],
+      "oper_expression": "1",
+      "ordinal": 1
+    }
+  ],
+  "pdbx_struct_oper_list": [
+    {
+      "id": "1",
+      "matrix_1_1": 1.0,
+      "matrix_1_2": 0.0,
+      "matrix_1_3": 0.0,
+      "matrix_2_1": 0.0,
+      "matrix_2_2": 1.0,
+      "matrix_2_3": 0.0,
+      "matrix_3_1": 0.0,
+      "matrix_3_2": 0.0,
+      "matrix_3_3": 1.0,
+      "name": "1_555",
+      "symmetry_operation": "x,y,z",
+      "type": "identity operation",
+      "vector_1": 0.0,
+      "vector_2": 0.0,
+      "vector_3": 0.0
+    }
+  ],
+  "rcsb_assembly_container_identifiers": {
+    "assembly_id": "1",
+    "entry_id": "2J9I",
+    "interface_ids": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24"
+    ],
+    "rcsb_id": "2J9I-1"
+  },
+  "rcsb_assembly_info": {
+    "assembly_id": "1",
+    "atom_count": 33420,
+    "branched_atom_count": 0,
+    "branched_entity_count": 0,
+    "branched_entity_instance_count": 0,
+    "deuterated_water_count": 0,
+    "entry_id": "2J9I",
+    "formula_weight": 475.06,
+    "hydrogen_atom_count": 0,
+    "modeled_polymer_monomer_count": 5052,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_atom_count": 0,
+    "nonpolymer_entity_count": 0,
+    "nonpolymer_entity_instance_count": 0,
+    "num_heterologous_interface_entities": 1,
+    "num_heteromeric_interface_entities": 0,
+    "num_homomeric_interface_entities": 3,
+    "num_interface_entities": 3,
+    "num_interfaces": 24,
+    "num_isologous_interface_entities": 2,
+    "num_na_interface_entities": 0,
+    "num_prot_na_interface_entities": 0,
+    "num_protein_interface_entities": 3,
+    "polymer_atom_count": 33420,
+    "polymer_composition": "homomeric protein",
+    "polymer_entity_count": 1,
+    "polymer_entity_count_DNA": 0,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 1,
+    "polymer_entity_instance_count": 12,
+    "polymer_entity_instance_count_DNA": 0,
+    "polymer_entity_instance_count_RNA": 0,
+    "polymer_entity_instance_count_nucleic_acid": 0,
+    "polymer_entity_instance_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_instance_count_protein": 12,
+    "polymer_monomer_count": 5052,
+    "selected_polymer_entity_types": "Protein (only)",
+    "solvent_atom_count": 0,
+    "solvent_entity_count": 0,
+    "solvent_entity_instance_count": 0,
+    "total_assembly_buried_surface_area": 25460.941627557608,
+    "total_number_interface_residues": 1526,
+    "unmodeled_polymer_monomer_count": 0
+  },
+  "rcsb_struct_symmetry": [
+    {
+      "kind": "Global Symmetry",
+      "oligomeric_state": "Homo 12-mer",
+      "stoichiometry": [
+        "A12"
+      ],
+      "symbol": "D6",
+      "type": "Dihedral",
+      "rotation_axes": [
+        {
+          "end": [
+            -73.6582472401916,
+            42.490256945125786,
+            0.022491686460813416
+          ],
+          "order": 2,
+          "start": [
+            73.6582472401916,
+            -42.490256945125786,
+            0.022491686460813416
+          ]
+        },
+        {
+          "end": [
+            1.9252991010430083e-15,
+            5.921189464667501e-16,
+            67.02329168646081
+          ],
+          "order": 6,
+          "start": [
+            -3.109536993976509e-15,
+            5.921189464667501e-16,
+            -66.97830831353919
+          ]
+        },
+        {
+          "end": [
+            -42.544784835681185,
+            73.6267655479011,
+            0.022491686460813416
+          ],
+          "order": 2,
+          "start": [
+            42.544784835681185,
+            -73.6267655479011,
+            0.022491686460813416
+          ]
+        },
+        {
+          "end": [
+            -73.62676554790109,
+            -42.54478483568119,
+            0.022491686460813416
+          ],
+          "order": 2,
+          "start": [
+            73.62676554790109,
+            42.54478483568119,
+            0.022491686460813416
+          ]
+        },
+        {
+          "end": [
+            -0.031481692278081216,
+            85.03504178080384,
+            0.022491686460813416
+          ],
+          "order": 2,
+          "start": [
+            0.03148169227808004,
+            -85.03504178080384,
+            0.022491686460813416
+          ]
+        },
+        {
+          "end": [
+            -42.49025694512581,
+            -73.65824724019159,
+            0.022491686460813416
+          ],
+          "order": 2,
+          "start": [
+            42.49025694512581,
+            73.65824724019159,
+            0.022491686460813416
+          ]
+        },
+        {
+          "end": [
+            -85.03504178080384,
+            -0.031481692278050685,
+            0.022491686460813416
+          ],
+          "order": 2,
+          "start": [
+            85.03504178080384,
+            0.031481692278051865,
+            0.022491686460813416
+          ]
+        }
+      ],
+      "clusters": [
+        {
+          "members": [
+            {
+              "asym_id": "A",
+              "pdbx_struct_oper_list_ids": [
+                "1"
+              ]
+            },
+            {
+              "asym_id": "L",
+              "pdbx_struct_oper_list_ids": [
+                "1"
+              ]
+            },
+            {
+              "asym_id": "K",
+              "pdbx_struct_oper_list_ids": [
+                "1"
+              ]
+            },
+            {
+              "asym_id": "J",
+              "pdbx_struct_oper_list_ids": [
+                "1"
+              ]
+            },
+            {
+              "asym_id": "I",
+              "pdbx_struct_oper_list_ids": [
+                "1"
+              ]
+            },
+            {
+              "asym_id": "H",
+              "pdbx_struct_oper_list_ids": [
+                "1"
+              ]
+            },
+            {
+              "asym_id": "G",
+              "pdbx_struct_oper_list_ids": [
+                "1"
+              ]
+            },
+            {
+              "asym_id": "F",
+              "pdbx_struct_oper_list_ids": [
+                "1"
+              ]
+            },
+            {
+              "asym_id": "E",
+              "pdbx_struct_oper_list_ids": [
+                "1"
+              ]
+            },
+            {
+              "asym_id": "D",
+              "pdbx_struct_oper_list_ids": [
+                "1"
+              ]
+            },
+            {
+              "asym_id": "C",
+              "pdbx_struct_oper_list_ids": [
+                "1"
+              ]
+            },
+            {
+              "asym_id": "B",
+              "pdbx_struct_oper_list_ids": [
+                "1"
+              ]
+            }
+          ],
+          "avg_rmsd": 0.0006881868688951667
+        }
+      ]
+    }
+  ],
+  "rcsb_struct_symmetry_lineage": [
+    {
+      "depth": 0,
+      "id": "Global Symmetry",
+      "name": "Global Symmetry"
+    },
+    {
+      "depth": 1,
+      "id": "Global Symmetry.Dihedral",
+      "name": "Dihedral"
+    },
+    {
+      "depth": 2,
+      "id": "Global Symmetry.Dihedral.D6",
+      "name": "D6"
+    },
+    {
+      "depth": 3,
+      "id": "Global Symmetry.Dihedral.D6.Homo 12-mer",
+      "name": "Homo 12-mer"
+    }
+  ],
+  "rcsb_id": "2J9I-1",
+  "rcsb_struct_symmetry_provenance_code": "biojava-7.2.2"
+}

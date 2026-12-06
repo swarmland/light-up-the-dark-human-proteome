@@ -1,5 +1,9 @@
 # First-ten source repeatability check
 
+All ten dossier verifiers passed on 69 freshly retrieved records for the [first-ten checkout](https://github.com/swarmland/light-up-the-dark-human-proteome/tree/685af0b0f102e808fe5a285e4aee4ce4eb56b130). The run included both the historical and current KPLCE protein sequences. Between 17:58:05 and 17:58:35 UTC on 2026-12-06, 54 responses matched byte for byte, 11 differed only in outer whitespace and 4 had equivalent JSON contents.
+
+## Earlier run with 68 responses
+
 At the [updated first-ten revision](https://github.com/swarmland/light-up-the-dark-human-proteome/tree/5c34161b948190327ec55196523da0b58ba32a6b), all ten verifiers passed on 68 fresh responses. Requests ran from 17:49:57 to 17:50:27 UTC on 2026-12-06. The two added primary-study citation records for OTOGL and RP1L1 matched byte for byte. Across the ten dossiers, 54 records matched byte for byte, ten FASTA records differed only in outer whitespace, and four JSON responses had equivalent parsed contents.
 
 ## Earlier run with 66 responses

@@ -29,5 +29,5 @@ Each reviewer records their identity, revision, date and results after checking 
 
 | Reviewer | Revision | Date | Checks and discrepancies |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author self-review | [39b6f434](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/39b6f43485657d09346b58cf227be9db5e96faac) | 2026-12-06 | Repeated all six requests in [sources.tsv](sources.tsv). The downloaded records matched the saved evidence for the checks performed. Verified sequence identity, model confidence, family boundaries, skin RNA and association scores. |
 | | | | |

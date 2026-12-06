@@ -62,7 +62,7 @@ def check(gene):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--index", choices=["FIRST-TEN-REVIEW.md", "SECOND-TEN-REVIEW.md"],
+    parser.add_argument("--index", choices=sorted(p.name for p in ROOT.glob("*-TEN-REVIEW.md")),
                         default="FIRST-TEN-REVIEW.md")
     index = ROOT / parser.parse_args().index
     check_indexes(ROOT)

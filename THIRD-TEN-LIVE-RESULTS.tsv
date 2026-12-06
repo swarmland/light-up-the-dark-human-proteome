@@ -1,0 +1,80 @@
+OTOA	identity.json	identical
+OTOA	model.json	identical
+OTOA	domains.json	identical
+OTOA	atlas.json	identical
+OTOA	partners.json	identical
+OTOA	sequences.fa	outer whitespace only
+OTOA	verifier	passed
+AMTN	identity.json	identical
+AMTN	model.json	identical
+AMTN	domains.json	identical
+AMTN	atlas.json	identical
+AMTN	partners.json	identical
+AMTN	refseq.fa	outer whitespace only
+AMTN	verifier	passed
+KERA	identity.json	identical
+KERA	model.json	identical
+KERA	domains.json	identical
+KERA	atlas.json	identical
+KERA	partners.json	identical
+KERA	refseq.fa	outer whitespace only
+KERA	verifier	passed
+CEACAM16	identity.json	identical
+CEACAM16	model.json	identical
+CEACAM16	domains.json	identical
+CEACAM16	atlas.json	identical
+CEACAM16	partners.json	identical
+CEACAM16	refseq.fa	outer whitespace only
+CEACAM16	verifier	passed
+LIM2	identity.json	identical
+LIM2	model.json	identical
+LIM2	domains.json	identical
+LIM2	atlas.json	identical
+LIM2	partners.json	identical
+LIM2	longer.fa	outer whitespace only
+LIM2	entry.json	identical
+LIM2	entity.json	identical
+LIM2	chain.json	identical
+LIM2	canonical.fa	outer whitespace only
+LIM2	verifier	passed
+BFSP1	identity.json	identical
+BFSP1	model.json	identical
+BFSP1	domains.json	identical
+BFSP1	atlas.json	identical
+BFSP1	partners.json	identical
+BFSP1	canonical.fa	outer whitespace only
+BFSP1	studies.json	identical
+BFSP1	verifier	passed
+CFAP418	identity.json	identical
+CFAP418	model.json	identical
+CFAP418	domains.json	identical
+CFAP418	atlas.json	identical
+CFAP418	partners.json	identical
+CFAP418	canonical.fa	outer whitespace only
+CFAP418	studies.json	identical
+CFAP418	verifier	passed
+TMEM114	identity.json	identical
+TMEM114	model.json	identical
+TMEM114	domains.json	identical
+TMEM114	atlas.json	identical
+TMEM114	partners.json	identical
+TMEM114	canonical.fa	outer whitespace only
+TMEM114	studies.json	identical
+TMEM114	verifier	passed
+CLRN2	identity.json	identical
+CLRN2	model.json	identical
+CLRN2	domains.json	identical
+CLRN2	atlas.json	identical
+CLRN2	partners.json	identical
+CLRN2	canonical.fa	outer whitespace only
+CLRN2	studies.json	identical
+CLRN2	verifier	passed
+OTOG	identity.json	identical
+OTOG	model.json	identical
+OTOG	domains.json	identical
+OTOG	atlas.json	identical
+OTOG	partners.json	identical
+OTOG	canonical.fa	outer whitespace only
+OTOG	studies.json	identical
+OTOG	isoform2.fa	identical
+OTOG	verifier	passed

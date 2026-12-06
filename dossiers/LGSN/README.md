@@ -23,6 +23,7 @@ out=$(mktemp -d)
 while IFS="$(printf '\t')" read -r name url; do
   curl --fail --show-error --silent --location "$url" --output "$out/$name" || exit 1
 done < sources.tsv
+python3 verify.py "$out"
 ```
 
 Two distinct reviewers must each record a date, revision, sources checked, and disposition before this dossier counts toward the milestone.

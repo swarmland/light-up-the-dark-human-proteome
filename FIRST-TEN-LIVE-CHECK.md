@@ -1,5 +1,9 @@
 # First-ten source repeatability check
 
+The [updated review checkout](https://github.com/swarmland/light-up-the-dark-human-proteome/tree/21a8996e4194cdcf67e94e6f72d06bddaf9e5484) covers 73 records. Only the ODAPH dossier changed after the 72-record revision. Its seven fresh records passed verification from 18:23:29 to 18:23:35 UTC on 2026-12-06, including the staged enamel microscopy study. Git comparison confirmed the other nine dossier trees matched their audited revisions. The [per-file transcript](FIRST-TEN-LIVE-RESULTS.tsv) combines this run with those nine earlier runs.
+
+## Earlier revision with 72 sources
+
 The [updated review checkout](https://github.com/swarmland/light-up-the-dark-human-proteome/tree/f737b0556f5aeee0bd7da593201e8c23e22298ff) covers 72 records. Only the LRMDA tree changed after the 71-record revision. From 18:19:12 to 18:19:17 UTC on 2026-12-06, the LRMDA verifier passed on seven new responses including the PMEL and pH study citation. Git tree comparison confirmed the remaining nine dossiers matched their audited revisions. The [per-file transcript](FIRST-TEN-LIVE-RESULTS.tsv) combines the current LRMDA results with those earlier runs.
 
 ## Earlier revision with 71 sources

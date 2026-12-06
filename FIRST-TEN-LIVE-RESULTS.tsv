@@ -33,13 +33,6 @@ LGSN	entity.json	equivalent JSON
 LGSN	assembly.json	equivalent JSON
 LGSN	map.json	equivalent JSON
 LGSN	verifier	passed
-ODAPH	identity.json	identical
-ODAPH	model.json	identical
-ODAPH	domains.json	identical
-ODAPH	atlas.json	identical
-ODAPH	partners.json	identical
-ODAPH	refseq.fa	outer whitespace only
-ODAPH	verifier	passed
 OTOGL	identity.json	identical
 OTOGL	model.json	identical
 OTOGL	domains.json	identical
@@ -80,3 +73,11 @@ LRMDA	partners.json	identical
 LRMDA	refseq.fa	outer whitespace only
 LRMDA	study.json	identical
 LRMDA	verifier	passed
+ODAPH	identity.json	identical
+ODAPH	model.json	identical
+ODAPH	domains.json	identical
+ODAPH	atlas.json	identical
+ODAPH	partners.json	identical
+ODAPH	refseq.fa	outer whitespace only
+ODAPH	study.json	identical
+ODAPH	verifier	passed

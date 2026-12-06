@@ -29,5 +29,5 @@ The dossier counts toward the milestone after two distinct reviewers record the 
 
 | Reviewer | Date | Revision | Checks and discrepancies |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author self-review | 2026-12-06 | [36e52c70](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/36e52c7099660adfac4666e6663b0a1b7635bd1a) | Repeated all six requests in [sources.tsv](sources.tsv). The downloaded records matched the saved evidence for the checks performed. Verified sequence, model, domain intervals, bulk and cell-type RNA fields, and association scores. |
 | | | | |

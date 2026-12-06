@@ -34,3 +34,9 @@ for partner, scores in (("CSNK1E", (0.987, 0.985)), ("ENAM", (0.811, 0))):
     edge = partners[partner]
     assert (edge["score"], edge["escore"]) == scores
 print("Verified reference identity, structural coverage and confidence, domain boundaries, RNA and network evidence.")
+
+studies = read("studies")["result"]
+for pmid, doi in (("29789297", "10.1126/scisignal.aao2341"), ("32289446", "10.1016/j.cellsig.2020.109632")):
+    assert studies[pmid]["uid"] == pmid
+    assert studies[pmid]["elocationid"] == f"doi: {doi}"
+print("Verified PMID and DOI pairs for both CK1 assay papers.")

@@ -43,3 +43,8 @@ assert read("atlas")["RNA tissue specific nTPM"]["placenta"] == "5.5"
 edge, = [row for row in read("partners") if row["preferredName_B"] == "WDR72"]
 assert edge["score"] == edge["tscore"] == 0.778 and edge["escore"] == 0
 print("Verified three RefSeq mappings, two model sequences and confidence values, family, RNA and network records.")
+
+study = read("study")["result"]["42397436"]
+ids = {i["idtype"]: i["value"] for i in study["articleids"]}
+assert ids["doi"] == "10.1007/s00223-026-01562-2" and ids["pmc"] == "PMC13331816"
+print("Verified the ODAPH human pedigree and staged mouse microscopy citation.")

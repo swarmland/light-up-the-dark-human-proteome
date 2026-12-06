@@ -1,4 +1,5 @@
 """Validate the aggregate milestone review tables against committed dossier trees."""
+import json
 from pathlib import Path
 import re
 import subprocess
@@ -11,6 +12,25 @@ ROW = re.compile(
     r"light-up-the-dark-human-proteome/commit/(?P<sha>[a-f0-9]{40})\) \| "
     r"`(?P<tree>[a-f0-9]{40})` \|"
 )
+
+
+def check_accessions(dossiers):
+    owners = {}
+    for dossier in sorted(dossiers):
+        evidence = dossier / "evidence"
+        records = [evidence / name for name in ("identity.json", "uniprot.json")
+                   if (evidence / name).is_file()]
+        if len(records) != 1:
+            raise ValueError(f"{dossier.name}: expected one primary UniProt identity record")
+        record = json.loads(records[0].read_text())
+        if record.get("organism", {}).get("taxonId") != 9606:
+            raise ValueError(f"{dossier.name}: primary record must identify human taxonomy 9606")
+        accession = record.get("primaryAccession")
+        if not isinstance(accession, str) or not accession.strip():
+            raise ValueError(f"{dossier.name}: missing primary UniProt accession")
+        if accession in owners:
+            raise ValueError(f"Duplicate accession {accession}: {owners[accession]} and {dossier.name}")
+        owners[accession] = dossier.name
 
 
 def check(root):
@@ -39,11 +59,12 @@ def check(root):
     dossiers = {p.parent.name for p in (root / "dossiers").glob("*/README.md")}
     if dossiers != seen:
         raise ValueError(f"Dossier/index mismatch: {sorted(dossiers ^ seen)}")
+    check_accessions(root / "dossiers" / gene for gene in seen)
     return len(seen)
 
 
 if __name__ == "__main__":
     try:
-        print(f"Verified {check(ROOT)} dossier trees and source revision links.")
+        print(f"Verified {check(ROOT)} unique human accessions, dossier trees and source revision links.")
     except (ValueError, subprocess.CalledProcessError) as error:
         sys.exit(str(error))

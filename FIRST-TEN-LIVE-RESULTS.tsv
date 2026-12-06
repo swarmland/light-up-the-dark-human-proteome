@@ -63,13 +63,6 @@ RP1L1	partners.json	identical
 RP1L1	refseq.fa	outer whitespace only
 RP1L1	study.json	identical
 RP1L1	verifier	passed
-TCHHL1	identity.json	identical
-TCHHL1	model.json	identical
-TCHHL1	domains.json	identical
-TCHHL1	atlas.json	identical
-TCHHL1	partners.json	identical
-TCHHL1	refseq.fa	outer whitespace only
-TCHHL1	verifier	passed
 TMEM72	identity.json	identical
 TMEM72	model.json	identical
 TMEM72	domains.json	identical
@@ -78,3 +71,11 @@ TMEM72	partners.json	identical
 TMEM72	refseq.fa	outer whitespace only
 TMEM72	study.json	identical
 TMEM72	verifier	passed
+TCHHL1	identity.json	identical
+TCHHL1	model.json	identical
+TCHHL1	domains.json	identical
+TCHHL1	atlas.json	identical
+TCHHL1	partners.json	identical
+TCHHL1	refseq.fa	outer whitespace only
+TCHHL1	study.json	identical
+TCHHL1	verifier	passed

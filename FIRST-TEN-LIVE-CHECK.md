@@ -1,5 +1,9 @@
 # First-ten source repeatability check
 
+The [current checkout](https://github.com/swarmland/light-up-the-dark-human-proteome/tree/5f567ccf6ace2a0ebc4fc279aacaec1cccad3ba6) covers 71 records. Only the TCHHL1 tree changed since the 70-record run below. Its complete seven-record manifest was downloaded again between 18:15:29 and 18:15:34 UTC on 2026-12-06. The fresh verifier passed, including the added human keratinocyte study citation. The other nine dossier trees matched the previous revision byte for byte and retain the results from their earlier observation window. The [per-file transcript](FIRST-TEN-LIVE-RESULTS.tsv) combines those nine runs with the new TCHHL1 run.
+
+## Earlier run with 70 responses
+
 All ten verifiers passed on 70 fresh records for [revision 9842d7b](https://github.com/swarmland/light-up-the-dark-human-proteome/tree/9842d7b65bd4c349d9d15bcc2636f130e917d923), including the new TMEM72 study citation. Requests ran from 18:12:20 to 18:13:16 UTC on 2026-12-06. PubMed initially returned HTTP 429 for the FAM83H citation request. Repeating its complete seven-source manifest succeeded. Across the final ten successful runs, 55 responses were byte-identical, 11 differed only in outer whitespace and 4 contained equivalent JSON. The [per-file transcript](FIRST-TEN-LIVE-RESULTS.tsv) includes the successful FAM83H rerun.
 
 ## Earlier run with 69 responses

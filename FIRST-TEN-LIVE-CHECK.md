@@ -1,5 +1,9 @@
 # First-ten source repeatability check
 
+All ten verifiers passed on 70 fresh records for [revision 9842d7b](https://github.com/swarmland/light-up-the-dark-human-proteome/tree/9842d7b65bd4c349d9d15bcc2636f130e917d923), including the new TMEM72 study citation. Requests ran from 18:12:20 to 18:13:16 UTC on 2026-12-06. PubMed initially returned HTTP 429 for the FAM83H citation request. Repeating its complete seven-source manifest succeeded. Across the final ten successful runs, 55 responses were byte-identical, 11 differed only in outer whitespace and 4 contained equivalent JSON. The [per-file transcript](FIRST-TEN-LIVE-RESULTS.tsv) includes the successful FAM83H rerun.
+
+## Earlier run with 69 responses
+
 All ten dossier verifiers passed on 69 freshly retrieved records for the [first-ten checkout](https://github.com/swarmland/light-up-the-dark-human-proteome/tree/685af0b0f102e808fe5a285e4aee4ce4eb56b130). The run included both the historical and current KPLCE protein sequences. Between 17:58:05 and 17:58:35 UTC on 2026-12-06, 54 responses matched byte for byte, 11 differed only in outer whitespace and 4 had equivalent JSON contents.
 
 ## Earlier run with 68 responses

@@ -20,6 +20,12 @@ The table follows transcript labels in the study methods and the RefSeq cross-re
 
 **Functional evidence.** Parry and colleagues observed hydroxyapatite nucleation in vitro using a phosphorylated synthetic peptide corresponding to residues 101–130. That result supports mineralization activity of the tested peptide. It does not establish how the intact protein acts in a developing human tooth. [Primary peptide study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3511980/)
 
+## When ameloblast attachment fails
+
+In one family, a boy with delayed tooth eruption and soft yellow enamel was homozygous for ODAPH p.Arg77Ter. His unaffected parents and one unaffected sibling were heterozygous. The other unaffected sibling carried the reference sequence. [Human family study](https://pubmed.ncbi.nlm.nih.gov/42397436/) · [Citation record](evidence/study.json)
+
+The same study examined a different allele in mouse incisors. Focused-ion-beam scanning electron microscopy compared one wild-type mouse with two homozygous Odaph p.Cys41Ter mice. The mutant ameloblasts completed the secretory stage without visible pathology. During the postsecretory transition, they shortened and lost polarity before a cyst formed between the cells and enamel. A line consistent with basal lamina remained visible on the enamel surface as the cells detached. Immunostaining also placed ODAPH along the basement membrane. These observations locate the attachment defect in development. The molecular interaction responsible for attachment remains open. [Mouse staging and microscopy](https://pubmed.ncbi.nlm.nih.gov/42397436/)
+
 ## Reproduction and review
 
 The [source list](sources.tsv) records the exact requests used on 2026-12-06 UTC. Run from this directory to compare the claims with fresh responses.

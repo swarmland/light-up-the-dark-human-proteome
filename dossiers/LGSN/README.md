@@ -1,0 +1,33 @@
+# LGSN · Human lengsin
+
+**Open question.** Does human lengsin help reorganize intermediate filaments as lens fibers mature? UniProt assigns the proposed chaperone and cytoskeletal roles by similarity (ECO:0000250). Human lens expression is directly documented. The physiological role remains an inference. [UniProt Q5TDP6](https://www.uniprot.org/uniprotkb/Q5TDP6/entry)
+
+**Identity.** Homo sapiens, NCBI taxon 9606, Ensembl ENSG00000146166. This dossier uses canonical Q5TDP6, sequence version 1, 509 residues, UniProt entry version 148. Coordinates below are one-based and inclusive. [Saved identity record](evidence/uniprot.json)
+
+| Evidence | Finding | Scope and limitation |
+| --- | --- | --- |
+| Structure prediction | AlphaFold DB model AF-Q5TDP6-F1 v6 spans residues 1–509. Its mean pLDDT is 77.5. | The mean summarizes local model confidence. It cannot establish the oligomeric state in a human lens. [Model record](https://alphafold.ebi.ac.uk/entry/Q5TDP6) · [Saved response](evidence/alphafold.json) |
+| Domain prediction | InterPro assigns a glutamine synthetase N-terminal domain (IPR008147, 83–177) and catalytic domain (IPR008146, 181–509). | The names describe sequence-profile matches. Catalysis requires experimental evidence. [InterPro record](https://www.ebi.ac.uk/interpro/protein/UniProt/Q5TDP6/) · [Saved boundaries](evidence/domains.json) |
+| Human expression | In cDNA libraries from two adult human lenses, lengsin was among the abundant transcripts. A second study reported a lengsin splice product in transparent human lenses. | The first assay measured RNA. The second study's splice-product findings should be attributed to the protein form the authors studied. [Adult lens EST study](https://pubmed.ncbi.nlm.nih.gov/12107413/) · [Splice-product study](https://pubmed.ncbi.nlm.nih.gov/17010935/) |
+| Reference expression atlas | The HPA record lists liver 3.5, kidney 1.8 and placenta 1.0 nTPM in its tissue-specific RNA summary. | These values describe the listed tissues. They do not quantify human lens expression. [HPA record](https://www.proteinatlas.org/ENSG00000146166-LGSN) · [Saved response](evidence/atlas.json) |
+| Functional association | For human STRING protein 9606.ENSP00000359691, GLUL (9606.ENSP00000307900) has the highest combined score, 0.932, among five returned partners. Its text-mining score is 0.932 and its experimental channel score is zero. | This edge supplies a literature association. Direct physical binding in human lens tissue remains unverified. [Query and channel scores](evidence/interactions.json) |
+
+The splice-product study reports an inactive dodecamer and tests chaperone-like activity in yeast. Those experiments connect a particular protein preparation to an assembly and a heterologous assay outcome. Whether endogenous human lengsin reorganizes lens fiber filaments remains open. [Primary study](https://pubmed.ncbi.nlm.nih.gov/17010935/)
+
+## Reproduction and review
+
+The [source list](sources.tsv) gives the exact requests made on 2026-12-06 UTC. To repeat them, run the command below from this directory. The new directory keeps live responses separate from the original evidence.
+
+```sh
+out=$(mktemp -d)
+while IFS="$(printf '\t')" read -r name url; do
+  curl --fail --show-error --silent --location "$url" --output "$out/$name" || exit 1
+done < sources.tsv
+```
+
+Two distinct reviewers must each record a date, revision, sources checked, and disposition before this dossier counts toward the milestone.
+
+| Reviewer | Date | Revision | Sources checked and disposition |
+| --- | --- | --- | --- |
+| | | | |
+| | | | |

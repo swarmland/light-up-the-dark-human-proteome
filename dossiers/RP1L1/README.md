@@ -29,5 +29,5 @@ Each of two distinct reviewers records the date, revision and outcome before thi
 
 | Reviewer | Date | Revision | Sources checked and discrepancies |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author self-review | 2026-12-06 | [2bb189e3](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/2bb189e317b0910660b6b23bf79c849dfc097c94) | Repeated all six requests in [sources.tsv](sources.tsv). The downloaded records matched the saved evidence for the checks performed. Verified the full reference chain, model coverage and confidence, domains, tissue RNA and association scores. |
 | | | | |

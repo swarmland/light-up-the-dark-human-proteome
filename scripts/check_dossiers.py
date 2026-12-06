@@ -42,11 +42,44 @@ def check_dossier(directory):
 
 
 def check_template(path):
-    content = path.read_text()
-    for category in ("Structure", "Domain", "Expression", "Interaction"):
-        if f"| {category} |" not in content:
-            raise ValueError(f"{path}: missing {category} evidence row")
-    if "## Review" not in content:
+    lines = path.read_text().splitlines()
+    tables = []
+    rows = []
+    for line in lines + [""]:
+        line = line.strip()
+        if line.startswith("|") and line.endswith("|"):
+            rows.append([cell.strip() for cell in line[1:-1].split("|")])
+        elif rows:
+            tables.append(rows)
+            rows = []
+
+    required = [
+        ("Organism", "Gene identifier", "Canonical UniProt accession and record link",
+         "Sequence version", "Isoform studied"),
+        ("Category", "Observation or claim", "Exact source", "Experimental or predicted",
+         "Search log ID", "Limitations"),
+        ("Search ID", "Database and release if available", "Exact query or command",
+         "Retrieved at (UTC)", "Outcome and saved evidence"),
+        ("Reviewer identity", "Date (UTC)", "Revision checked", "Records and claims verified",
+         "Discrepancies and disposition"),
+    ]
+    for columns in required:
+        table = next((t for t in tables if set(columns) <= set(t[0])), None)
+        if table is None:
+            raise ValueError(f"{path}: missing required columns in {columns[0]} table")
+        header, *body = table
+        if not body or not all(re.fullmatch(r":?-{3,}:?", cell) for cell in body[0]):
+            raise ValueError(f"{path}: missing Markdown table separator")
+        if any(len(row) != len(header) for row in body):
+            raise ValueError(f"{path}: inconsistent row width in {columns[0]} table")
+        data = body[1:]
+        if "Category" in header:
+            categories = {row[header.index("Category")] for row in data}
+            if not {"Structure", "Domain", "Expression", "Interaction"} <= categories:
+                raise ValueError(f"{path}: missing evidence category")
+        if "Reviewer identity" in header and (len(data) < 2 or any(any(row) for row in data)):
+            raise ValueError(f"{path}: expected at least two blank reviewer rows")
+    if "## Review" not in lines:
         raise ValueError(f"{path}: missing review section")
 
 

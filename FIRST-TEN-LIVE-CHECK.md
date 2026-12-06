@@ -1,5 +1,9 @@
 # First-ten source repeatability check
 
+The [updated review checkout](https://github.com/swarmland/light-up-the-dark-human-proteome/tree/f737b0556f5aeee0bd7da593201e8c23e22298ff) covers 72 records. Only the LRMDA tree changed after the 71-record revision. From 18:19:12 to 18:19:17 UTC on 2026-12-06, the LRMDA verifier passed on seven new responses including the PMEL and pH study citation. Git tree comparison confirmed the remaining nine dossiers matched their audited revisions. The [per-file transcript](FIRST-TEN-LIVE-RESULTS.tsv) combines the current LRMDA results with those earlier runs.
+
+## Earlier revision with 71 sources
+
 The [current checkout](https://github.com/swarmland/light-up-the-dark-human-proteome/tree/5f567ccf6ace2a0ebc4fc279aacaec1cccad3ba6) covers 71 records. Only the TCHHL1 tree changed since the 70-record run below. Its complete seven-record manifest was downloaded again between 18:15:29 and 18:15:34 UTC on 2026-12-06. The fresh verifier passed, including the added human keratinocyte study citation. The other nine dossier trees matched the previous revision byte for byte and retain the results from their earlier observation window. The [per-file transcript](FIRST-TEN-LIVE-RESULTS.tsv) combines those nine runs with the new TCHHL1 run.
 
 ## Earlier run with 70 responses

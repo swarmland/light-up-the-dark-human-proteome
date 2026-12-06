@@ -1,0 +1,72 @@
+[
+  {
+    "file": "AF-Q5T1H1-F1-model_v6.cif.gz",
+    "accession": "Q5T1H1",
+    "crc64": "71119473EA872B00",
+    "start": 1,
+    "end": 1400
+  },
+  {
+    "file": "AF-Q5T1H1-F2-model_v6.cif.gz",
+    "accession": "Q5T1H1",
+    "crc64": "71119473EA872B00",
+    "start": 201,
+    "end": 1600
+  },
+  {
+    "file": "AF-Q5T1H1-F3-model_v6.cif.gz",
+    "accession": "Q5T1H1",
+    "crc64": "71119473EA872B00",
+    "start": 401,
+    "end": 1800
+  },
+  {
+    "file": "AF-Q5T1H1-F4-model_v6.cif.gz",
+    "accession": "Q5T1H1",
+    "crc64": "71119473EA872B00",
+    "start": 601,
+    "end": 2000
+  },
+  {
+    "file": "AF-Q5T1H1-F5-model_v6.cif.gz",
+    "accession": "Q5T1H1",
+    "crc64": "71119473EA872B00",
+    "start": 801,
+    "end": 2200
+  },
+  {
+    "file": "AF-Q5T1H1-F6-model_v6.cif.gz",
+    "accession": "Q5T1H1",
+    "crc64": "71119473EA872B00",
+    "start": 1001,
+    "end": 2400
+  },
+  {
+    "file": "AF-Q5T1H1-F7-model_v6.cif.gz",
+    "accession": "Q5T1H1",
+    "crc64": "71119473EA872B00",
+    "start": 1201,
+    "end": 2600
+  },
+  {
+    "file": "AF-Q5T1H1-F8-model_v6.cif.gz",
+    "accession": "Q5T1H1",
+    "crc64": "71119473EA872B00",
+    "start": 1401,
+    "end": 2800
+  },
+  {
+    "file": "AF-Q5T1H1-F9-model_v6.cif.gz",
+    "accession": "Q5T1H1",
+    "crc64": "71119473EA872B00",
+    "start": 1601,
+    "end": 3000
+  },
+  {
+    "file": "AF-Q5T1H1-F10-model_v6.cif.gz",
+    "accession": "Q5T1H1",
+    "crc64": "71119473EA872B00",
+    "start": 1801,
+    "end": 3165
+  }
+]

@@ -29,3 +29,14 @@ assert read("atlas")["RNA tissue specific nTPM"]["skin 1"] == "639.5"
 edge, = [row for row in read("partners") if row["preferredName_B"] == "KPRP"]
 assert [edge[k] for k in ("score", "escore", "ascore", "tscore")] == [0.925, 0.453, 0.738, 0.522]
 print("Verified canonical sequence and structure, family, expression and interaction records.")
+
+header, *residues = (root / "historical.fa").read_text().splitlines()
+historical = "".join(residues)
+canonical = identity["sequence"]["value"]
+assert header.split()[0] == ">AAB83961.1" and "partial [Homo sapiens]" in header
+assert len(historical) == 112
+assert canonical.count(historical[:104]) == 1 and canonical[130:234] == historical[:104]
+assert historical[104:] == "KSRSPALL" and canonical[234:] == "RSRGPACCDHEDDCCC"
+assert any(c["commentType"] == "SEQUENCE CAUTION" and c["sequence"] == "AAB83961.1"
+           and c["sequenceCautionType"] == "Frameshift" for c in identity["comments"])
+print("Verified the unique historical XP32 overlap, divergent tail and annotated frameshift caution.")

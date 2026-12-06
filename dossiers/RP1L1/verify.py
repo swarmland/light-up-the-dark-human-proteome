@@ -30,3 +30,8 @@ assert read("atlas")["RNA tissue specific nTPM"]["retina"] == "41.0"
 edge, = [row for row in read("partners") if row["preferredName_B"] == "MSRA"]
 assert [edge[k] for k in ("score", "tscore", "ascore", "escore")] == [0.946, 0.945, 0.075, 0]
 print("Verified the full reference chain, model coverage and confidence, domains, tissue RNA and association scores.")
+
+study = read("study")["result"]["19657028"]
+citations = {(item["idtype"], item["value"]) for item in study["articleids"]}
+assert {("pubmed", "19657028"), ("pmc", "PMC2748320"), ("doi", "10.1523/JNEUROSCI.5854-08.2009")} <= citations
+print("Verified the mouse rod physiology and association study citation.")

@@ -29,5 +29,5 @@ Two distinct reviewers record their checks before the dossier counts toward the 
 
 | Reviewer | Date | Revision | Sources checked and discrepancies |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author self-review | 2026-12-06 | [3ef49865](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/3ef49865d6ab4dc654136e05d6c2235486a76966) | Repeated all six requests in [sources.tsv](sources.tsv). The downloaded records matched the saved evidence for the checks performed. Verified reference identity, structural coverage and confidence, domain boundaries, RNA and network evidence. |
 | | | | |

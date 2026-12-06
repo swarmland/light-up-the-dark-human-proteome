@@ -1,0 +1,73 @@
+PCARE	identity.json	identical
+PCARE	model.json	identical
+PCARE	domains.json	identical
+PCARE	atlas.json	identical
+PCARE	partners.json	identical
+PCARE	refseq.fa	outer whitespace only
+PCARE	verifier	passed
+PRCD	identity.json	identical
+PRCD	model.json	identical
+PRCD	domains.json	identical
+PRCD	atlas.json	identical
+PRCD	partners.json	identical
+PRCD	refseq.fa	outer whitespace only
+PRCD	verifier	passed
+BAIAP2L2	identity.json	identical
+BAIAP2L2	model.json	identical
+BAIAP2L2	domains.json	identical
+BAIAP2L2	atlas.json	identical
+BAIAP2L2	partners.json	identical
+BAIAP2L2	refseq.fa	outer whitespace only
+BAIAP2L2	verifier	passed
+GRIFIN	identity.json	identical
+GRIFIN	model.json	identical
+GRIFIN	domains.json	identical
+GRIFIN	atlas.json	identical
+GRIFIN	partners.json	identical
+GRIFIN	refseq.fa	outer whitespace only
+GRIFIN	verifier	passed
+FAM161A	identity.json	identical
+FAM161A	model.json	identical
+FAM161A	domains.json	identical
+FAM161A	atlas.json	identical
+FAM161A	partners.json	identical
+FAM161A	refseq.fa	outer whitespace only
+FAM161A	verifier	passed
+EYS	identity.json	identical
+EYS	model.json	identical
+EYS	domains.json	identical
+EYS	atlas.json	identical
+EYS	partners.json	identical
+EYS	refseq.fa	outer whitespace only
+EYS	canonical.fa	outer whitespace only
+EYS	archive-coverage.json	identical
+EYS	verifier	passed
+STRC	identity.json	identical
+STRC	model.json	identical
+STRC	domains.json	identical
+STRC	atlas.json	identical
+STRC	partners.json	identical
+STRC	refseq.fa	outer whitespace only
+STRC	genes.json	content differs
+STRC	verifier	passed
+CNFN	identity.json	identical
+CNFN	model.json	identical
+CNFN	domains.json	identical
+CNFN	atlas.json	identical
+CNFN	partners.json	identical
+CNFN	refseq.fa	outer whitespace only
+CNFN	verifier	passed
+UPK3B	identity.json	identical
+UPK3B	model.json	identical
+UPK3B	domains.json	identical
+UPK3B	atlas.json	identical
+UPK3B	partners.json	identical
+UPK3B	refseq.fa	outer whitespace only
+UPK3B	verifier	passed
+NYX	identity.json	identical
+NYX	model.json	identical
+NYX	domains.json	identical
+NYX	atlas.json	identical
+NYX	partners.json	identical
+NYX	refseq.fa	outer whitespace only
+NYX	verifier	passed

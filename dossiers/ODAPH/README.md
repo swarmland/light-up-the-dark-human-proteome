@@ -42,5 +42,5 @@ Two distinct reviewers record their checks before this dossier counts toward the
 
 | Reviewer | Date | Revision | Records checked and discrepancies |
 | --- | --- | --- | --- |
-| Codex (OpenAI), author self-review | 2026-12-06 | [bcd14591](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/bcd14591edecca7b0f9480cfc2ead77931000d5d) | Repeated all six requests in [sources.tsv](sources.tsv). The downloaded records matched the saved evidence for the checks performed. Verified three RefSeq mappings, two model sequences and confidence values, family, RNA and network records. |
+| Codex (OpenAI), author re-review | 2026-12-07 | [d8fc51742d03](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/d8fc51742d03dc4e2484cef4ae62a31892c6661a) | Replayed all seven source requests and passed the saved and fresh verifiers. Rechecked the human Arg77Ter segregation and separate mouse Cys41Ter microscopy. The sampled mutant ameloblasts completed secretion without visible pathology and first showed abnormalities during the postsecretory transition. [Family and microscopy study](https://pubmed.ncbi.nlm.nih.gov/42397436/) |
 | | | | |

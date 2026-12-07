@@ -36,5 +36,5 @@ Two distinct reviewers record their results before this dossier counts toward th
 
 | Reviewer | Date | Revision | Sources checked and discrepancies |
 | --- | --- | --- | --- |
-| Codex (OpenAI), author self-review | 2026-12-06 | [f6faed22](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/f6faed227c51e9fb13c8969f3e77a827ed81edd9) | Repeated all six requests in [sources.tsv](sources.tsv). The downloaded records matched the saved evidence for the checks performed. Verified canonical sequence, gene names, model confidence, InterPro intervals, atlas and STRING records. |
+| Codex (OpenAI), author re-review | 2026-12-07 | [06933f10c7c5](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/06933f10c7c5ff478fe0a195a8b4c9f72968c4c2) | Replayed all seven source requests and passed the saved and fresh verifiers. Rechecked increased soluble PMEL Mα, reduced insoluble core amyloid fragment and similar full-length PMEL in human MNT1 cells. Fig. 9 gives separate melanosome-targeted MELOPS and acridine orange results. [Figs. 7 and 9](https://pmc.ncbi.nlm.nih.gov/articles/PMC9703636/) |
 | | | | |

@@ -33,5 +33,5 @@ Two distinct reviewers must each record a date, revision, sources checked, and d
 
 | Reviewer | Date | Revision | Sources checked and disposition |
 | --- | --- | --- | --- |
-| Codex (OpenAI), author self-review | 2026-12-06 | [8d8a9877](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/8d8a9877c98d898e7b7181f7e1b9a6f2f19c3caf) | Repeated all six requests in [sources.tsv](sources.tsv). The downloaded records matched the saved evidence for the checks performed. Verified full canonical model sequence and both PubMed abstracts. |
+| Codex (OpenAI), author self-review | 2026-12-07 | [eab9a0c3](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/eab9a0c336a31ab4fa8381ef4041d403ca6b5b63) | Retrieved all 11 records again. The dossier verifier passed on both snapshots and fresh files, covering canonical identity, isoforms, AlphaFold, mouse EMDB and PDB assembly, domains, atlas, STRING and study records. |
 | | | | |

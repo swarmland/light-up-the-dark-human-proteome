@@ -26,7 +26,7 @@ To repeat the literature check, open the Results section accompanying Fig. 5, co
 
 ## Reproduction and review
 
-The [six queries](sources.tsv) were run on 2026-12-06 UTC. From this directory, repeat them into a fresh directory and verify the values.
+The [seven queries](sources.tsv) were run on 2026-12-06 UTC. From this directory, repeat them into a fresh directory and verify the values.
 
 ```sh
 out=$(mktemp -d)

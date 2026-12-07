@@ -1,0 +1,300 @@
+LOCUS       NM_001031726            4412 bp    mRNA    linear   PRI 02-SEP-2020
+DEFINITION  Homo sapiens chromosome 19 open reading frame 12 (C19orf12),
+            transcript variant 1, mRNA.
+ACCESSION   NM_001031726
+VERSION     NM_001031726.3
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (bases 1 to 4412)
+  AUTHORS   Li SJ, Wang LL, Qin LZ, Wang XJ, Zhang JW and Li W.
+  TITLE     [Pedigree analysis of C19ORF12 p.Asp18Tyr mutation in a family with
+            mitochondrial membrane protein associated neurodegeneration]
+  JOURNAL   Zhonghua Yi Xue Za Zhi 99 (37), 2926-2931 (2019)
+   PUBMED   31607023
+  REMARK    GeneRIF: pathogenic mutation in C19ORF12 gene (exon2, c.2327C>T,
+            p.P776L) was identified from the patients according to the American
+            College of Medical Genetics and Genomics (ACMG) guideline
+REFERENCE   2  (bases 1 to 4412)
+  AUTHORS   Khani M, Alavi A, Shamshiri H, Zamani B, Hassanpour H, Kazemi MH,
+            Nafissi S and Elahi E.
+  TITLE     Mutation screening of SLC52A3, C19orf12, and TARDBP in Iranian ALS
+            patients
+  JOURNAL   Neurobiol. Aging 75, 225 (2019)
+   PUBMED   30553531
+  REMARK    GeneRIF: and justification for screening C19orf12 was known
+            contribution of mitochondrial dysfunction to ALS etiology
+REFERENCE   3  (bases 1 to 4412)
+  AUTHORS   Akcakaya NH, Haryanyan G, Mercan S, Sozer N, Ali A, Tombul T, Ozbek
+            U, Ugur Iseri SA and Yapici Z.
+  TITLE     Clinical and genetic spectrum of an orphan disease MPAN: a series
+            with new variants and a novel phenotype
+  JOURNAL   Neurol. Neurochir. Pol. 53 (6), 476-483 (2019)
+   PUBMED   31804703
+REFERENCE   4  (bases 1 to 4412)
+  AUTHORS   Deschauer M, Gaul C, Behrmann C, Prokisch H, Zierz S and Haack TB.
+  TITLE     C19orf12 mutations in neurodegeneration with brain iron
+            accumulation mimicking juvenile amyotrophic lateral sclerosis
+  JOURNAL   J. Neurol. 259 (11), 2434-2439 (2012)
+   PUBMED   22584950
+  REMARK    GeneRIF: Sequence analysis of C19orf12 revealed a novel mutation,
+            p.Gly66del, in patients with neurodegeneration with brain iron
+            accumulation mimicking juvenile amyotrophic lateral sclerosis.
+REFERENCE   5  (bases 1 to 4412)
+  AUTHORS   Hartig MB, Iuso A, Haack T, Kmiec T, Jurkiewicz E, Heim K, Roeber
+            S, Tarabin V, Dusi S, Krajewska-Walasek M, Jozwiak S, Hempel M,
+            Winkelmann J, Elstner M, Oexle K, Klopstock T, Mueller-Felber W,
+            Gasser T, Trenkwalder C, Tiranti V, Kretzschmar H, Schmitz G, Strom
+            TM, Meitinger T and Prokisch H.
+  TITLE     Absence of an orphan mitochondrial protein, c19orf12, causes a
+            distinct clinical subtype of neurodegeneration with brain iron
+            accumulation
+  JOURNAL   Am. J. Hum. Genet. 89 (4), 543-550 (2011)
+   PUBMED   21981780
+  REMARK    GeneRIF: orphan mitochondrial protein c19orf12 absence causes a
+            distinct clinical subtype of neurodegeneration with brain iron
+            accumulation
+REFERENCE   6  (bases 1 to 4412)
+  AUTHORS   Meilleur KG, Traore M, Sangare M, Britton A, Landoure G, Coulibaly
+            S, Niare B, Mochel F, La Pean A, Rafferty I, Watts C, Shriner D,
+            Littleton-Kearney MT, Blackstone C, Singleton A and Fischbeck KH.
+  TITLE     Hereditary spastic paraplegia and amyotrophy associated with a
+            novel locus on chromosome 19
+  JOURNAL   Neurogenetics 11 (3), 313-318 (2010)
+   PUBMED   20039086
+REFERENCE   7  (bases 1 to 4412)
+  AUTHORS   Gregory,A., Hartig,M., Prokisch,H., Kmiec,T., Hogarth,P. and
+            Hayflick,S.J.
+  TITLE     Mitochondrial Membrane Protein-Associated Neurodegeneration
+  JOURNAL   (in) Adam MP, Ardinger HH, Pagon RA, Wallace SE, Bean LJH, Stephens
+            K and Amemiya A (Eds.);
+            GENEREVIEWS((R));
+            (1993)
+   PUBMED   24575447
+REFERENCE   8  (bases 1 to 4412)
+  AUTHORS   Gregory,A. and Hayflick,S.
+  TITLE     Neurodegeneration with Brain Iron Accumulation Disorders Overview
+  JOURNAL   (in) Adam MP, Ardinger HH, Pagon RA, Wallace SE, Bean LJH, Stephens
+            K and Amemiya A (Eds.);
+            GENEREVIEWS((R));
+            (1993)
+   PUBMED   23447832
+REFERENCE   9  (bases 1 to 4412)
+  AUTHORS   Hedera,P.
+  TITLE     Hereditary Spastic Paraplegia Overview
+  JOURNAL   (in) Adam MP, Ardinger HH, Pagon RA, Wallace SE, Bean LJH, Stephens
+            K and Amemiya A (Eds.);
+            GENEREVIEWS((R));
+            (1993)
+   PUBMED   20301682
+REFERENCE   10 (bases 1 to 4412)
+  AUTHORS   Klein,C., Lohmann,K., Marras,C. and Munchau,A.
+  TITLE     Hereditary Dystonia Overview
+  JOURNAL   (in) Adam MP, Ardinger HH, Pagon RA, Wallace SE, Bean LJH, Stephens
+            K and Amemiya A (Eds.);
+            GENEREVIEWS((R));
+            (1993)
+   PUBMED   20301334
+COMMENT     VALIDATED REFSEQ: This record has undergone validation or
+            preliminary review. The reference sequence was derived from
+            BI753584.1, DA708831.1, AC010513.6 and AC010644.7.
+
+            [WARNING] On Nov 30, 2020 this sequence was replaced by
+            NM_001031726.4.
+
+            On Dec 24, 2011 this sequence version replaced NM_001031726.2.
+
+            Summary: This gene encodes a small transmembrane protein. Mutations
+            in this gene are a cause of neurodegeneration with brain iron
+            accumulation-4 (NBIA4), but the specific function of the encoded
+            protein is unknown. Alternatively spliced transcript variants
+            encoding multiple isoforms have been observed for this gene.
+            [provided by RefSeq, Dec 2011].
+
+            Transcript Variant: This variant (1) encodes the longest isoform
+            (1).
+
+            Sequence Note: This RefSeq record was created from transcript and
+            genomic sequence data to make the sequence consistent with the
+            reference genome assembly. The genomic coordinates used for the
+            transcript record were based on transcript alignments.
+
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+
+            ##Evidence-Data-START##
+            Transcript exon combination :: BI753584.1, SRR1803614.183537.1
+                                           [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA1968540, SAMEA1968968
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+            COMPLETENESS: complete on the 3' end.
+PRIMARY     REFSEQ_SPAN         PRIMARY_IDENTIFIER PRIMARY_SPAN        COMP
+            1-7                 BI753584.1         1-7
+            8-559               DA708831.1         1-552
+            560-2755            AC010513.6         33382-35577
+            2756-4412           AC010644.7         35301-36957         c
+FEATURES             Location/Qualifiers
+     source          1..4412
+                     /organism="Homo sapiens"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:9606"
+                     /chromosome="19"
+                     /map="19q12"
+     gene            1..4412
+                     /gene="C19orf12"
+                     /gene_synonym="MPAN; NBIA3; NBIA4; SPG43"
+                     /note="chromosome 19 open reading frame 12"
+                     /db_xref="GeneID:83636"
+                     /db_xref="HGNC:HGNC:25443"
+                     /db_xref="MIM:614297"
+     exon            1..150
+                     /gene="C19orf12"
+                     /gene_synonym="MPAN; NBIA3; NBIA4; SPG43"
+                     /inference="alignment:Splign:2.1.0"
+     misc_feature    122..124
+                     /gene="C19orf12"
+                     /gene_synonym="MPAN; NBIA3; NBIA4; SPG43"
+                     /note="upstream in-frame stop codon"
+     CDS             128..586
+                     /gene="C19orf12"
+                     /gene_synonym="MPAN; NBIA3; NBIA4; SPG43"
+                     /note="isoform 1 is encoded by transcript variant 1;
+                     protein C19orf12; neurodegeneration with brain iron
+                     accumulation 3; membrane protein-associated
+                     neurodegeneration"
+                     /codon_start=1
+                     /product="protein C19orf12 isoform 1"
+                     /protein_id="NP_001026896.2"
+                     /db_xref="CCDS:CCDS42542.1"
+                     /db_xref="GeneID:83636"
+                     /db_xref="HGNC:HGNC:25443"
+                     /db_xref="MIM:614297"
+                     /translation="MERLKSHKPATMTIMVEDIMKLLCSLSGERKMKAAVKHSGKGAL
+                     VTGAMAFVGGLVGGPPGLAVGGAVGGLLGAWMTSGQFKPVPQILMELPPAEQQRLFNE
+                     AAAIIRHLEWTDAVQLTALVMGSEALQQQLLAMLVNYVTKELRAEIQYDD"
+     misc_feature    278..340
+                     /gene="C19orf12"
+                     /gene_synonym="MPAN; NBIA3; NBIA4; SPG43"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9NSK7.3);
+                     transmembrane region"
+     exon            151..320
+                     /gene="C19orf12"
+                     /gene_synonym="MPAN; NBIA3; NBIA4; SPG43"
+                     /inference="alignment:Splign:2.1.0"
+     exon            321..4412
+                     /gene="C19orf12"
+                     /gene_synonym="MPAN; NBIA3; NBIA4; SPG43"
+                     /inference="alignment:Splign:2.1.0"
+     regulatory      2116..2121
+                     /regulatory_class="polyA_signal_sequence"
+                     /gene="C19orf12"
+                     /gene_synonym="MPAN; NBIA3; NBIA4; SPG43"
+                     /note="hexamer: AATAAA"
+     polyA_site      2139
+                     /gene="C19orf12"
+                     /gene_synonym="MPAN; NBIA3; NBIA4; SPG43"
+                     /note="major polyA site"
+     regulatory      3691..3696
+                     /regulatory_class="polyA_signal_sequence"
+                     /gene="C19orf12"
+                     /gene_synonym="MPAN; NBIA3; NBIA4; SPG43"
+                     /note="hexamer: AATAAA"
+     polyA_site      3722
+                     /gene="C19orf12"
+                     /gene_synonym="MPAN; NBIA3; NBIA4; SPG43"
+     polyA_site      4261
+                     /gene="C19orf12"
+                     /gene_synonym="MPAN; NBIA3; NBIA4; SPG43"
+     regulatory      4317..4322
+                     /regulatory_class="polyA_signal_sequence"
+                     /gene="C19orf12"
+                     /gene_synonym="MPAN; NBIA3; NBIA4; SPG43"
+                     /note="hexamer: ATTACA"
+     polyA_site      4326
+                     /gene="C19orf12"
+                     /gene_synonym="MPAN; NBIA3; NBIA4; SPG43"
+     polyA_site      4361
+                     /gene="C19orf12"
+                     /gene_synonym="MPAN; NBIA3; NBIA4; SPG43"
+ORIGIN
+        1 caagagcagg cctggagacc cgggagtgcc ttggggagag ggtccccgcc ctgccgggag
+       61 cccggccctc ccggtgccgg ggtggacact gttagtgtag tcattgtccc tatggagaaa
+      121 ctgaggcatg gagaggctga agtcacacaa gcccgccacg atgactatca tggtggagga
+      181 catcatgaag ctgctgtgct ccctttctgg ggagaggaag atgaaggcgg ctgtcaagca
+      241 ctctgggaag ggtgccctgg tcacaggggc catggccttc gtcgggggtt tggtgggcgg
+      301 cccaccggga ctcgccgttg ggggggctgt cggggggctg ttaggtgcct ggatgacaag
+      361 tggacagttt aagccggttc ctcagatcct aatggagctg ccccctgccg agcaacagag
+      421 gctctttaac gaagccgcag ccatcatcag gcacctggag tggacggacg ccgtgcagct
+      481 gaccgcgctg gtcatgggca gcgaggccct gcagcagcag ctgctggcca tgctggtgaa
+      541 ctacgtcacc aaggagctgc gggccgagat ccagtatgat gactaggccg cacctccggg
+      601 gaggtggggg gcccctttaa atgactctgt gattctgaag aggtggcttg ggagttggga
+      661 gaagcccagc ggatgccccc tggggaatct ccacatcatc agtgtattac tagtaatgtc
+      721 ccgctggaga ggccaccgct gtgcagtgtc atgttccaga aattactgat gaagcagcat
+      781 gtgttggtgg catgtgcact ggcctgccat gacagccctc tgactggccc cccagtgaag
+      841 agtaaaggcc tgcctgccgc aggcttcgga ggcgtctgct gagtcctctc acccgcatgg
+      901 gtctggggaa gtgatcacgc tcagccgacg gtctgaccac acttcatcct ccccccgggg
+      961 ccttctcatc ttgggagatg actcctcttc agagcacctg ctgcaggact ggatcccacc
+     1021 cccctgcagg tcctggggtc tcagggcctt ggagcagccc atgctggaat catgtttacc
+     1081 tcctagtgca accgtcccct acccagggac tgtcgaatgg ccccacggag gggacgggcg
+     1141 gcctgctgag tgaagccaca aataccgagt ggacttgacc ccggccccca ctaggctgca
+     1201 cacctagact cgccctgcca gggcctcgct cttcccatct gaaaagtcct ggtagttctt
+     1261 gaggtttact tctcaaatga aatattttta gtaaaaagta caggtatatc tcggagatat
+     1321 tgtgggttca gttccagacc acctcggtaa agccaacatc acaataaagc aaggaagcgc
+     1381 attgttttag tttcccagtg catctaagtc atgtttactg catattgcag tccactaaat
+     1441 gtgcaatagc attatgtcta acaaatgtac aaaccttaat ttaaaaatat ttactgttca
+     1501 aaatgctgac acagaaacgc aaagtgagca catgctgttg gaaaatggtg ccaaatagac
+     1561 ttgcctgatg ccaggctgct acaaaccttc aatttaaaaa aaaaacacag tattcacaaa
+     1621 gcatagtaga atgaggtatg cctgtattgc tctttctgaa gtggtgtgat ataaaccatc
+     1681 tctaagaaat gtttctaccc taaagatttc cccagtacag tcagctctcc gtaactgtgg
+     1741 tctccacatt tagatccaac cagccttgga taggaaatat ttgaaaaaag aaattgcatt
+     1801 ggtactgaac acgtacagac ctttttttct tgccattatt ccctaaacaa tatggtgtag
+     1861 catatttaca tagcatttat attgtatttg gtattataag aaatctagag atgatttaaa
+     1921 ttatacagga aggtgtgcgt aggttacgtg caaacgctat gccattgccc atcagggact
+     1981 tgagcatcct cagatgtcgg tgtctgaggg ttgaggttgc agtcctggaa cccatccccc
+     2041 atggatactg aggcatagct gtactgtgtg ttttcacttt gctttcagaa ctacgacttg
+     2101 aatgtgatcg attacaataa atgtttttct aaaaagccat tttcccacat attatgtgta
+     2161 aaatatctct aatattcaaa gtcttacaaa tggaacaaga gggaaggtac cagatttgtg
+     2221 gctttaaaga atgcaagagt aggtcaggtg aggtggctca tgcttgtaat gtcggcactt
+     2281 ttggaggcca aagtgggagg atcgcttgag gccaagagtt tgaaactagc ctgggcaata
+     2341 tagtgagacc tccatctcta caaaaaatgt tattccttgg tccccaggtc ctggggcagg
+     2401 gcagggactt ggggctctcc tctcaggccc tggaggctcg gagggaggca cttctgctga
+     2461 ggccctgctt ataggaaagc tcagtatcct ggcacctcca tgtgtgtaag gacgtcaggg
+     2521 tgaattataa cccatggtga ttaaggaagg gccgagcctt tctcttgcag agcgattgct
+     2581 cttctgctgg cctcgtctag cacaaatcag gtgccctagc acaggccaca ctcctggagt
+     2641 taatgaagcc actttaatca tttatatgcc acttaagttg atgggggaca gggcaggggt
+     2701 gggaaggagg ggttgtctgt ctgtgaaaac tgagtgtggc ttttcttgtt gaactgatca
+     2761 ttcctgctct tcctgcaaat aagtcctgca tacggaccct ggaactaaaa atggaaaatc
+     2821 agagcatgcc ccctcccaat tttgtatagc tttagtgggc tctaaagttg cccgttttta
+     2881 gtgtgaagga aaaaacgttg atttgcagat atcgtgagaa tgaaacctca acaaagatgt
+     2941 ttggttcagt gcttcaaagt tgggggacac tttttccatg ttgaacaaat gccaacttct
+     3001 ccggttgctt acagcaaatc cttctggaac aatcggggct gaaattgagt tgcctttgtt
+     3061 aggcgattgg gccccattca ttcttactcg tgcatcaggt cctggtctgt gtcaggccca
+     3121 ggggacacag gtggtcccag ctcagaggcc cagtgtccac tgcagcccct cccacagcct
+     3181 gcccacccct actgcaggga aaaatgccca gggaggagat ggtccaactc ctgatcagtt
+     3241 ttgtgtccga tggagcaggc cttgctgagt gaagacactg gaactagctg ggtcctgggg
+     3301 tgacttggag gctttgggcc taaaagggca gcctgaacct ggagtcttat ctcccccagg
+     3361 agccgaaagc acttttcttg atttccccca ggaaatcaag cgctgcttct cagctcctgt
+     3421 ggttttagta tttatatatc tgtatcttct ttgtagaaat ttatttattt ttgaataagt
+     3481 aatacctgcc tggtacaaaa tttaaaaggt acgggagggc gcaagctgca agggaaggcc
+     3541 tgctcctatg ccgaccccag aggcagccac tgttaccaat ttcatgtgta ttcctttaac
+     3601 tctgttttaa agtaagtctc tgaaaactgt tcatttcctt ttgtcagtat ttgttgctga
+     3661 aaacctagaa aaacccagaa aatataatga aataaaaact acaaatttca caacccagaa
+     3721 aactgctggt aacagatttg gtgtctttcc tgcaattgtt ttaatgctat gtaggtacac
+     3781 atatattttt ttcttttttt cttttttttt tttttgagat ggagtctcgc actgtcgccc
+     3841 gggctggagt gcagtagcgc gatcttggtt cactgcaagc tctgcctcct gggttcaagc
+     3901 cattctcctg cctcagcctc ccgagtagct ttgactacag tcgcccgcca ccatgcccgg
+     3961 ctaattttta tttttttatt ttttttttat ttttagtaga gacggggttt caccatgtta
+     4021 gccaggatgg tctcaatctc cttacctcgt gatctgccca cctcagcctc ccaaagtgct
+     4081 gggattacag gcgtgagcca ctgcgcccgg cctatgtatg tatatttcta acgtacttgc
+     4141 cttcttatcc tatatgcccc tttgaacacc tgtatcaatg aatgttaaat aatatttttg
+     4201 atgtaattta aaattccttg taaatatttg taatggctgc ataatattcc actgtgccta
+     4261 accatgtgcc tggtgtgaat tccatttgtg gatttttact actgtaatgc tgaagtatta
+     4321 cagtaatact gtgttaatat tctctttatt gaattctggt atatagtctt tgggattcat
+     4381 tcctcaaagt gaaattgctg gatttaaaag ta
+//

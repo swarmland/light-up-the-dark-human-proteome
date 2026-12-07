@@ -35,6 +35,10 @@ assert atlas["RNA tissue specific nTPM"]["kidney"] == "98.7"
 edge, = [e for e in record("partners") if e["preferredName_B"] == "MMP20"]
 assert (edge["stringId_A"], edge["ncbiTaxonId"], edge["score"], edge["escore"], edge["tscore"]) == ("9606.ENSP00000379619", 9606, 0.968, 0, 0.968)
 studies = record("studies")["result"]
-for pmid, doi in [("19853237", "10.1016/j.ajhg.2009.09.014"), ("35181734", "10.1038/s41598-022-06751-1")]:
+for pmid, doi in [
+    ("19853237", "10.1016/j.ajhg.2009.09.014"),
+    ("35181734", "10.1038/s41598-022-06751-1"),
+    ("42045401", "10.1007/s00223-026-01521-x"),
+]:
     assert doi in {i["value"] for i in studies[pmid]["articleids"] if i["idtype"] == "doi"}
-print("Verified WDR72 sequence, model, family boundaries, RNA, association scores and two primary citations.")
+print("Verified WDR72 sequence, model, family boundaries, RNA, association scores and three primary citations.")

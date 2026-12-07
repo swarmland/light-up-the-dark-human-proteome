@@ -23,4 +23,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [5eebc0d2c2](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/5eebc0d2c2dcb7dda9946380484c00ac7151eb02) | Replayed eight public records. Verified Arg176Ter and all 336 canonical residues, then checked the original group D patient complementation and the independent targeted matrix reporter measurements. |

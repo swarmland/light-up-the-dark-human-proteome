@@ -1,0 +1,305 @@
+LOCUS       NM_020198               3283 bp    mRNA    linear   PRI 13-MAR-2026
+DEFINITION  Homo sapiens coiled-coil domain containing 47 (CCDC47), transcript
+            variant 1, mRNA.
+ACCESSION   NM_020198
+VERSION     NM_020198.3
+KEYWORDS    RefSeq; MANE Select.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (bases 1 to 3283)
+  AUTHORS   Smalinskaite,L., Kim,M.K., Lewis,A.J.O., Keenan,R.J. and Hegde,R.S.
+  TITLE     Mechanism of an intramembrane chaperone for multipass membrane
+            proteins
+  JOURNAL   Nature 611 (7934), 161-166 (2022)
+   PUBMED   36261528
+REFERENCE   2  (bases 1 to 3283)
+  AUTHORS   Sundaram,A., Yamsek,M., Zhong,F., Hooda,Y., Hegde,R.S. and
+            Keenan,R.J.
+  TITLE     Substrate-driven assembly of a translocon for multipass membrane
+            proteins
+  JOURNAL   Nature 611 (7934), 167-172 (2022)
+   PUBMED   36261522
+REFERENCE   3  (bases 1 to 3283)
+  AUTHORS   Cho,N.H., Cheveralls,K.C., Brunner,A.D., Kim,K., Michaelis,A.C.,
+            Raghavan,P., Kobayashi,H., Savy,L., Li,J.Y., Canaj,H., Kim,J.Y.S.,
+            Stewart,E.M., Gnann,C., McCarthy,F., Cabrera,J.P., Brunetti,R.M.,
+            Chhun,B.B., Dingle,G., Hein,M.Y., Huang,B., Mehta,S.B.,
+            Weissman,J.S., Gomez-Sjoberg,R., Itzhak,D.N., Royer,L.A., Mann,M.
+            and Leonetti,M.D.
+  TITLE     OpenCell: Endogenous tagging for the cartography of human cellular
+            organization
+  JOURNAL   Science 375 (6585), eabi6983 (2022)
+   PUBMED   35271311
+REFERENCE   4  (bases 1 to 3283)
+  AUTHORS   McGilvray,P.T., Anghel,S.A., Sundaram,A., Zhong,F., Trnka,M.J.,
+            Fuller,J.R., Hu,H., Burlingame,A.L. and Keenan,R.J.
+  TITLE     An ER translocon for multi-pass membrane protein biogenesis
+  JOURNAL   Elife 9, e56889 (2020)
+   PUBMED   32820719
+REFERENCE   5  (bases 1 to 3283)
+  AUTHORS   Chitwood,P.J. and Hegde,R.S.
+  TITLE     An intramembrane chaperone complex facilitates membrane protein
+            biogenesis
+  JOURNAL   Nature 584 (7822), 630-634 (2020)
+   PUBMED   32814900
+REFERENCE   6  (bases 1 to 3283)
+  AUTHORS   Castello,A., Fischer,B., Eichelbaum,K., Horos,R., Beckmann,B.M.,
+            Strein,C., Davey,N.E., Humphreys,D.T., Preiss,T., Steinmetz,L.M.,
+            Krijgsveld,J. and Hentze,M.W.
+  TITLE     Insights into RNA biology from an atlas of mammalian mRNA-binding
+            proteins
+  JOURNAL   Cell 149 (6), 1393-1406 (2012)
+   PUBMED   22658674
+REFERENCE   7  (bases 1 to 3283)
+  AUTHORS   Li,S., Wang,L., Berman,M., Kong,Y.Y. and Dorf,M.E.
+  TITLE     Mapping a dynamic innate immunity protein interaction network
+            regulating type I interferon production
+  JOURNAL   Immunity 35 (3), 426-440 (2011)
+   PUBMED   21903422
+  REMARK    Erratum:[Immunity. 2011 Oct 28;35(4):647-8]
+REFERENCE   8  (bases 1 to 3283)
+  AUTHORS   Ghosh,D., Lippert,D., Krokhin,O., Cortens,J.P. and Wilkins,J.A.
+  TITLE     Defining the membrane proteome of NK cells
+  JOURNAL   J Mass Spectrom 45 (1), 1-25 (2010)
+   PUBMED   19946888
+REFERENCE   9  (bases 1 to 3283)
+  AUTHORS   Zhang,M., Yamazaki,T., Yazawa,M., Treves,S., Nishi,M., Murai,M.,
+            Shibata,E., Zorzato,F. and Takeshima,H.
+  TITLE     Calumin, a novel Ca2+-binding transmembrane protein on the
+            endoplasmic reticulum
+  JOURNAL   Cell Calcium 42 (1), 83-90 (2007)
+   PUBMED   17204322
+REFERENCE   10 (bases 1 to 3283)
+  AUTHORS   Foster,L.J., Zeemann,P.A., Li,C., Mann,M., Jensen,O.N. and
+            Kassem,M.
+  TITLE     Differential expression profiling of membrane proteins by
+            quantitative proteomics in a human mesenchymal stem cell line
+            undergoing osteoblast differentiation
+  JOURNAL   Stem Cells 23 (9), 1367-1377 (2005)
+   PUBMED   16210410
+COMMENT     VALIDATED REFSEQ: This record has undergone validation or
+            preliminary review. The reference sequence was derived from
+            DB222124.1, AK027844.1, AF226054.1 and BC001300.1.
+
+            On Nov 23, 2018 this sequence version replaced NM_020198.2.
+
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+
+            ##Evidence-Data-START##
+            Transcript exon combination :: AK225813.1, SRR1803616.217221.1
+                                           [ECO:0000332]
+            RNAseq introns              :: mixed sample support SAMEA1965299,
+                                           SAMEA1966682 [ECO:0006172]
+            ##Evidence-Data-END##
+
+            ##RefSeq-Attributes-START##
+            MANE Ensembl match     :: ENST00000225726.10/ ENSP00000225726.5
+            RefSeq Select criteria :: based on conservation, expression
+            ##RefSeq-Attributes-END##
+            COMPLETENESS: full length.
+PRIMARY     REFSEQ_SPAN         PRIMARY_IDENTIFIER PRIMARY_SPAN        COMP
+            1-40                DB222124.1         132-171
+            41-2174             AK027844.1         1-2134
+            2175-2226           AF226054.1         2154-2205
+            2227-3283           BC001300.1         24-1080
+FEATURES             Location/Qualifiers
+     source          1..3283
+                     /organism="Homo sapiens"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:9606"
+                     /chromosome="17"
+                     /map="17q23.3"
+     gene            1..3283
+                     /gene="CCDC47"
+                     /gene_synonym="GK001; MSTP041; THNS"
+                     /note="coiled-coil domain containing 47"
+                     /db_xref="GeneID:57003"
+                     /db_xref="HGNC:HGNC:24856"
+                     /db_xref="MIM:618260"
+     exon            1..186
+                     /gene="CCDC47"
+                     /gene_synonym="GK001; MSTP041; THNS"
+                     /inference="alignment:Splign:2.1.0"
+     misc_feature    86..88
+                     /gene="CCDC47"
+                     /gene_synonym="GK001; MSTP041; THNS"
+                     /note="upstream in-frame stop codon"
+     exon            187..469
+                     /gene="CCDC47"
+                     /gene_synonym="GK001; MSTP041; THNS"
+                     /inference="alignment:Splign:2.1.0"
+     CDS             206..1657
+                     /gene="CCDC47"
+                     /gene_synonym="GK001; MSTP041; THNS"
+                     /note="isoform 1 precursor is encoded by transcript
+                     variant 1; coiled-coil domain-containing protein 47;
+                     Calumin; PAT complex subunit CCDC47"
+                     /codon_start=1
+                     /product="PAT complex subunit CCDC47 isoform 1 precursor"
+                     /protein_id="NP_064583.2"
+                     /db_xref="CCDS:CCDS11643.1"
+                     /db_xref="GeneID:57003"
+                     /db_xref="HGNC:HGNC:24856"
+                     /db_xref="MIM:618260"
+                     /translation="MKAFHTFCVVLLVFGSVSEAKFDDFEDEEDIVEYDDNDFAEFED
+                     VMEDSVTESPQRVIITEDDEDETTVELEGQDENQEGDFEDADTQEGDTESEPYDDEEF
+                     EGYEDKPDTSSSKNKDPITIVDVPAHLQNSWESYYLEILMVTGLLAYIMNYIIGKNKN
+                     SRLAQAWFNTHRELLESNFTLVGDDGTNKEATSTGKLNQENEHIYNLWCSGRVCCEGM
+                     LIQLRFLKRQDLLNVLARMMRPVSDQVQIKVTMNDEDMDTYVFAVGTRKALVRLQKEM
+                     QDLSEFCSDKPKSGAKYGLPDSLAILSEMGEVTDGMMDTKMVHFLTHYADKIESVHFS
+                     DQFSGPKIMQEEGQPLKLPDTKRTLLFTFNVPGSGNTYPKDMEALLPLMNMVIYSIDK
+                     AKKFRLNREGKQKADKNRARVEENFLKLTHVQRQEAAQSRREEKKRAEKERIMNEEDP
+                     EKQRRLEEAALRREQKKLEKKQMKMKQIKVKAM"
+     sig_peptide     206..265
+                     /gene="CCDC47"
+                     /gene_synonym="GK001; MSTP041; THNS"
+                     /inference="COORDINATES: ab initio prediction:SignalP:6.0"
+     mat_peptide     266..1654
+                     /gene="CCDC47"
+                     /gene_synonym="GK001; MSTP041; THNS"
+                     /product="PAT complex subunit CCDC47. /id=PRO_0000235797"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q96A33.1)"
+     misc_feature    341..559
+                     /gene="CCDC47"
+                     /gene_synonym="GK001; MSTP041; THNS"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q96A33.1);
+                     Region: Disordered. /evidence=ECO:0000256|SAM:MobiDB-lite"
+     misc_feature    611..670
+                     /gene="CCDC47"
+                     /gene_synonym="GK001; MSTP041; THNS"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q96A33.1);
+                     transmembrane region"
+     misc_feature    737..739
+                     /gene="CCDC47"
+                     /gene_synonym="GK001; MSTP041; THNS"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000255; propagated from
+                     UniProtKB/Swiss-Prot (Q96A33.1); glycosylation site"
+     misc_feature    1475..1654
+                     /gene="CCDC47"
+                     /gene_synonym="GK001; MSTP041; THNS"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q96A33.1);
+                     Region: Disordered. /evidence=ECO:0000256|SAM:MobiDB-lite"
+     exon            470..577
+                     /gene="CCDC47"
+                     /gene_synonym="GK001; MSTP041; THNS"
+                     /inference="alignment:Splign:2.1.0"
+     exon            578..752
+                     /gene="CCDC47"
+                     /gene_synonym="GK001; MSTP041; THNS"
+                     /inference="alignment:Splign:2.1.0"
+     exon            753..874
+                     /gene="CCDC47"
+                     /gene_synonym="GK001; MSTP041; THNS"
+                     /inference="alignment:Splign:2.1.0"
+     exon            875..940
+                     /gene="CCDC47"
+                     /gene_synonym="GK001; MSTP041; THNS"
+                     /inference="alignment:Splign:2.1.0"
+     exon            941..1042
+                     /gene="CCDC47"
+                     /gene_synonym="GK001; MSTP041; THNS"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1043..1153
+                     /gene="CCDC47"
+                     /gene_synonym="GK001; MSTP041; THNS"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1154..1239
+                     /gene="CCDC47"
+                     /gene_synonym="GK001; MSTP041; THNS"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1240..1298
+                     /gene="CCDC47"
+                     /gene_synonym="GK001; MSTP041; THNS"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1299..1408
+                     /gene="CCDC47"
+                     /gene_synonym="GK001; MSTP041; THNS"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1409..1576
+                     /gene="CCDC47"
+                     /gene_synonym="GK001; MSTP041; THNS"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1577..3283
+                     /gene="CCDC47"
+                     /gene_synonym="GK001; MSTP041; THNS"
+                     /inference="alignment:Splign:2.1.0"
+     regulatory      2114..2119
+                     /regulatory_class="polyA_signal_sequence"
+                     /gene="CCDC47"
+                     /gene_synonym="GK001; MSTP041; THNS"
+                     /note="hexamer: AATAAA"
+     polyA_site      2135
+                     /gene="CCDC47"
+                     /gene_synonym="GK001; MSTP041; THNS"
+     regulatory      3265..3270
+                     /regulatory_class="polyA_signal_sequence"
+                     /gene="CCDC47"
+                     /gene_synonym="GK001; MSTP041; THNS"
+                     /note="hexamer: ATTAAA"
+     polyA_site      3283
+                     /gene="CCDC47"
+                     /gene_synonym="GK001; MSTP041; THNS"
+                     /note="major polyA site"
+ORIGIN
+        1 gtaacggacg gcggaggcta cgtgaagaga ggcgcggcgt gactgagcta cggttctggc
+       61 tgcgtcctag aggcatccgg ggcagtaaaa ccgctgcgat cgcggaggcg gcggccaggc
+      121 cgagaggcag gccgggcagg ggtgtcggac gcagggcgct gggccgggtt tcggcttcgg
+      181 ccacagcttt ttttctcaag gtgcaatgaa agccttccac actttctgtg ttgtccttct
+      241 ggtgtttggg agtgtctctg aagccaagtt tgatgatttt gaggatgagg aggacatagt
+      301 agagtatgat gataatgact tcgctgaatt tgaggatgtc atggaagact ctgttactga
+      361 atctcctcaa cgggtcataa tcactgaaga tgatgaagat gagaccactg tggagttgga
+      421 agggcaggat gaaaaccaag aaggagattt tgaagatgca gatacccagg agggagatac
+      481 tgagagtgaa ccatatgatg atgaagaatt tgaaggttat gaagacaaac cagatacttc
+      541 ttctagcaaa aataaagacc caataacgat tgttgatgtt cctgcacacc tccagaacag
+      601 ctgggagagt tattatctag aaattttgat ggtgactggt ctgcttgctt atatcatgaa
+      661 ttacatcatt gggaagaata aaaacagtcg ccttgcacag gcctggttta acactcatag
+      721 ggagcttttg gagagcaact ttactttagt gggggatgat ggaactaaca aagaagccac
+      781 aagcacagga aagttgaacc aggagaatga gcacatctat aacctgtggt gttctggtcg
+      841 agtgtgctgt gagggcatgc ttatccagct gaggttcctc aagagacaag acttactgaa
+      901 tgtcctggcc cggatgatga ggccagtgag tgatcaagtg caaataaaag taaccatgaa
+      961 tgatgaagac atggatacct acgtatttgc tgttggcaca cggaaagcct tggtgcgact
+     1021 acagaaagag atgcaggatt tgagtgagtt ttgtagtgat aaacctaagt ctggagcaaa
+     1081 gtatggactg ccggactctt tggccatcct gtcagagatg ggagaagtca cagacggaat
+     1141 gatggataca aagatggttc actttcttac acactatgct gacaagattg aatctgttca
+     1201 tttttcagac cagttctctg gtccaaaaat tatgcaagag gaaggtcagc ctttaaagct
+     1261 acctgacact aagaggacac tgttgtttac atttaatgtg cctggctcag gtaacactta
+     1321 cccaaaggat atggaggcac tgctacccct gatgaacatg gtgatttatt ctattgataa
+     1381 agccaaaaag ttccgactca acagagaagg caaacaaaaa gcagataaga accgtgcccg
+     1441 agtagaagag aacttcttga aactgacaca tgtgcaaaga caggaagcag cacagtctcg
+     1501 gcgggaggag aaaaaaagag cagagaagga gcgaatcatg aatgaggaag atcctgagaa
+     1561 acagcgcagg ctggaggagg ctgcattgag gcgtgagcaa aagaagttgg aaaagaagca
+     1621 aatgaaaatg aaacaaatca aagtgaaagc catgtaaagc catcccagag atttgagttc
+     1681 tgatgccacc tgtaagctct gaattcacag gaaacatgaa aaacgccagt ccatttctca
+     1741 accttaaatt tcagacagtc ttgggcaact gagaaatcct tatttcatca tctactctgt
+     1801 ttggggtttg gggttttaca gagattgaag atacctggaa agggctctgt ttcaagaatt
+     1861 tttttttcca gataatcaaa ttattttgat tattttataa aaggaatgat ctatgaaatc
+     1921 tgtgtaggtt ttaaatattt taaaaattat aatacaaatc atcagtgctt ttagtacttc
+     1981 agtgtttaaa gaaataccgt gaaatttata ggtagataac cagattgttg ctttttgttt
+     2041 aaaccaagca gttgaaatgg ctataaagac tgactctaaa ccaagattct gcaaataatg
+     2101 attggaattg cacaataaac attgcttgat gttttcttgt atgtctacat taaacttgag
+     2161 aaaaagtaaa aattagaaca ctgtatgtag taatgaaatt tcagggaccc agaacataat
+     2221 gtagtatatg tttttaggtg ggagatgctg ataacaaaat taataggaag tctgtaggca
+     2281 ttaggatact gacatgtaca tggaaaattc tagggacagg agcatcattt tttccttacc
+     2341 tgataccacg aaccagtgac aacgtgaatg ctgtatttta agtggttgta tgtttatttt
+     2401 cttgagtaac aaatgcatga aaaattaatg cttcacctag gtaagatcat tggtctgtgt
+     2461 gaaatcacaa atgttttttc cttcttggtt gctgcagcct ggtggatgtt catggagaag
+     2521 ctctgttctc tatattatgg ctgtgtgccg ttgcttctcc ctctgctttt atcttttcca
+     2581 cagttgaggc tgggtatgtt ctttcaaaga aatggccatg aatatgtgta agtatacttt
+     2641 tgaaaatgag ctttcctaaa ctattgagag ttctttccac ctcttgcgga accaactctt
+     2701 ggaggagagg cccatgtatc tgcacgagca cttagcttgt tcagatctct gcattttata
+     2761 aatgcttctt accaagaaag catttttagg tcattgcttg taccaggtaa tttttgccgg
+     2821 ggatgggtaa gggttgggtt ttctggtggg agtggggtgg tgggtatttt ttgttgatgc
+     2881 tttagtgcag gcctgttctg aggcaataac aagttgctgt gaaaacagca tgtgctgctg
+     2941 cctttgtaac tgcatggaaa cttttcacat gggtttttct ccaagttaat acagaaatat
+     3001 gtaaactgag agatgcaaat gtaatatttt taacagttca tgaagttgtt attaaaataa
+     3061 ctaacataaa acttaattac tttaatatta tataattata gtagtggcct tgttttacaa
+     3121 acctttaaat tacattttag aaatcaaagt tgatagtctt agttatcttt tgagtaagaa
+     3181 aagctttcct aaagtcccat acatttggac catggcagct aattttgtaa cttaagcatt
+     3241 catatgaact acctatggac atctattaaa gtgattgaca aaa
+//

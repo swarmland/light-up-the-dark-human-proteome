@@ -1,0 +1,94 @@
+LOCUS       AB033105                2463 bp    mRNA    linear   PRI 19-SEP-2015
+DEFINITION  Homo sapiens KIAA1279 mRNA for KIAA1279 protein.
+ACCESSION   AB033105
+VERSION     AB033105.1
+KEYWORDS    .
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1
+  AUTHORS   Nagase,T., Ishikawa,K., Kikuno,R., Hirosawa,M., Nomura,N. and
+            Ohara,O.
+  TITLE     Prediction of the coding sequences of unidentified human genes. XV.
+            The complete sequences of 100 new cDNA clones from brain which code
+            for large proteins in vitro
+  JOURNAL   DNA Res. 6 (5), 337-345 (1999)
+   PUBMED   10574462
+REFERENCE   2  (bases 1 to 2463)
+  AUTHORS   Ohara,O., Nagase,T. and Kikuno,R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (04-OCT-1999) Contact:Osamu Ohara Kazusa DNA Research
+            Institute, Laboratory of DNA Technology; 1532-3 Yana, Kisarazu,
+            Chiba 292-0812, Japan URL :http://www.kazusa.or.jp/huge/
+FEATURES             Location/Qualifiers
+     source          1..2463
+                     /organism="Homo sapiens"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:9606"
+                     /clone="hh00842s1"
+                     /tissue_type="brain"
+                     /clone_lib="pYO326"
+     gene            1..2463
+                     /gene="KIAA1279"
+     CDS             36..1901
+                     /gene="KIAA1279"
+                     /codon_start=1
+                     /product="KIAA1279 protein"
+                     /protein_id="BAA86593.2"
+                     /translation="MANVPWAEVCEKFQAALALSRVELHKNPEKEPYKSKYSARALLE
+                     EVKALLGPAPEDEDERPEAEDSPGAGDHALGLPAEVVEPEGPVAQRAVRLAVIEFHLG
+                     VNHIDTEELSAGEEHLVKCLRLLRRYRLSHDCISLCIQAQNNLGILWSEREEIETAQA
+                     YLESSEALYNQYMKEVGSPPLDPTERFLPEEEKLTEQERSKRFEKVYTHNLYYLAQVY
+                     QHLEMFEKAAHYCHSTLKRQLEHNAYHPIEWAINAATLSQFYINKLCFMEARHCLSAA
+                     NVIFGQTGKISATEDTPEAEGEVPELYHQRKGEIARCWIKYCLTLMQNAQLSMQDNIG
+                     ELDLDKQSELRALRKKELDEEESIRKKAVQFGTGELCDAISAVEEKVSYLRPLDFEEA
+                     RELFLLGQHYVFEAKEFFQIDGYVTDHIEVVQDHSALFKVLAFFETDMERRCKMHKRR
+                     IAMLEPLTVDLNPQYYLLVNRQIQFEIAHAYYDMMDLKVAIADRLRDPDSHIVKKINN
+                     LNKSALKYYQLFLDSLRDPNKVFPEHIGEDVLRPAMLAKFRVARLYGKIITADPKKEL
+                     ENLATSLEHYKFIVDYCEKHPEAAQEIEVELELSKEMVSLLPTKMERFRTKMALT"
+ORIGIN
+        1 caaacattga ggaaagccag gcagtagagg ccgctatggc gaacgttccg tgggcagagg
+       61 tctgcgagaa attccaggcg gcgctcgctc tgtcgcgggt ggaactgcat aaaaatccgg
+      121 agaaggaacc atacaagtcc aaatacagcg cccgggcgct actggaagag gtcaaggcgc
+      181 tgctcggccc tgcgcctgag gacgaggatg agcggcctga ggccgaggac agcccgggtg
+      241 ccggtgacca cgccctgggg ctgccggctg aggtggtgga gcccgagggg cccgtcgccc
+      301 agcgagcggt gaggctggca gtcatcgagt tccacctcgg ggtgaaccac atcgacacgg
+      361 aggagctgtc ggcgggggag gagcacctgg tgaaatgcct gcggctgctg cgcaggtacc
+      421 ggctctcgca cgactgcatc tctctctgca tccaggcgca gaataacctg ggtatcttgt
+      481 ggtctgaaag agaagaaatt gaaactgcac aggcttacct agagtcatca gaagcactat
+      541 ataatcagta tatgaaagag gttgggagtc ctcctcttga tcctactgag cgttttcttc
+      601 ctgaagaaga gaaacttact gaacaagaga gatcaaaaag atttgaaaag gtttatactc
+      661 ataacctata ttacctagct caagtctacc agcatctgga aatgtttgag aaggctgctc
+      721 actattgcca tagtacacta aaacgccagc ttgagcacaa tgcctaccat cctatagagt
+      781 gggctatcaa tgctgctacc ttgtcacagt tttacatcaa taagctatgc tttatggagg
+      841 ccaggcactg tttatcagct gctaatgtca tttttggtca aactggaaag atctcagcca
+      901 cagaagacac tcctgaagct gaaggagaag tgccagagct ttatcatcaa agaaaggggg
+      961 aaatagcaag gtgctggatc aaatactgtt tgactctcat gcagaatgcc caactctcca
+     1021 tgcaggacaa cataggagag cttgatcttg ataaacagtc tgaacttaga gctttaagga
+     1081 aaaaagaact agatgaggag gaaagcattc ggaaaaaagc tgtgcagttt ggaaccggtg
+     1141 aactgtgtga tgccatctct gcagtagaag agaaagtgag ctacttgaga cctttagatt
+     1201 ttgaagaagc cagagaactt ttcttattgg gtcagcacta tgtctttgag gcaaaagagt
+     1261 tctttcagat tgatggttat gtcactgacc atattgaagt tgtccaagac cacagtgctc
+     1321 tgtttaaggt gcttgcattc tttgaaactg acatggagag acggtgcaag atgcataaac
+     1381 gcagaatagc catgctagag cccctaactg tagacctgaa tccacagtat tatctgttgg
+     1441 tcaacagaca gatccagttt gaaattgcac atgcttacta tgatatgatg gatttgaagg
+     1501 ttgccattgc tgacaggcta agggatcctg attcacacat tgtaaaaaaa ataaataatc
+     1561 ttaataagtc agcactgaag tactaccagc tcttcttaga ctccctgaga gacccaaata
+     1621 aagtattccc tgagcatata ggggaagatg ttcttcgccc tgccatgtta gctaagtttc
+     1681 gagttgcccg tctctatggc aaaatcatta ctgcagatcc caagaaagag ctggaaaatt
+     1741 tggcaacatc attggaacat tacaaattta ttgttgatta ctgtgaaaag catcctgagg
+     1801 ccgcccagga aatagaagtt gagctagaac ttagtaaaga gatggttagt cttctcccaa
+     1861 caaaaatgga gagattcaga accaagatgg ccctgactta atccttgttt ttaaagaaag
+     1921 gaaatgtgca atattgaagt gatctttttc cctagtcaga caggcccaat tccattgtga
+     1981 tgtttacctt tatagccagg tgagtgcagt ttgaacttga gatacagtca actgagtgtt
+     2041 tgctaggatc ctaaggaaca taaagttaat taaaaactta cacctaatta tgtaaattgc
+     2101 cttgttaaag acatgtgatt tgtattttag atgcttgttt cctattaaaa tacagacatt
+     2161 tctaccctca gtttctaaat gtagactatt tgttggctag tacttgatag attccttgta
+     2221 agaaaaaatg ctgggtaatg tacctggtaa caagcctgtt aatatattaa gattgaaaaa
+     2281 gtaacttcta tagttactcc ttctaaaata tttgacttcc tacattcccc ccacccaaaa
+     2341 tctttccctt ttgaaaatac taaaaactaa gttatgttat tataaagtgt aaaatggttt
+     2401 gtcttaatta taggagaaaa aggccttgtt agaaataaaa taaactgact tatttcacta
+     2461 atg
+//

@@ -1,0 +1,310 @@
+LOCUS       NM_052876               4518 bp    mRNA    linear   PRI 20-OCT-2018
+DEFINITION  Homo sapiens nucleus accumbens associated 1 (NACC1), mRNA.
+ACCESSION   NM_052876
+VERSION     NM_052876.3
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (bases 1 to 4518)
+  AUTHORS   Ju T, Jin H, Ying R, Xie Q, Zhou C and Gao D.
+  TITLE     Overexpression of NAC1 confers drug resistance via HOXA9 in
+            colorectal carcinoma cells
+  JOURNAL   Mol Med Rep 16 (3), 3194-3200 (2017)
+   PUBMED   28713930
+  REMARK    GeneRIF: knockdown of HOXA9 abrogated NAC1induced drug resistance.
+REFERENCE   2  (bases 1 to 4518)
+  AUTHORS   Schoch K, Meng L, Szelinger S, Bearden DR, Stray-Pedersen A, Busk
+            OL, Stong N, Liston E, Cohn RD, Scaglia F, Rosenfeld JA, Tarpinian
+            J, Skraban CM, Deardorff MA, Friedman JN, Akdemir ZC, Walley N,
+            Mikati MA, Kranz PG, Jasien J, McConkie-Rosell A, McDonald M,
+            Wechsler SB, Freemark M, Kansagra S, Freedman S, Bali D, Millan F,
+            Bale S, Nelson SF, Lee H, Dorrani N, Goldstein DB, Xiao R, Yang Y,
+            Posey JE, Martinez-Agosto JA, Lupski JR, Wangler MF and Shashi V.
+  CONSRTM   UCLA Clinical Genomics Center; Undiagnosed Diseases Network
+  TITLE     A Recurrent De Novo Variant in NACC1 Causes a Syndrome
+            Characterized by Infantile Epilepsy, Cataracts, and Profound
+            Developmental Delay
+  JOURNAL   Am. J. Hum. Genet. 100 (2), 343-351 (2017)
+   PUBMED   28132692
+  REMARK    GeneRIF: a mutation in NACC1 causes microcephaly, profound
+            developmental delays and/or intellectual disability, cataracts,
+            severe epilepsy including infantile spasms, irritability, failure
+            to thrive, and stereotypic hand movements
+REFERENCE   3  (bases 1 to 4518)
+  AUTHORS   Nakayama N, Kato H, Sakashita G, Nariai Y, Nakayama K, Kyo S and
+            Urano T.
+  TITLE     Protein complex formation and intranuclear dynamics of NAC1 in
+            cancer cells
+  JOURNAL   Arch. Biochem. Biophys. 606, 10-15 (2016)
+   PUBMED   27424155
+  REMARK    GeneRIF: NAC1 forms a protein complex to function as a
+            transcriptional regulator in cancer cells
+REFERENCE   4  (bases 1 to 4518)
+  AUTHORS   Shan W, Li J, Bai Y and Lu X.
+  TITLE     miR-339-5p inhibits migration and invasion in ovarian cancer cell
+            lines by targeting NACC1 and BCL6
+  JOURNAL   Tumour Biol. 37 (4), 5203-5211 (2016)
+   PUBMED   26553360
+  REMARK    GeneRIF: miR-339-5p inhibits migration and invasion in ovarian
+            cancer by targeting NACC1 and BCL6. miR-339-5p may be a biomarker
+            of metastasis in ovarian cancer; NACC1 had a predictive value for
+            ovarian cancer progression
+REFERENCE   5  (bases 1 to 4518)
+  AUTHORS   Sekine J, Nakatani E, Ohira K, Hideshima K, Kanno T, Nariai Y,
+            Kagimura T and Urano T.
+  TITLE     Nucleus Accumbens-Associated Protein 1 Expression Has Potential as
+            a Marker for Distinguishing Oral Epithelial Dysplasia and Squamous
+            Cell Carcinoma
+  JOURNAL   PLoS ONE 10 (7), e0131752 (2015)
+   PUBMED   26172271
+  REMARK    GeneRIF: NAC1 has potential as a marker for distinguishing OED from
+            CIS/OSCC
+REFERENCE   6  (bases 1 to 4518)
+  AUTHORS   Ishibashi M, Nakayama K, Yeasmin S, Katagiri A, Iida K, Nakayama N,
+            Fukumoto M and Miyazaki K.
+  TITLE     A BTB/POZ gene, NAC-1, a tumor recurrence-associated gene, as a
+            potential target for Taxol resistance in ovarian cancer
+  JOURNAL   Clin. Cancer Res. 14 (10), 3149-3155 (2008)
+   PUBMED   18483383
+  REMARK    GeneRIF: NAC-1 regulates Taxol resistance in ovarian cancer
+REFERENCE   7  (bases 1 to 4518)
+  AUTHORS   Yeasmin S, Nakayama K, Ishibashi M, Katagiri A, Iida K, Purwana IN,
+            Nakayama N and Miyazaki K.
+  TITLE     Expression of the bric-a-brac tramtrack broad complex protein NAC-1
+            in cervical carcinomas seems to correlate with poorer prognosis
+  JOURNAL   Clin. Cancer Res. 14 (6), 1686-1691 (2008)
+   PUBMED   18347169
+  REMARK    GeneRIF: NAC-1 may play an important role in cervical carcinomas.
+REFERENCE   8  (bases 1 to 4518)
+  AUTHORS   Nakayama K, Nakayama N, Wang TL and Shih IeM.
+  TITLE     NAC-1 controls cell growth and survival by repressing transcription
+            of Gadd45GIP1, a candidate tumor suppressor
+  JOURNAL   Cancer Res. 67 (17), 8058-8064 (2007)
+   PUBMED   17804717
+  REMARK    GeneRIF: NAC-1 contributes to tumor growth and survival by at least
+            inhibiting Gadd45GIP1 expression, which has a tumor suppressor
+            effect in cancer cells.
+REFERENCE   9  (bases 1 to 4518)
+  AUTHORS   Davidson B, Berner A, Trope' CG, Wang TL and Shih IeM.
+  TITLE     Expression and clinical role of the bric-a-brac tramtrack broad
+            complex/poxvirus and zinc protein NAC-1 in ovarian carcinoma
+            effusions
+  JOURNAL   Hum. Pathol. 38 (7), 1030-1036 (2007)
+   PUBMED   17391728
+  REMARK    GeneRIF: NAC-1 expression is higher in ovarian carcinoma cells in
+            effusions compared with their solid tumor counterparts.
+REFERENCE   10 (bases 1 to 4518)
+  AUTHORS   Nakayama K, Nakayama N, Davidson B, Sheu JJ, Jinawath N, Santillan
+            A, Salani R, Bristow RE, Morin PJ, Kurman RJ, Wang TL and Shih IeM.
+  TITLE     A BTB/POZ protein, NAC-1, is related to tumor recurrence and is
+            essential for tumor growth and survival
+  JOURNAL   Proc. Natl. Acad. Sci. U.S.A. 103 (49), 18739-18744 (2006)
+   PUBMED   17130457
+  REMARK    GeneRIF: NAC-1 is a tumor recurrence-associated gene with oncogenic
+            potential; interactions between BTB/POZ domains of NAC-1 proteins
+            are critical to form the discrete NAC-1 nuclear bodies and
+            essential for tumor cell proliferation and survival.
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from BX395451.2, BU508302.1,
+            AF395817.1, AK094702.1 and BU623112.1.
+
+            [WARNING] On Nov 22, 2018 this sequence was replaced by
+            NM_052876.4.
+
+            On Mar 1, 2012 this sequence version replaced NM_052876.2.
+
+            Summary: This gene encodes a member of the BTB/POZ protein family.
+            BTB/POZ proteins are involved in several cellular processes
+            including proliferation, apoptosis and transcription regulation.
+            The encoded protein is a transcriptional repressor that plays a
+            role in stem cell self-renewal and pluripotency maintenance. The
+            encoded protein also suppresses transcription of the candidate
+            tumor suppressor Gadd45GIP1, and expression of this gene may play a
+            role in the progression of multiple types of cancer. A pseudogene
+            of this gene is located on the short arm of chromosome 9. [provided
+            by RefSeq, Feb 2012].
+
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+
+            ##Evidence-Data-START##
+            Transcript exon combination :: AF395817.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA1965299, SAMEA1966682
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+            COMPLETENESS: complete on the 3' end.
+PRIMARY     REFSEQ_SPAN         PRIMARY_IDENTIFIER PRIMARY_SPAN        COMP
+            1-7                 BX395451.2         1-7
+            8-49                BU508302.1         1-42
+            50-1853             AF395817.1         1-1804
+            1854-3987           AK094702.1         454-2587
+            3988-4494           AK094702.1         2589-3095
+            4495-4518           BU623112.1         1-24                c
+FEATURES             Location/Qualifiers
+     source          1..4518
+                     /organism="Homo sapiens"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:9606"
+                     /chromosome="19"
+                     /map="19p13.13"
+     gene            1..4518
+                     /gene="NACC1"
+                     /gene_synonym="BEND8; BTBD14B; BTBD30; NAC-1; NAC1; NECFM"
+                     /note="nucleus accumbens associated 1"
+                     /db_xref="GeneID:112939"
+                     /db_xref="HGNC:HGNC:20967"
+                     /db_xref="MIM:610672"
+     exon            1..167
+                     /gene="NACC1"
+                     /gene_synonym="BEND8; BTBD14B; BTBD30; NAC-1; NAC1; NECFM"
+                     /inference="alignment:Splign:2.1.0"
+     exon            168..1121
+                     /gene="NACC1"
+                     /gene_synonym="BEND8; BTBD14B; BTBD30; NAC-1; NAC1; NECFM"
+                     /inference="alignment:Splign:2.1.0"
+     CDS             176..1759
+                     /gene="NACC1"
+                     /gene_synonym="BEND8; BTBD14B; BTBD30; NAC-1; NAC1; NECFM"
+                     /note="BEN domain containing 8; nucleus accumbens
+                     associated 1, BEN and BTB (POZ) domain containing;
+                     transcriptional repressor NAC1; BTB/POZ domain-containing
+                     protein 14B"
+                     /codon_start=1
+                     /product="nucleus accumbens-associated protein 1"
+                     /protein_id="NP_443108.1"
+                     /db_xref="CCDS:CCDS12294.1"
+                     /db_xref="GeneID:112939"
+                     /db_xref="HGNC:HGNC:20967"
+                     /db_xref="MIM:610672"
+                     /translation="MAQTLQMEIPNFGNSILECLNEQRLQGLYCDVSVVVKGHAFKAH
+                     RAVLAASSSYFRDLFNNSRSAVVELPAAVQPQSFQQILSFCYTGRLSMNVGDQFLLMY
+                     TAGFLQIQEIMEKGTEFFLKVSSPSCDSQGLHAEEAPSSEPQSPVAQTSGWPACSTPL
+                     PLVSRVKTEQQESDSVQCMPVAKRLWDSGQKEAGGGGNGSRKMAKFSTPDLAANRPHQ
+                     PPPPQQAPVVAAAQPAVAAGAGQPAGGVAAAGGVVSGPSTSERTSPGTSSAYTSDSPG
+                     SYHNEEDEEEDGGEEGMDEQYRQICNMYTMYSMMNVGQTAEKVEALPEQVAPESRNRI
+                     RVRQDLASLPAELINQIGNRCHPKLYDEGDPSEKLELVTGTNVYITRAQLMNCHVSAG
+                     TRHKVLLRRLLASFFDRNTLANSCGTGIRSSTNDPRRKPLDSRVLHAVKYYCQNFAPN
+                     FKESEMNAIAADMCTNARRVVRKSWMPKVKVLKAEDDAYTTFISETGKIEPDMMGVEH
+                     GFETASHEGEAGPSAEALQ"
+     misc_feature    737..739
+                     /gene="NACC1"
+                     /gene_synonym="BEND8; BTBD14B; BTBD30; NAC-1; NAC1; NECFM"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="Phosphoserine. {ECO:0000244|PubMed:20068231};
+                     propagated from UniProtKB/Swiss-Prot (Q96RE7.1); other
+                     site"
+     misc_feature    950..952
+                     /gene="NACC1"
+                     /gene_synonym="BEND8; BTBD14B; BTBD30; NAC-1; NAC1; NECFM"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="Phosphoserine, by PKC.
+                     {ECO:0000250|UniProtKB:O35260}; propagated from
+                     UniProtKB/Swiss-Prot (Q96RE7.1); other site"
+     exon            1122..1295
+                     /gene="NACC1"
+                     /gene_synonym="BEND8; BTBD14B; BTBD30; NAC-1; NAC1; NECFM"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1296..1401
+                     /gene="NACC1"
+                     /gene_synonym="BEND8; BTBD14B; BTBD30; NAC-1; NAC1; NECFM"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1402..1499
+                     /gene="NACC1"
+                     /gene_synonym="BEND8; BTBD14B; BTBD30; NAC-1; NAC1; NECFM"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1500..4500
+                     /gene="NACC1"
+                     /gene_synonym="BEND8; BTBD14B; BTBD30; NAC-1; NAC1; NECFM"
+                     /inference="alignment:Splign:2.1.0"
+     regulatory      4475..4480
+                     /regulatory_class="polyA_signal_sequence"
+                     /gene="NACC1"
+                     /gene_synonym="BEND8; BTBD14B; BTBD30; NAC-1; NAC1; NECFM"
+     polyA_site      4500
+                     /gene="NACC1"
+                     /gene_synonym="BEND8; BTBD14B; BTBD30; NAC-1; NAC1; NECFM"
+ORIGIN
+        1 caatgaatgg ccgccgcggc tgccgctgct gctgaggcgg aggccgcgga ggccgcggag
+       61 gcggaggccg aggccccggc gcagcggggc gcgccccggg cccaggcccg gccccagccg
+      121 ccgctgcgga gcccgccggg accccccgga gcgcggccac ggcgcagccg ctgccatggc
+      181 ccagacactg cagatggaga tcccgaactt cggcaacagc atcctggagt gcctcaatga
+      241 acagcggctg cagggcctgt actgtgacgt gtcagtggtg gtcaagggcc atgccttcaa
+      301 ggcccaccgg gccgtgcttg ctgccagcag ctcctacttc cgggacctgt tcaacaacag
+      361 ccgcagcgcc gtggtggagc tgccggcggc tgtgcagccc cagtctttcc agcagatcct
+      421 cagcttctgc tacacgggcc ggctgagcat gaacgtgggc gaccagttcc tgctcatgta
+      481 cacggctggc ttcctgcaga tccaggagat catggagaag ggcaccgagt tcttcctcaa
+      541 ggtgagctcc ccgagctgcg actcccaggg cctgcatgcg gaggaggccc catcgtcgga
+      601 gccccagagc cccgtggcgc agacatcggg ctggccagcc tgtagcaccc cgctgcccct
+      661 cgtgtcgcgg gtgaagacgg agcagcagga gtcggactcc gtgcagtgca tgcccgtggc
+      721 caagcggctg tgggacagtg gccagaagga ggctgggggc ggcggcaatg gcagccgcaa
+      781 gatggccaag ttctccacgc cggacctggc tgccaaccgg cctcaccagc ccccgccacc
+      841 ccaacaggct ccggtggtgg cagcagccca gcccgccgtg gctgcgggag cagggcagcc
+      901 agccggtggg gtggcagcag cagggggtgt ggtgagtggg cccagcacgt cggagcggac
+      961 cagcccaggc acctcaagcg cctacaccag cgacagccct ggctcctacc acaatgagga
+     1021 ggacgaggag gaggatggtg gcgaggaggg catggatgag cagtaccggc agatctgcaa
+     1081 catgtacacc atgtacagca tgatgaacgt cggccagaca gccgagaagg tggaggccct
+     1141 cccggagcag gtagcccccg agtcccgaaa tcgcatccgg gttcggcaag acctggcgtc
+     1201 tctcccggct gaacttatca accagattgg gaaccgctgc caccccaagc tctacgacga
+     1261 gggcgacccc tctgagaagc tggagctggt gacaggcacc aacgtgtaca tcacaagggc
+     1321 gcagctgatg aactgccacg tcagcgcagg cacgcggcac aaggtcctac tgcggcggct
+     1381 cctggcctcc ttctttgacc ggaacacgct ggccaacagc tgcggcaccg gcatccgctc
+     1441 ttctaccaac gatccccgtc ggaagcccct ggacagccgc gtgctccacg ctgtcaagta
+     1501 ctactgccag aacttcgccc ccaacttcaa ggagagcgag atgaatgcca tcgcggccga
+     1561 catgtgcacc aacgcccgcc gcgtcgtgcg caagagctgg atgcccaagg tcaaggtgct
+     1621 caaggctgag gatgacgcct acaccacctt catcagtgaa acgggcaaga tcgagccgga
+     1681 catgatgggt gtggagcatg gcttcgagac cgccagccac gagggcgagg cgggtccctc
+     1741 ggctgaagcc ctgcagtaac ccgcccagcc tcccgcgggg ccacacactt cccctcccaa
+     1801 cacacacaca cacctgccat cttggtcatg agctactgtc tgtccctccc caggacccgc
+     1861 ggtgggtgct gcatgttccc ggccctctgc ccctcctgtc ctaccccctt tccccaccga
+     1921 gagctgggcc gggagaggac cgcagggcag gtggcgtgag gtccgtgttg ccttctttaa
+     1981 cacacactcg tgcagtgggg gagttctggc tccccaacct aacccctagc cgtcatctcc
+     2041 acactcacca ggcccaccag gggagggggc tggcctgggg gtcttgggaa ggcccctccc
+     2101 caggccctag gccacctcgc ggaagccttc agcctccgcc cctcactgca gccccttggg
+     2161 acttgagggg ggccccaggg gttctcagga cccctcccac cacctcccag tgcttccacg
+     2221 tctccaaaag cgccttcctg tcaccctcgt ctatccctgc gcctgggggc tggggtaggc
+     2281 gaggccgtgg ggactaccca ttttatagct ggggaaacag gctccgagaa attgcacaac
+     2341 cgacctcagg tggccggcag tggcgtgcct ggtgcccttt ctcctcttcc gcctctgttg
+     2401 ctccctttgg tcctctgggg cctcagagag gcaggtccta aaggaggggg ggtctcctgg
+     2461 gggcagaccg agggtctcgg aggatagaat gagaggtttc cagggctggc agagtgtgtg
+     2521 cgtgtgtgtg tgcagaagtt ttgctttcaa acaaatgaag atacaagagg cagtaggacc
+     2581 tgggttggaa cccaggggag cagactgggg ggctgttgcc cctccctcca tctccccaca
+     2641 cccaccccac cccacagcag ggctcctggc ccccaccccc ctgtacataa tttttaaaac
+     2701 ctttttttag cgaatgaaat attgaagtat aagattcctt ttatttttca aaccaatggg
+     2761 gctgtgtcta ttgtccccct cggtccccag gggtgggggg ccttggaagg cagggcggtg
+     2821 ttggggggct ggggggcagg ctgaatgtgt gtgtgtgggt gtgtatgtgt ggagtgtgtg
+     2881 tgtgtgtttc catggtagga ctccagtccc agctgctgcc taggctcctg tgggtcctgt
+     2941 gggtccccct cccctgttca ccttccccaa cagggctata gtttaagggt gtcccaggcc
+     3001 ttggctggtt ggctgggccc agctcctggg ggctgggcag ggcagggcag ggccgggtcc
+     3061 acttccattg ttagcagttg tttgcagaat tttctctttt accattcctc tctttttgtt
+     3121 ctcgcccaga gtgggtggtt ttttgttgtt gttttagatt ttcatgtgaa ggcagttttt
+     3181 tttctttttt aactccccat ccccctatgc agggtgtcat ttcaccatcc acatccacat
+     3241 ccttgtttgt gtttctggcc ctcgtcctcc ctgcctctca tctgcctccc caacccccac
+     3301 ctacccactg ctcccagggg tctctccagg ggcaggggga ttttaggaga tggggtgggg
+     3361 gccagcccct actggaccct tgtaatctga tttggagacc atccccccga tgggaccagc
+     3421 agccccgccg gcccactggg ggtccctctt aacatctgct tgttgcgggg gtcagtcatg
+     3481 agtgccaggg tctggctggg gtcttggcac tgtcttcctg gccggggcct gaaaccttag
+     3541 cccccagccg gcctgagtgg gggatattga cacccccagc taaagcacaa gcaccttagt
+     3601 cacccctcct ctccccccgc ctcctggcct gccaccccac cccagcgttt accccaaagc
+     3661 acaatgccct ggtcacttgg caagcggctg ggcctgacgg aggccgaggg gcagaccggg
+     3721 gctccagcca gacccctgaa aggaaggtgc tcccccactt ccaggcctta gttggggtgg
+     3781 gggggccagc tcctgggcct ggggtcttct cacccccacc cccttgtcct gggtaggccc
+     3841 ctgcctgccc ctctctgcct tttcctcggg tgtccctcct cgagcccctg tggcattggc
+     3901 ttgggtggca gagcccactt gtttcaggga ccccaggagg tgccccctgg ctcccaggac
+     3961 tgtgtgtggg tccggggggt gggggggtgg ggagaagggt cgggcagggg gtgcagggga
+     4021 ggaaactcct caccaggaga gccaaagaca gggttgtgcc ttaccccagg agccacccct
+     4081 gtacccccct tgccctgcca ttcaccctcc acccctaccc ctgggcggcc tgctgctttt
+     4141 tccttctctt cctcccctgc cctgagctgc atggttcccc caccctgggc agccaggaag
+     4201 gaatctgaat ggagaatcac caaccaccag agaaaaaaga ctgtggggcc ctcccctgcc
+     4261 aactcccctt ccctggccgc ccactcaacc cacacctctt tcacgcagga caggctgccc
+     4321 accctgtcca cgtgaagtgc caacgccctc cccaccctgg gccgagcccc cacccctccc
+     4381 tgggccccca agtgagattg cacatttaac tactgtaagg agaggagcgg cgttggcaaa
+     4441 tgtgaaccat gagaatatca gtgatactga tgagaataaa ctaaacgcct ttgtaacagc
+     4501 aaaaaaaaaa aaaaaaaa
+//

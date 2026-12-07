@@ -1,0 +1,200 @@
+LOCUS       NM_014171               1918 bp    mRNA    linear   PRI 19-AUG-2013
+DEFINITION  Homo sapiens cysteine-rich PDZ-binding protein (CRIPT), mRNA.
+ACCESSION   NM_014171
+VERSION     NM_014171.4
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (bases 1 to 1918)
+  AUTHORS   Croteau-Chonka,D.C., Marvelle,A.F., Lange,E.M., Lee,N.R.,
+            Adair,L.S., Lange,L.A. and Mohlke,K.L.
+  TITLE     Genome-wide association study of anthropometric traits and evidence
+            of interactions with age and study year in Filipino women
+  JOURNAL   Obesity (Silver Spring) 19 (5), 1019-1027 (2011)
+   PUBMED   20966902
+REFERENCE   2  (bases 1 to 1918)
+  AUTHORS   Saus,E., Brunet,A., Armengol,L., Alonso,P., Crespo,J.M.,
+            Fernandez-Aranda,F., Guitart,M., Martin-Santos,R., Menchon,J.M.,
+            Navines,R., Soria,V., Torrens,M., Urretavizcaya,M., Valles,V.,
+            Gratacos,M. and Estivill,X.
+  TITLE     Comprehensive copy number variant (CNV) analysis of neuronal
+            pathways genes in psychiatric disorders identifies rare variants
+            within patients
+  JOURNAL   J Psychiatr Res 44 (14), 971-978 (2010)
+   PUBMED   20398908
+  REMARK    GeneRIF: Observational study of gene-disease association. (HuGE
+            Navigator)
+REFERENCE   3  (bases 1 to 1918)
+  AUTHORS   Gratacos M, Costas J, de Cid R, Bayes M, Gonzalez JR, Baca-Garcia
+            E, de Diego Y, Fernandez-Aranda F, Fernandez-Piqueras J, Guitart M,
+            Martin-Santos R, Martorell L, Menchon JM, Roca M, Saiz-Ruiz J,
+            Sanjuan J, Torrens M, Urretavizcaya M, Valero J, Vilella E,
+            Estivill X and Carracedo A.
+  CONSRTM   Psychiatric Genetics Network Group
+  TITLE     Identification of new putative susceptibility genes for several
+            psychiatric disorders by association analysis of regulatory and
+            non-synonymous SNPs of 306 genes involved in neurotransmission and
+            neurodevelopment
+  JOURNAL   Am. J. Med. Genet. B Neuropsychiatr. Genet. 150B (6), 808-816
+            (2009)
+   PUBMED   19086053
+  REMARK    GeneRIF: Observational study of gene-disease association. (HuGE
+            Navigator)
+REFERENCE   4  (bases 1 to 1918)
+  AUTHORS   Lim,J., Hao,T., Shaw,C., Patel,A.J., Szabo,G., Rual,J.F.,
+            Fisk,C.J., Li,N., Smolyar,A., Hill,D.E., Barabasi,A.L., Vidal,M.
+            and Zoghbi,H.Y.
+  TITLE     A protein-protein interaction network for human inherited ataxias
+            and disorders of Purkinje cell degeneration
+  JOURNAL   Cell 125 (4), 801-814 (2006)
+   PUBMED   16713569
+REFERENCE   5  (bases 1 to 1918)
+  AUTHORS   Stiffler,M.A., Grantcharova,V.P., Sevecka,M. and MacBeath,G.
+  TITLE     Uncovering quantitative protein interaction networks for mouse PDZ
+            domains using protein microarrays
+  JOURNAL   J. Am. Chem. Soc. 128 (17), 5913-5922 (2006)
+   PUBMED   16637659
+REFERENCE   6  (bases 1 to 1918)
+  AUTHORS   Cai,C., Coleman,S.K., Niemi,K. and Keinanen,K.
+  TITLE     Selective binding of synapse-associated protein 97 to GluR-A
+            alpha-amino-5-hydroxy-3-methyl-4-isoxazole propionate receptor
+            subunit is determined by a novel sequence motif
+  JOURNAL   J. Biol. Chem. 277 (35), 31484-31490 (2002)
+   PUBMED   12070168
+REFERENCE   7  (bases 1 to 1918)
+  AUTHORS   Lim,I.A., Hall,D.D. and Hell,J.W.
+  TITLE     Selectivity and promiscuity of the first and second PDZ domains of
+            PSD-95 and synapse-associated protein 102
+  JOURNAL   J. Biol. Chem. 277 (24), 21697-21711 (2002)
+   PUBMED   11937501
+REFERENCE   8  (bases 1 to 1918)
+  AUTHORS   Piserchio,A., Pellegrini,M., Mehta,S., Blackman,S.M., Garcia,E.P.,
+            Marshall,J. and Mierke,D.F.
+  TITLE     The PDZ1 domain of SAP90. Characterization of structure and binding
+  JOURNAL   J. Biol. Chem. 277 (9), 6967-6973 (2002)
+   PUBMED   11744724
+REFERENCE   9  (bases 1 to 1918)
+  AUTHORS   Passafaro,M., Sala,C., Niethammer,M. and Sheng,M.
+  TITLE     Microtubule binding by CRIPT and its potential role in the synaptic
+            clustering of PSD-95
+  JOURNAL   Nat. Neurosci. 2 (12), 1063-1069 (1999)
+   PUBMED   10570482
+REFERENCE   10 (bases 1 to 1918)
+  AUTHORS   Niethammer,M., Valtschanoff,J.G., Kapoor,T.M., Allison,D.W.,
+            Weinberg,R.J., Craig,A.M. and Sheng,M.
+  TITLE     CRIPT, a novel postsynaptic protein that binds to the third PDZ
+            domain of PSD-95/SAP90
+  JOURNAL   Neuron 20 (4), 693-707 (1998)
+   PUBMED   9581762
+COMMENT     VALIDATED REFSEQ: This record has undergone validation or
+            preliminary review. The reference sequence was derived from
+            AC018682.4 and AK291298.1.
+
+            [WARNING] On Dec 11, 2013 this sequence was replaced by
+            NM_014171.5.
+
+            On Aug 23, 2008 this sequence version replaced NM_014171.3.
+
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+
+            ##Evidence-Data-START##
+            Transcript exon combination :: BF185231.1, BC018653.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           ERS025081, ERS025082 [ECO:0000348]
+            ##Evidence-Data-END##
+            COMPLETENESS: complete on the 3' end.
+PRIMARY     REFSEQ_SPAN         PRIMARY_IDENTIFIER PRIMARY_SPAN        COMP
+            1-2                 AC018682.4         151579-151580
+            3-608               AK291298.1         1-606
+            609-1918            AC018682.4         158826-160135
+FEATURES             Location/Qualifiers
+     source          1..1918
+                     /organism="Homo sapiens"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:9606"
+                     /chromosome="2"
+                     /map="2p21"
+     gene            1..1918
+                     /gene="CRIPT"
+                     /gene_synonym="HSPC139"
+                     /note="cysteine-rich PDZ-binding protein"
+                     /db_xref="GeneID:9419"
+                     /db_xref="HGNC:HGNC:14312"
+                     /db_xref="HPRD:05208"
+                     /db_xref="MIM:604594"
+     misc_feature    <1..>2
+                     /gene="CRIPT"
+                     /gene_synonym="HSPC139"
+                     /note="CpG_island (%GC=67.7, o/e=0.79, #CpGs=64)"
+     misc_feature    2..4
+                     /gene="CRIPT"
+                     /gene_synonym="HSPC139"
+                     /note="upstream in-frame stop codon"
+     CDS             98..403
+                     /gene="CRIPT"
+                     /gene_synonym="HSPC139"
+                     /note="postsynaptic protein CRIPT; cysteine-rich
+                     interactor of PDZ3; cysteine-rich interactor of PDZ three"
+                     /codon_start=1
+                     /product="cysteine-rich PDZ-binding protein"
+                     /protein_id="NP_054890.1"
+                     /db_xref="CCDS:CCDS1829.1"
+                     /db_xref="GeneID:9419"
+                     /db_xref="HGNC:HGNC:14312"
+                     /db_xref="HPRD:05208"
+                     /db_xref="MIM:604594"
+                     /translation="MVCEKCEKKLGTVITPDTWKDGARNTTESGGRKLNENKALTSKK
+                     ARFDPYGKNKFSTCRICKSSVHQPGSHYCQGCAYKKGICAMCGKKVLDTKNYKQTSV"
+     misc_feature    380..400
+                     /gene="CRIPT"
+                     /gene_synonym="HSPC139"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9P021.1);
+                     Region: Sufficient for interaction with DLG4"
+     misc_feature    389..400
+                     /gene="CRIPT"
+                     /gene_synonym="HSPC139"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9P021.1);
+                     Region: PDZ3-binding"
+ORIGIN
+        1 gtagcccgga aggggaatac ttccaagttg tagtgttgtt gttttcagcc tgctgctgct
+       61 gctgctgttg cggctagggg aaccgtcgtg gggaaggatg gtgtgcgaaa aatgtgaaaa
+      121 gaaacttggt actgttatca ctccagatac atggaaagat ggtgctagga ataccacaga
+      181 aagtggtgga agaaagctga atgaaaataa agctttgact tcaaaaaaag caagatttga
+      241 tccatatgga aagaataagt tctccacttg tagaatttgt aaaagttctg tgcaccaacc
+      301 aggttctcat tactgccagg gctgtgccta caaaaaaggc atctgtgcga tgtgtggaaa
+      361 aaaggttttg gataccaaaa actacaagca aacatctgtc tagatgtatt gatggaattt
+      421 ctggctttct aaatgatttt actttctgcc ttgaattttc aaggcataga tgtcaactta
+      481 cagaataaca tgttttaaga taattaagtt taaaccagag aatttgattg ttactcattt
+      541 tgctctcatg ttctaaacag caacagtgta actagtcttt tgttgtaaat ggttattttc
+      601 cttataagaa ttttaagaac taagtggcaa attccatgaa aatatttctc agttctgtat
+      661 gcacttttat ttaacattat tcatataatt ctccccccac cactttattt atagatactg
+      721 caaaagtgag aaggagataa tagatacttt gctctgaatt tggcatccag agttaacatt
+      781 tctcccctca ctcccttgct ggtgtcatag ttattagaat cagcagcctc ttaactaatt
+      841 gcggtttcat aggatatata aatgtttcaa gccattattg ctgaatggtt ctttagttat
+      901 taacctagac ccaaatcaaa gaccagttgg atttatgata ttttttattt gttcttgcag
+      961 ccaaagtgcc agtttcttta atatgtgacc aagaacacaa ggagcatcca tatggccaaa
+     1021 taaatacact gaattttaga aaaacatatt actttgaatt caaattgtca tgaaaaccag
+     1081 aacagtgttt gtccatgttg catgtaatga aaataaatcc ctgctctgag aaaagctctt
+     1141 tgaagcaaaa accaaacttt tttttttttt tttttacctc ctgtcttgcc ccctaaaaga
+     1201 aataaataga gcaaacatct tgactctccc tttttaaaat ttgtttgttt tttttttttt
+     1261 tttttggata caagagctca ctctgttgcc cagggtggag tgcagaggta tcatcaggct
+     1321 ctctgcagcc tccatctgct gggctcaagc aattcttccc cctcagcctc ctaagtagct
+     1381 ggggactaca ggcgtgtgcc actgtgctca gctagttttt atttttagta gagatgagga
+     1441 ctcactatgt tgcccaagct gttctcgaac ttctgatctc aagcaatcct ctggcctcag
+     1501 ccttccgaag tgctgggata caggtgtgag ccacagaact tggcctctct cttttttttt
+     1561 tttttttttt ttttttttta acactacagg tttcaaatga atacttttct tatgttgcct
+     1621 tcagaggttc aggacttctg cttttaaaac ctgcagccta ccgtgggaaa ccaaaaaagc
+     1681 attccctatt tccaactgca gtatgtataa atacatatca ctacaaaatg tatagaaagt
+     1741 gtgatgagat acatgaatgg catttttatt ggtcataaca ttttgatgaa aagcatttaa
+     1801 agttttaact ttataaggct tttcaaaatg tgtttttctg agatacattg ttatttattc
+     1861 atatccagaa aaattacaag gataatacag aatataataa ataatttatc tgagagca
+//

@@ -1,0 +1,309 @@
+LOCUS       NM_177938               2294 bp    mRNA    linear   PRI 20-NOV-2025
+DEFINITION  Homo sapiens prolyl 4-hydroxylase, transmembrane (P4HTM),
+            transcript variant 3, mRNA.
+ACCESSION   NM_177938
+VERSION     NM_177938.2
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (bases 1 to 2294)
+  AUTHORS   Gulcu Ustun,N.S.
+  TITLE     A pathogenic P4HTM gene variant in two brothers with autism
+            spectrum disorder
+  JOURNAL   Psychiatr Genet 34 (2), 68-69 (2024)
+   PUBMED   38441145
+  REMARK    GeneRIF: A pathogenic P4HTM gene variant in two brothers with
+            autism spectrum disorder.
+REFERENCE   2  (bases 1 to 2294)
+  AUTHORS   Saeed,S., Ning,L., Badreddine,A., Mirza,M.U., Boissel,M.,
+            Khanam,R., Manzoor,J., Janjua,Q.M., Khan,W.I., Toussaint,B.,
+            Vaillant,E., Amanzougarene,S., Derhourhi,M., Trant,J.F.,
+            Siegert,A.M., Lam,B.Y.H., Yeo,G.S.H., Chabraoui,L., Touzani,A.,
+            Kulkarni,A., Farooqi,I.S., Bonnefond,A., Arslan,M. and Froguel,P.
+  TITLE     Biallelic Mutations in P4HTM Cause Syndromic Obesity
+  JOURNAL   Diabetes 72 (9), 1228-1234 (2023)
+   PUBMED   37083980
+  REMARK    GeneRIF: Biallelic Mutations in P4HTM Cause Syndromic Obesity.
+REFERENCE   3  (bases 1 to 2294)
+  AUTHORS   Myllykoski,M., Sutinen,A., Koski,M.K., Kallio,J.P., Raasakka,A.,
+            Myllyharju,J., Wierenga,R.K. and Koivunen,P.
+  TITLE     Structure of transmembrane prolyl 4-hydroxylase reveals unique
+            organization of EF and dioxygenase domains
+  JOURNAL   J Biol Chem 296, 100197 (2021)
+   PUBMED   33334883
+  REMARK    GeneRIF: Structure of transmembrane prolyl 4-hydroxylase reveals
+            unique organization of EF and dioxygenase domains.
+REFERENCE   4  (bases 1 to 2294)
+  AUTHORS   Maddirevula,S., Ben-Omran,T., AlMureikhi,M., Eyaid,W., Arabi,H.,
+            Alkuraya,H., Alfaifi,A., Alfalah,A.H., Alsaif,H.S., Abdulwahab,F.,
+            Alfadhel,M. and Alkuraya,F.S.
+  TITLE     Further delineation of HIDEA syndrome
+  JOURNAL   Am J Med Genet A 182 (12), 2999-3006 (2020)
+   PUBMED   32965080
+  REMARK    GeneRIF: Further delineation of HIDEA syndrome.
+REFERENCE   5  (bases 1 to 2294)
+  AUTHORS   Seo,K., Seo,S., Ki,S.H. and Shin,S.M.
+  TITLE     Sestrin2 inhibits hypoxia-inducible factor-1alpha accumulation via
+            AMPK-mediated prolyl hydroxylase regulation
+  JOURNAL   Free Radic Biol Med 101, 511-523 (2016)
+   PUBMED   27840318
+  REMARK    GeneRIF: The results suggest that SESN2 increases degradation of
+            HIF-1A via AMPK-PHD regulation that contributes to inhibition of in
+            vitro and in vivo tumorigenesis.
+REFERENCE   6  (bases 1 to 2294)
+  AUTHORS   Koivunen,P., Tiainen,P., Hyvarinen,J., Williams,K.E., Sormunen,R.,
+            Klaus,S.J., Kivirikko,K.I. and Myllyharju,J.
+  TITLE     An endoplasmic reticulum transmembrane prolyl 4-hydroxylase is
+            induced by hypoxia and acts on hypoxia-inducible factor alpha
+  JOURNAL   J Biol Chem 282 (42), 30544-30552 (2007)
+   PUBMED   17726031
+REFERENCE   7  (bases 1 to 2294)
+  AUTHORS   Hirota,K. and Semenza,G.L.
+  TITLE     Regulation of hypoxia-inducible factor 1 by prolyl and asparaginyl
+            hydroxylases
+  JOURNAL   Biochem Biophys Res Commun 338 (1), 610-616 (2005)
+   PUBMED   16154531
+  REMARK    GeneRIF: This review summarizes recent progress in elucidating the
+            molecular mechanisms of hypoxia-inducible factor (HIF)-1
+            activation, focusing on the role of oxygen-dependent asparaginyl
+            hydroxylase in hypoxia signal transduction.
+            Review article
+REFERENCE   8  (bases 1 to 2294)
+  AUTHORS   Pekkala,M., Hieta,R., Bergmann,U., Kivirikko,K.I., Wierenga,R.K.
+            and Myllyharju,J.
+  TITLE     The peptide-substrate-binding domain of collagen prolyl
+            4-hydroxylases is a tetratricopeptide repeat domain with functional
+            aromatic residues
+  JOURNAL   J Biol Chem 279 (50), 52255-52261 (2004)
+   PUBMED   15456751
+  REMARK    GeneRIF: crystal structure of the peptide-substrate-binding domain
+REFERENCE   9  (bases 1 to 2294)
+  AUTHORS   Hirsila,M., Koivunen,P., Gunzler,V., Kivirikko,K.I. and
+            Myllyharju,J.
+  TITLE     Characterization of the human prolyl 4-hydroxylases that modify the
+            hypoxia-inducible factor
+  JOURNAL   J Biol Chem 278 (33), 30772-30780 (2003)
+   PUBMED   12788921
+  REMARK    GeneRIF: the longest and shortest isoenzymes have major transcripts
+            encoding inactive polypeptides, which suggest novel regulation by
+            alternative splicing.
+REFERENCE   10 (bases 1 to 2294)
+  AUTHORS   Oehme,F., Ellinghaus,P., Kolkhof,P., Smith,T.J., Ramakrishnan,S.,
+            Hutter,J., Schramm,M. and Flamme,I.
+  TITLE     Overexpression of PH-4, a novel putative proline 4-hydroxylase,
+            modulates activity of hypoxia-inducible transcription factors
+  JOURNAL   Biochem Biophys Res Commun 296 (2), 343-349 (2002)
+   PUBMED   12163023
+  REMARK    GeneRIF: Data suggest that PH-4 is a novel hypoxia-inducible
+            factor-prolyl hydroxylase that may be involved in the degradation
+            of hypoxia-inducible transcription factors under normoxia.
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from BC047566.1, BC011710.2,
+            BC000580.1 and AW072069.1.
+
+            On May 13, 2005 this sequence version replaced NM_177938.1.
+
+            Summary: The product of this gene belongs to the family of prolyl
+            4-hydroxylases. This protein is a prolyl hydroxylase that may be
+            involved in the degradation of hypoxia-inducible transcription
+            factors under normoxia. It plays a role in adaptation to hypoxia
+            and may be related to cellular oxygen sensing. Alternatively
+            spliced variants encoding different isoforms have been identified.
+            [provided by RefSeq, Jul 2008].
+
+            Transcript Variant: This variant (3) contains two additional
+            segments in the coding region, compared to variant 1. The resulting
+            isoform (c) is longer, compared to isoform a.
+
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+
+            ##Evidence-Data-START##
+            Transcript exon combination :: BC011710.2, SRR1803614.66591.1
+                                           [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA1968832, SAMEA1968968
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+            COMPLETENESS: complete on the 3' end.
+PRIMARY     REFSEQ_SPAN         PRIMARY_IDENTIFIER PRIMARY_SPAN        COMP
+            1-985               BC047566.1         2-986
+            986-1546            BC011710.2         642-1202
+            1547-1964           BC047566.1         2095-2512
+            1965-2249           BC000580.1         940-1224
+            2250-2294           AW072069.1         1-45                c
+FEATURES             Location/Qualifiers
+     source          1..2294
+                     /organism="Homo sapiens"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:9606"
+                     /chromosome="3"
+                     /map="3p21.31"
+     gene            1..2294
+                     /gene="P4HTM"
+                     /gene_synonym="EGLN4; HIDEA; HIFPH4; P4H-TM; PH-4; PH4;
+                     PHD4"
+                     /note="prolyl 4-hydroxylase, transmembrane"
+                     /db_xref="GeneID:54681"
+                     /db_xref="HGNC:HGNC:28858"
+                     /db_xref="MIM:614584"
+     exon            1..703
+                     /gene="P4HTM"
+                     /gene_synonym="EGLN4; HIDEA; HIFPH4; P4H-TM; PH-4; PH4;
+                     PHD4"
+                     /inference="alignment:Splign:2.1.0"
+     misc_feature    50..52
+                     /gene="P4HTM"
+                     /gene_synonym="EGLN4; HIDEA; HIFPH4; P4H-TM; PH-4; PH4;
+                     PHD4"
+                     /note="upstream in-frame stop codon"
+     CDS             350..2041
+                     /gene="P4HTM"
+                     /gene_synonym="EGLN4; HIDEA; HIFPH4; P4H-TM; PH-4; PH4;
+                     PHD4"
+                     /EC_number="1.14.11.29"
+                     /note="isoform c is encoded by transcript variant 3; P4H
+                     with transmembrane domain; Prolyl hydroxlase
+                     domain-containing 4; hypoxia-inducible factor prolyl
+                     4-hydroxylase; proline 4-hydroxylase; transmembrane prolyl
+                     4-hydroxylase; HPH-4; HIF-PH4; HIF-prolyl hydroxylase 4;
+                     hypoxia-inducible factor prolyl hydroxylase 4; prolyl
+                     4-hydroxylase, transmembrane (endoplasmic reticulum)"
+                     /codon_start=1
+                     /product="transmembrane prolyl 4-hydroxylase isoform c"
+                     /protein_id="NP_808807.2"
+                     /db_xref="CCDS:CCDS2781.2"
+                     /db_xref="GeneID:54681"
+                     /db_xref="HGNC:HGNC:28858"
+                     /db_xref="MIM:614584"
+                     /translation="MAAAAVTGQRPETAAAEEASRPQWAPPDHCQAQAAAGLGDGEDA
+                     PVRPLCKPRGICSRAYFLVLMVFVHLYLGNVLALLLFVHYSNGDESSDPGPQHRAQGP
+                     GPEPTLGPLTRLEGIKVGHERKVQLVTDRDHFIRTLSLKPLLFEIPGFLTDEECRLII
+                     HLAQMKGLQRSQILPTEEYEEAMSTMQVSQLDLFRLLDQNRDGHLQLREVLAQTRLGN
+                     GWWMTPESIQEMYAAIKADPDGDGVLSLQEFSNMDLRDFHKYMRSHKAESSELVRNSH
+                     HTWLYQGEGAHHIMRAIRQRVLRLTRLSPEIVELSEPLQVVRYGEGGHYHAHVDSGPV
+                     YPETICSHTKLVANESVPFETSCRQVSPNWGLPSILRPGTPMTQAQPCTVGVPLGMGP
+                     GDHWVIPVSPWEHPQLGTCSVPPLPYSYMTVLFYLNNVTGGGETVFPVADNRTYDEMS
+                     LIQDDVDLRDTRRHCDKGNLRVKPQQGTAVFWYNYLPDGQGWVGDVDDYSLHGGCLVT
+                     RGTKWIANNWINVDPSRARQALFQQEMARLAREGGTDSQPEWALDRAYRDARVEL"
+     misc_feature    350..436
+                     /gene="P4HTM"
+                     /gene_synonym="EGLN4; HIDEA; HIFPH4; P4H-TM; PH-4; PH4;
+                     PHD4"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9NXG6.2);
+                     Region: Disordered. /evidence=ECO:0000256|SAM:MobiDB-lite"
+     misc_feature    530..592
+                     /gene="P4HTM"
+                     /gene_synonym="EGLN4; HIDEA; HIFPH4; P4H-TM; PH-4; PH4;
+                     PHD4"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9NXG6.2);
+                     transmembrane region"
+     misc_feature    614..682
+                     /gene="P4HTM"
+                     /gene_synonym="EGLN4; HIDEA; HIFPH4; P4H-TM; PH-4; PH4;
+                     PHD4"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9NXG6.2);
+                     Region: Disordered. /evidence=ECO:0000256|SAM:MobiDB-lite"
+     misc_feature    1391..1393
+                     /gene="P4HTM"
+                     /gene_synonym="EGLN4; HIDEA; HIFPH4; P4H-TM; PH-4; PH4;
+                     PHD4"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000255; propagated from
+                     UniProtKB/Swiss-Prot (Q9NXG6.2); glycosylation site"
+     exon            704..785
+                     /gene="P4HTM"
+                     /gene_synonym="EGLN4; HIDEA; HIFPH4; P4H-TM; PH-4; PH4;
+                     PHD4"
+                     /inference="alignment:Splign:2.1.0"
+     exon            786..976
+                     /gene="P4HTM"
+                     /gene_synonym="EGLN4; HIDEA; HIFPH4; P4H-TM; PH-4; PH4;
+                     PHD4"
+                     /inference="alignment:Splign:2.1.0"
+     exon            977..1073
+                     /gene="P4HTM"
+                     /gene_synonym="EGLN4; HIDEA; HIFPH4; P4H-TM; PH-4; PH4;
+                     PHD4"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1074..1236
+                     /gene="P4HTM"
+                     /gene_synonym="EGLN4; HIDEA; HIFPH4; P4H-TM; PH-4; PH4;
+                     PHD4"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1237..1546
+                     /gene="P4HTM"
+                     /gene_synonym="EGLN4; HIDEA; HIFPH4; P4H-TM; PH-4; PH4;
+                     PHD4"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1547..1696
+                     /gene="P4HTM"
+                     /gene_synonym="EGLN4; HIDEA; HIFPH4; P4H-TM; PH-4; PH4;
+                     PHD4"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1697..1820
+                     /gene="P4HTM"
+                     /gene_synonym="EGLN4; HIDEA; HIFPH4; P4H-TM; PH-4; PH4;
+                     PHD4"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1821..2283
+                     /gene="P4HTM"
+                     /gene_synonym="EGLN4; HIDEA; HIFPH4; P4H-TM; PH-4; PH4;
+                     PHD4"
+                     /inference="alignment:Splign:2.1.0"
+     regulatory      2228..2233
+                     /regulatory_class="polyA_signal_sequence"
+                     /gene="P4HTM"
+                     /gene_synonym="EGLN4; HIDEA; HIFPH4; P4H-TM; PH-4; PH4;
+                     PHD4"
+                     /note="hexamer: AATAAA"
+     polyA_site      2249
+                     /gene="P4HTM"
+                     /gene_synonym="EGLN4; HIDEA; HIFPH4; P4H-TM; PH-4; PH4;
+                     PHD4"
+                     /note="major polyA site"
+ORIGIN
+        1 agagggcgtc ttcacgcagg caccgagaag ctcccactag tgtatgcctt aatggtgccg
+       61 ctcttgtccg cgtctacgct tgggaccttg gcttctgact tggagagtgt acagctctgc
+      121 ccgacggcaa cccagcttgg gaagagaagc cccagcgtgg gctggggctc aaggcgcagg
+      181 aaggccgagc ccggcgcgga cgcaggcggc tccgggcggg ctcagcaccc ccaggcaccg
+      241 tctcctagtg accgcggcgc tcgcgggcct ggcggccgtt gtccgggcga ctgcgcagcg
+      301 cgggcacccc cgcggcccct cccctgggcg cgcgcgcgac ctgggtgcca tggcggcagc
+      361 ggcggtgaca ggccagcggc ctgagaccgc ggcggccgag gaggcctcga ggccgcagtg
+      421 ggcgccgcca gaccactgcc aggctcaggc ggcggccggg ctgggcgacg gcgaggacgc
+      481 accggtgcgt ccgctgtgca agccccgcgg catctgctcg cgcgcctact tcctggtgct
+      541 gatggtgttc gtgcacctgt acctgggtaa cgtgctggcg ctgctgctct tcgtgcacta
+      601 cagcaacggc gacgaaagca gcgatcccgg gccccaacac cgtgcccagg gccccgggcc
+      661 cgagcccacc ttaggtcccc tcacccggct ggagggcatc aaggtggggc acgagcgtaa
+      721 ggtccagctg gtcaccgaca gggatcactt catccgaacc ctcagcctca agccgctgct
+      781 cttcgaaatc cccggcttcc tgactgatga agagtgtcgg ctcatcatcc atctggcgca
+      841 gatgaagggg ttacagcgca gccagatcct gcctactgaa gagtatgaag aggcaatgag
+      901 cactatgcag gtcagccagc tggacctctt ccggctgctg gaccagaacc gtgatgggca
+      961 ccttcagctc cgtgaggttc tggcccagac tcgcctggga aatggatggt ggatgactcc
+     1021 agagagcatt caggagatgt acgccgcgat caaggctgac cctgatggtg acggagtgct
+     1081 gagtctgcag gagttctcca acatggacct tcgggacttc cacaagtaca tgaggagcca
+     1141 caaggcagag tccagtgagc tggtgcggaa cagccaccat acctggctct accagggtga
+     1201 gggtgcccac cacatcatgc gtgccatccg ccagagggtg ctgcgcctca ctcgcctgtc
+     1261 gcctgagatc gtggagctca gcgagccgct gcaggttgtt cgatatggtg aggggggcca
+     1321 ctaccatgcc cacgtggaca gtgggcctgt gtacccagag accatctgct cccataccaa
+     1381 gctggtagcc aacgagtctg tacccttcga gacctcctgc cggcaagtat ctcccaactg
+     1441 ggggctgcct tcaatcctca gaccaggaac acccatgaca caggcacagc cctgcactgt
+     1501 gggcgtgccc cttggcatgg ggccaggaga tcactgggtt atcccggtaa gcccctggga
+     1561 gcatccacaa ctggggacct gctcagtgcc ccccctgcct tacagctaca tgacagtgct
+     1621 gttttatttg aacaacgtca ctggtggggg cgagactgtt ttccctgtag cagataacag
+     1681 aacctacgat gaaatgagtc tgattcagga tgacgtggac ctccgtgaca cacggaggca
+     1741 ctgtgacaag ggaaacctgc gtgtcaagcc ccaacagggc acagcagtct tctggtacaa
+     1801 ctacctgcct gatgggcaag gttgggtggg tgacgtagac gactactcgc tgcacggggg
+     1861 ctgcctggtc acgcgcggca ccaagtggat tgccaacaac tggattaatg tggaccccag
+     1921 ccgagcgcgg caagcgctgt tccaacagga gatggcccgc cttgcccgag aagggggcac
+     1981 cgactcacag cccgagtggg ctctggaccg ggcctaccgc gatgcgcgcg tggaactctg
+     2041 agggaagagt tagccccggt tcccagccgc gggtcgccag ttgcccaaga tcaggggtcc
+     2101 ggctgtcctt ctgtcctgct gcagactaaa ggtctggcca atgtcttgcc ccaccccgcc
+     2161 agccgcgata cggcgcagtt cctatattca tgttatttat tgtgtactga ctccatctgc
+     2221 cccgtcaaat aaaaaaccac aaggttcgag ccgccgggcc cgacaaactc cgggtcggcg
+     2281 aaaaaaaaaa aaaa
+//

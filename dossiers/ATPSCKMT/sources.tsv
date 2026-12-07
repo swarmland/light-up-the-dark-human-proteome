@@ -1,0 +1,11 @@
+identity.json	https://rest.uniprot.org/uniprotkb/Q6P4H8.json
+model.json	https://alphafold.ebi.ac.uk/api/prediction/Q6P4H8
+domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q6P4H8/
+atlas.json	https://www.proteinatlas.org/ENSG00000150756.json
+partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000422338&species=9606&limit=10&required_score=400
+canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_954584.2&rettype=fasta&retmode=text
+studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=30530489,25608518&retmode=json
+atp5mc1.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001002027.1&rettype=fasta&retmode=text
+atp5mc2.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001002031.1&rettype=fasta&retmode=text
+atp5mc3.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001002258.1&rettype=fasta&retmode=text
+atp5mc1.json	https://rest.uniprot.org/uniprotkb/P05496.json

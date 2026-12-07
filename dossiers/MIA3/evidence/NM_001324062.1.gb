@@ -1,0 +1,611 @@
+LOCUS       NM_001324062            8198 bp    mRNA    linear   PRI 23-JUL-2020
+DEFINITION  Homo sapiens MIA SH3 domain ER export factor 3 (MIA3), transcript
+            variant 3, mRNA.
+ACCESSION   NM_001324062 XM_005273121
+VERSION     NM_001324062.1
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (bases 1 to 8198)
+  AUTHORS   Luck K, Kim DK, Lambourne L, Spirohn K, Begg BE, Bian W, Brignall
+            R, Cafarelli T, Campos-Laborie FJ, Charloteaux B, Choi D, Cote AG,
+            Daley M, Deimling S, Desbuleux A, Dricot A, Gebbia M, Hardy MF,
+            Kishore N, Knapp JJ, Kovacs IA, Lemmens I, Mee MW, Mellor JC,
+            Pollis C, Pons C, Richardson AD, Schlabach S, Teeking B, Yadav A,
+            Babor M, Balcha D, Basha O, Bowman-Colin C, Chin SF, Choi SG,
+            Colabella C, Coppin G, D'Amata C, De Ridder D, De Rouck S,
+            Duran-Frigola M, Ennajdaoui H, Goebels F, Goehring L, Gopal A,
+            Haddad G, Hatchi E, Helmy M, Jacob Y, Kassa Y, Landini S, Li R, van
+            Lieshout N, MacWilliams A, Markey D, Paulson JN, Rangarajan S,
+            Rasla J, Rayhan A, Rolland T, San-Miguel A, Shen Y, Sheykhkarimli
+            D, Sheynkman GM, Simonovsky E, Tasan M, Tejeda A, Tropepe V,
+            Twizere JC, Wang Y, Weatheritt RJ, Weile J, Xia Y, Yang X,
+            Yeger-Lotem E, Zhong Q, Aloy P, Bader GD, De Las Rivas J, Gaudet S,
+            Hao T, Rak J, Tavernier J, Hill DE, Vidal M, Roth FP and Calderwood
+            MA.
+  TITLE     A reference map of the human binary protein interactome
+  JOURNAL   Nature 580 (7803), 402-408 (2020)
+   PUBMED   32296183
+REFERENCE   2  (bases 1 to 8198)
+  AUTHORS   Yuan L, Kenny SJ, Hemmati J, Xu K and Schekman R.
+  TITLE     TANGO1 and SEC12 are copackaged with procollagen I to facilitate
+            the generation of large COPII carriers
+  JOURNAL   Proc. Natl. Acad. Sci. U.S.A. 115 (52), E12255-E12264 (2018)
+   PUBMED   30545919
+  REMARK    GeneRIF: Both cTAGE5 and SEC12 were exported with TANGO1 in large
+            COPII carriers.
+REFERENCE   3  (bases 1 to 8198)
+  AUTHORS   Raote I, Ortega-Bellido M, Santos AJ, Foresti O, Zhang C,
+            Garcia-Parajo MF, Campelo F and Malhotra V.
+  TITLE     TANGO1 builds a machine for collagen export by recruiting and
+            spatially organizing COPII, tethers and membranes
+  JOURNAL   Elife 7, e32723 (2018)
+   PUBMED   29513218
+  REMARK    GeneRIF: These data showed that the NRZ tether is required for
+            TANGO1 to assemble into a ring and indicated that stable complexes
+            of TANGO1, cTAGE5 and TANGO1-short, recruit the tether.
+REFERENCE   4  (bases 1 to 8198)
+  AUTHORS   Maeda M, Katada T and Saito K.
+  TITLE     TANGO1 recruits Sec16 to coordinately organize ER exit sites for
+            efficient secretion
+  JOURNAL   J. Cell Biol. 216 (6), 1731-1743 (2017)
+   PUBMED   28442536
+  REMARK    GeneRIF: Mammalian endoplasmic reticulum exit sites are organized
+            by TANGO1 acting as a scaffold, in cooperation with Sec16 for
+            efficient secretion.
+REFERENCE   5  (bases 1 to 8198)
+  AUTHORS   Luo C, Wang F, Ren X, Ke T, Xu C, Tang B, Qin S, Yao Y, Chen Q and
+            Wang QK.
+  TITLE     Identification of a molecular signaling gene-gene regulatory
+            network between GWAS susceptibility genes ADTRP and MIA3/TANGO1 for
+            coronary artery disease
+  JOURNAL   Biochim Biophys Acta Mol Basis Dis 1863 (6), 1640-1653 (2017)
+   PUBMED   28341552
+  REMARK    GeneRIF: ADTRP positively regulates PIK3R3 expression, which leads
+            to activation of AKT and up-regulation of MIA3/TANGO1, thereby
+            regulating endothelial cell functions directly relevant to
+            atherosclerosis.
+REFERENCE   6  (bases 1 to 8198)
+  AUTHORS   Saito K, Chen M, Bard F, Chen S, Zhou H, Woodley D, Polischuk R,
+            Schekman R and Malhotra V.
+  TITLE     TANGO1 facilitates cargo loading at endoplasmic reticulum exit
+            sites
+  JOURNAL   Cell 136 (5), 891-902 (2009)
+   PUBMED   19269366
+REFERENCE   7  (bases 1 to 8198)
+  AUTHORS   Arndt S, Melle C, Mondal K, Klein G, von Eggeling F and Bosserhoff
+            AK.
+  TITLE     Interactions of TANGO and leukocyte integrin CD11c/CD18 regulate
+            the migration of human monocytes
+  JOURNAL   J. Leukoc. Biol. 82 (6), 1466-1472 (2007)
+   PUBMED   17726152
+  REMARK    GeneRIF: The results from this study present TANGO as a novel
+            ligand for CD11c, regulating migratory processes of hematopoietic
+            cells.
+REFERENCE   8  (bases 1 to 8198)
+  AUTHORS   Arndt S and Bosserhoff AK.
+  TITLE     Reduced expression of TANGO in colon and hepatocellular carcinomas
+  JOURNAL   Oncol. Rep. 18 (4), 885-891 (2007)
+   PUBMED   17786351
+  REMARK    GeneRIF: Reduced expression of TANGO is associated with colon and
+            hepatocellular carcinomas
+REFERENCE   9  (bases 1 to 8198)
+  AUTHORS   Arndt S and Bosserhoff AK.
+  TITLE     TANGO is a tumor suppressor of malignant melanoma
+  JOURNAL   Int. J. Cancer 119 (12), 2812-2820 (2006)
+   PUBMED   17044017
+  REMARK    GeneRIF: TANGO transfected cell lines revealed that TANGO
+            expression reduces motility, whereas reduction of TANGO enhances
+            migration.
+REFERENCE   10 (bases 1 to 8198)
+  AUTHORS   Bosserhoff AK, Moser M and Buettner R.
+  TITLE     Characterization and expression pattern of the novel MIA homolog
+            TANGO
+  JOURNAL   Gene Expr. Patterns 4 (4), 473-479 (2004)
+   PUBMED   15183315
+COMMENT     VALIDATED REFSEQ: This record has undergone validation or
+            preliminary review. The reference sequence was derived from
+            AL592148.7 and KF459535.1.
+
+            [WARNING] On Aug 13, 2020 this sequence was replaced by
+            NM_001324062.2.
+
+            On Apr 26, 2016 this sequence version replaced XM_005273121.3.
+
+            Sequence Note: The RefSeq transcript and protein were derived from
+            genomic sequence to make the sequence consistent with the reference
+            genome assembly. The genomic coordinates used for the transcript
+            record were based on alignments.
+
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+
+            ##Evidence-Data-START##
+            Transcript exon combination :: SRR1660803.33501.1,
+                                           SRR1660809.142172.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA1968540, SAMEA1968968
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+            COMPLETENESS: complete on the 3' end.
+PRIMARY     REFSEQ_SPAN         PRIMARY_IDENTIFIER PRIMARY_SPAN        COMP
+            1-142               AL592148.7         122453-122594
+            143-276             AL592148.7         125510-125643
+            277-363             AL592148.7         129119-129205
+            364-3178            AL592148.7         131926-134740
+            3179-3340           AL592148.7         136516-136677
+            3341-3486           AL592148.7         137455-137600
+            3487-3618           AL592148.7         149905-150036
+            3619-3640           AL592148.7         153180-153201
+            3641-3729           AL592148.7         154643-154731
+            3730-3807           AL592148.7         154985-155062
+            3808-3918           AL592148.7         155144-155254
+            3919-3990           AL592148.7         156328-156399
+            3991-4095           AL592148.7         156579-156683
+            4096-4218           AL592148.7         157359-157481
+            4219-4330           AL592148.7         157579-157690
+            4331-4386           AL592148.7         158594-158649
+            4387-4477           AL592148.7         158740-158830
+            4478-4616           AL592148.7         159006-159144
+            4617-4718           AL592148.7         163073-163174
+            4719-4779           AL592148.7         163804-163864
+            4780-4815           AL592148.7         163973-164008
+            4816-4883           AL592148.7         164085-164152
+            4884-4984           AL592148.7         164257-164357
+            4985-5122           KF459535.1         120-257             c
+            5123-5191           AL592148.7         166407-166475
+            5192-5271           AL592148.7         166604-166683
+            5272-5343           AL592148.7         166809-166880
+            5344-5494           AL592148.7         168349-168499
+            5495-8198           AL592148.7         169660-172363
+FEATURES             Location/Qualifiers
+     source          1..8198
+                     /organism="Homo sapiens"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:9606"
+                     /chromosome="1"
+                     /map="1q41"
+     gene            1..8198
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /note="MIA SH3 domain ER export factor 3"
+                     /db_xref="GeneID:375056"
+                     /db_xref="HGNC:HGNC:24008"
+                     /db_xref="MIM:613455"
+     exon            1..142
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /inference="alignment:Splign:2.1.0"
+     CDS             10..5805
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /note="isoform 3 precursor is encoded by transcript
+                     variant 3; C219-reactive peptide; melanoma inhibitory
+                     activity protein 3; transport and Golgi organization
+                     protein 1; MIA family member 3, ER export factor; melanoma
+                     inhibitory activity family, member 3; transport and Golgi
+                     organization protein 1 homolog"
+                     /codon_start=1
+                     /product="transport and Golgi organization protein 1
+                     homolog isoform 3 precursor"
+                     /protein_id="NP_001310991.1"
+                     /db_xref="GeneID:375056"
+                     /db_xref="HGNC:HGNC:24008"
+                     /db_xref="MIM:613455"
+                     /translation="MAAAPGLLVWLLVLRLPWRVPGQLDPSTGRRFSEHKLCADDECS
+                     MLMYRGEALEDFTGPDCRFVNFKKGDPVYVYYKLARGWPEVWAGSVGRTFGYFPKDLI
+                     QVVHEYTKEELQVPTDETDFVCFDGGRDDFHNYNVEELLGFLELYNSAATDSEKAVEK
+                     TLQDMEKNPELSKEREPEPEPVEANSEESDSVFSENTEDLQEQFTTQKHHSHANSQAN
+                     HAQGEQASFESFEEMLQDKLKVPESENNKTSNSSQVSNEQDKIDAYKLLKKEMTLDLK
+                     TKFGSTADALVSDDETTRLVTSLEDDFDEELDTEYYAVGKEDEENQEDFDELPLLTFT
+                     DGEDMKTPAKSGVEKYPTDKEQNSNEEDKVQLTVPPGIKNDDKNILTTWGDTIFSIVT
+                     GGEETRDTMDLESSSSEEEKEDDDDALVPDSKQGKPQSATDYSDPDNVDDGLFIVDIP
+                     KTNNDKEVNAEHHIKGKGRGVQESKRGLVQDKTELEDENQEGMTVHSSVHSNNLNSMP
+                     AAEKGKDTLKSAYDDTENDLKGAAIHISKGMLHEEKPGEQILEGGSESESAQKAAGNQ
+                     MNDRKIQQESLGSAPLMGDDHPNASRDSVEGDALVNGAKLHTLSVEHQREELKEELVL
+                     KTQNQPRFSSPDEIDLPRELEDEVPILGRNLPWQQERDVAATASKQMSEKIRLSEGEA
+                     KEDSLDEEFFHHKAMQGTEVGQTDQTDSTGGPAFLSKVEEDDYPSEELLEDENAINAK
+                     RSKEKNPGNQGRQFDVNLQVPDRAVLGTIHPDPEIEESKQETSMILDSEKTSETAAKG
+                     VNTGGREPNTMVEKERPLADKKAQRPFERSDFSDSIKIQTPELGEVFQNKDSDYLKND
+                     NPEEHLKTSGLAGEPEGELSKEDHENTEKYMGTESQGSAAAEPEDDSFHWTPHTSVEP
+                     GHSDKREDLLIISSFFKEQQSLQRFQKYFNVHELEALLQEMSSKLKSAQQESLPYNME
+                     KVLDKVFRASESQILSIAEKMLDTRVAENRDLGMNENNIFEEAAVLDDIQDLIYFVRY
+                     KHSTAEETATLVMAPPLEEGLGGAMEEMQPLHEDNFSREKTAELNVQVPEEPTHLDQR
+                     VIGDTHASEVSQKPNTEKDLDPGPVTTEDTPMDAIDANKQPETAAEEPASVTPLENAI
+                     LLIYSFMFYLTKSLVATLPDDVQPGPDFYGLPWKPVFITAFLGIASFAIFLWRTVLVV
+                     KDRVYQVTEQQISEKLKTIMKENTELVQKLSNYEQKIKESKKHVQETRKQNMILSDEA
+                     IKYKDKIKTLEKNQEILDDTAKNLRVMLESEREQNVKNQDLISENKKSIEKLKDVISM
+                     NASEFSEVQIALNEAKLSEEKVKSECHRVQEENARLKKKKEQLQQEIEDWSKLHAELS
+                     EQIKSFEKSQKDLEVALTHKDDNINALTNCITQLNLLECESESEGQNKGGNDSDELAN
+                     GEVGGDRNEKMKNQIKQMMDVSRTQTAISVVEEDLKLLQLKLRASVSTKCNLEDQVKK
+                     LEDDRNSLQAAKAGLEDECKTLRQKVEILNELYQQKEMALQKKLSQEEYERQEREHRL
+                     SAADEKAVSAAEEVKTYKRRIEEMEDELQKTERSFKNQIATHEKKAHENWLKARAAER
+                     AIAEEKREAANLRHKLLELTQKMAMLQEEPVIVKPMPGKPNTQNPPRRGPLSQNGSFG
+                     PSPVSGGECSPPLTVEPPVRPLSATLNRRDMPRSEFGSVDGPLPHPRWSAEASGKPSP
+                     SDPGSGTATMMNSSSRGSSPTRVLDEGKQTVLQEPEVPSVPSITSLAERPVAVNMAPK
+                     GPPPFPGVPLMSTPMGGPVPPPIRYGPPPQLCGPFGPRPLPPPFGPGMRPPLGLREFA
+                     PGVPPGRRDLPLHPRGFLPGHAPFRPLGSLGPREYFIPGTRLPPPTHGPQEYPPPPAV
+                     RDLLPSGSRDEPPPASQSTSQDCSQALKQSP"
+     sig_peptide     10..75
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /inference="COORDINATES: ab initio prediction:SignalP:4.0"
+     misc_feature    685..687
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /note="Phosphoserine, by FAM20C.
+                     /evidence=ECO:0000269|PubMed:26091039; propagated from
+                     UniProtKB/Swiss-Prot (Q5JRA6.1); phosphorylation site"
+     misc_feature    694..696
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /note="Phosphoserine, by FAM20C.
+                     /evidence=ECO:0000269|PubMed:26091039; propagated from
+                     UniProtKB/Swiss-Prot (Q5JRA6.1); phosphorylation site"
+     misc_feature    745..747
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000255; propagated from
+                     UniProtKB/Swiss-Prot (Q5JRA6.1); glycosylation site"
+     misc_feature    1774..1776
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000269|PubMed:19159218; propagated from
+                     UniProtKB/Swiss-Prot (Q5JRA6.1); glycosylation site"
+     misc_feature    2188..2190
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000244|PubMed:24275569; propagated from
+                     UniProtKB/Swiss-Prot (Q5JRA6.1); phosphorylation site"
+     misc_feature    2635..2637
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000244|PubMed:24275569; propagated from
+                     UniProtKB/Swiss-Prot (Q5JRA6.1); phosphorylation site"
+     misc_feature    3208..3210
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000244|PubMed:24275569; propagated from
+                     UniProtKB/Swiss-Prot (Q5JRA6.1); phosphorylation site"
+     misc_feature    3538..3600
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q5JRA6.1);
+                     transmembrane region"
+     misc_feature    3640..4959
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q5JRA6.1);
+                     Region: Mediates interaction with MIA2.
+                     /evidence=ECO:0000269|PubMed:21525241"
+     misc_feature    4300..4302
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000250|UniProtKB:Q8BI84; propagated from
+                     UniProtKB/Swiss-Prot (Q5JRA6.1); phosphorylation site"
+     misc_feature    5005..5007
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000250|UniProtKB:Q8BI84; propagated from
+                     UniProtKB/Swiss-Prot (Q5JRA6.1); phosphorylation site"
+     misc_feature    5041..5043
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000250|UniProtKB:Q8BI84; propagated from
+                     UniProtKB/Swiss-Prot (Q5JRA6.1); phosphorylation site"
+     misc_feature    5125..5127
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000244|PubMed:23186163,
+                     ECO:0000244|PubMed:24275569; propagated from
+                     UniProtKB/Swiss-Prot (Q5JRA6.1); phosphorylation site"
+     misc_feature    5188..5190
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000250|UniProtKB:Q8BI84; propagated from
+                     UniProtKB/Swiss-Prot (Q5JRA6.1); phosphorylation site"
+     misc_feature    5230..5232
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000250|UniProtKB:Q8BI84; propagated from
+                     UniProtKB/Swiss-Prot (Q5JRA6.1); phosphorylation site"
+     misc_feature    5242..5244
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000244|PubMed:21406692; propagated from
+                     UniProtKB/Swiss-Prot (Q5JRA6.1); phosphorylation site"
+     misc_feature    5431..5433
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /note="Asymmetric dimethylarginine.
+                     /evidence=ECO:0000250|UniProtKB:Q8BI84; propagated from
+                     UniProtKB/Swiss-Prot (Q5JRA6.1); methylation site"
+     misc_feature    5443..5622
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q5JRA6.1);
+                     Region: SEC16A-interacting region (SIR), required for its
+                     localization to endoplasmic reticulum exit sites and for
+                     its interaction with SEC16A.
+                     /evidence=ECO:0000269|PubMed:28442536"
+     misc_feature    5755..5757
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000250|UniProtKB:Q8BI84; propagated from
+                     UniProtKB/Swiss-Prot (Q5JRA6.1); phosphorylation site"
+     misc_feature    5797..5799
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /note="Phosphoserine, by FAM20C.
+                     /evidence=ECO:0000244|PubMed:18669648,
+                     ECO:0000244|PubMed:24275569, ECO:0000269|PubMed:26091039;
+                     propagated from UniProtKB/Swiss-Prot (Q5JRA6.1);
+                     phosphorylation site"
+     exon            143..276
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /inference="alignment:Splign:2.1.0"
+     exon            277..363
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /inference="alignment:Splign:2.1.0"
+     exon            364..3178
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /inference="alignment:Splign:2.1.0"
+     exon            3179..3340
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /inference="alignment:Splign:2.1.0"
+     exon            3341..3486
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /inference="alignment:Splign:2.1.0"
+     exon            3487..3618
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /inference="alignment:Splign:2.1.0"
+     exon            3619..3640
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /inference="alignment:Splign:2.1.0"
+     exon            3641..3729
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /inference="alignment:Splign:2.1.0"
+     exon            3730..3807
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /inference="alignment:Splign:2.1.0"
+     exon            3808..3918
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /inference="alignment:Splign:2.1.0"
+     exon            3919..3990
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /inference="alignment:Splign:2.1.0"
+     exon            3991..4095
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /inference="alignment:Splign:2.1.0"
+     exon            4096..4218
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /inference="alignment:Splign:2.1.0"
+     exon            4219..4330
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /inference="alignment:Splign:2.1.0"
+     exon            4331..4386
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /inference="alignment:Splign:2.1.0"
+     exon            4387..4477
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /inference="alignment:Splign:2.1.0"
+     exon            4478..4616
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /inference="alignment:Splign:2.1.0"
+     exon            4617..4718
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /inference="alignment:Splign:2.1.0"
+     exon            4719..4779
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /inference="alignment:Splign:2.1.0"
+     exon            4780..4815
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /inference="alignment:Splign:2.1.0"
+     exon            4816..4883
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /inference="alignment:Splign:2.1.0"
+     exon            4884..4984
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /inference="alignment:Splign:2.1.0"
+     exon            4985..5122
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /inference="alignment:Splign:2.1.0"
+     exon            5123..5191
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /inference="alignment:Splign:2.1.0"
+     exon            5192..5271
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /inference="alignment:Splign:2.1.0"
+     exon            5272..5343
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /inference="alignment:Splign:2.1.0"
+     exon            5344..5494
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /inference="alignment:Splign:2.1.0"
+     exon            5495..8198
+                     /gene="MIA3"
+                     /gene_synonym="ARNT; D320; TANGO; TANGO1; UNQ6077"
+                     /inference="alignment:Splign:2.1.0"
+ORIGIN
+        1 gaccacaaca tggctgcggc gcctgggctg ctcgtctggc tgctcgtgct ccggctgccc
+       61 tggcgggtgc cgggccagct ggaccccagc actggccggc ggttctcgga gcacaaactc
+      121 tgcgcggacg acgaatgcag catgttaatg taccgcggtg aggctcttga agatttcaca
+      181 ggcccggatt gtcgttttgt gaattttaaa aaaggtgatc ctgtatatgt ttactataaa
+      241 ctggcaagag gatggcctga agtttgggct ggaagtgttg gacgcacttt tggatatttt
+      301 ccaaaagatt taatccaggt agttcatgaa tataccaaag aagagctaca agttccaaca
+      361 gatgagacgg attttgtttg ttttgatgga ggaagagatg attttcataa ttataatgta
+      421 gaagaacttt tagggttttt ggaactgtac aattctgcag ctacagattc tgagaaagct
+      481 gtagaaaaaa ctttacagga tatggaaaaa aaccctgaat tatctaagga aagggaacct
+      541 gaacctgaac cagtagaagc caactcagag gaaagtgata gtgtattctc agaaaacact
+      601 gaggatcttc aggaacagtt tacaactcag aagcaccact cccatgcaaa cagccaagca
+      661 aatcatgctc agggagagca ggcttcattt gaatcttttg aagaaatgct gcaagataaa
+      721 ctaaaagtgc cagaaagtga aaacaacaaa accagcaata gttctcaggt ctcaaatgaa
+      781 caggataaga ttgatgccta taaacttttg aaaaaagaaa tgactctaga cttgaaaacc
+      841 aaatttggct caacagctga tgcacttgta tctgatgatg agacaaccag actcgttact
+      901 tcattagaag atgattttga tgaggaattg gatactgagt attatgcagt tggaaaggaa
+      961 gatgaggaga accaagaaga ctttgatgag ttgccattac ttacctttac agatggggaa
+     1021 gatatgaaaa ctccagcaaa gtctggcgtt gagaaatatc caacagataa agagcagaat
+     1081 tcaaatgaag aggacaaggt tcagctaact gtgccccctg gcatcaaaaa tgatgataaa
+     1141 aatatactaa caacctgggg ggacactatc ttctctattg tcacaggagg tgaagaaaca
+     1201 agagatacga tggatttaga gagctctagt tcagaggaag aaaaagaaga tgatgatgat
+     1261 gcattagtcc cagatagcaa acaggggaaa ccacagtcag caacagatta tagtgaccct
+     1321 gacaatgtag atgatggtct ttttattgta gacattccta aaacaaataa tgacaaagaa
+     1381 gtaaacgcag aacatcacat taaaggaaaa gggaggggag ttcaggaatc caagaggggc
+     1441 ctggtacaag ataagacaga attagaggat gaaaatcaag aaggcatgac tgtgcacagt
+     1501 tctgttcaca gcaataacct caactctatg ccagctgctg aaaagggtaa agacacatta
+     1561 aaatcagctt atgatgatac agaaaatgac ctaaaaggag cagctattca tatctcaaaa
+     1621 ggaatgctcc acgaagaaaa gcctggagag cagattttgg aaggtggctc agagagtgaa
+     1681 tctgcacaga aagctgcagg gaatcaaatg aatgacagaa agattcaaca ggaatccctg
+     1741 ggtagtgcac cactcatggg agatgaccac cctaacgcat ccagagacag tgtggaggga
+     1801 gacgctttgg taaatggggc caaactgcac acgctttcag tggagcatca acgtgaggaa
+     1861 ttgaaagagg aattagttct taaaactcaa aaccaaccta gattctcctc tccagatgag
+     1921 attgatttgc ccagagaact ggaagacgag gttcccattc tgggaagaaa tcttccctgg
+     1981 caacaagaaa gagatgtggc tgccacagcc agtaagcaaa tgagtgagaa gataaggctc
+     2041 tctgagggag aagccaaaga ggactccttg gatgaagagt tttttcatca caaggcaatg
+     2101 cagggcacag aggtaggaca gacagaccaa actgacagca caggaggacc agctttcctt
+     2161 tctaaagtag aagaggatga ttatccctct gaagaactac tagaggatga aaacgctata
+     2221 aatgcaaaac ggtctaaaga aaaaaaccct gggaatcagg gcaggcagtt tgatgttaat
+     2281 ctgcaagtcc ctgacagagc agttttaggg accattcatc cagatccaga aattgaagaa
+     2341 agcaagcaag aaactagtat gattttggat agcgaaaaaa caagtgagac tgctgccaaa
+     2401 ggggtcaaca caggaggcag ggaaccaaat acaatggtgg aaaaagaacg ccctctggca
+     2461 gataagaaag cacagagacc atttgaacga agtgactttt ctgacagcat aaaaattcag
+     2521 actccagaat taggtgaagt gtttcagaat aaagattctg attatctgaa gaacgacaac
+     2581 cctgaggaac atctgaagac ctcagggctt gcaggggagc ctgagggaga actctcaaaa
+     2641 gaggaccatg agaacacaga gaagtacatg ggcacagaaa gccaggggtc tgctgctgca
+     2701 gaacctgaag atgactcgtt ccactggact ccacatacaa gtgtagagcc agggcatagt
+     2761 gacaagaggg aggacttact tatcataagc agcttcttta aagaacaaca gtctttgcag
+     2821 cggttccaga agtactttaa tgtccatgag ctggaagcct tgctacaaga aatgtcatca
+     2881 aaactgaagt cagcgcagca ggagagcctg ccctataata tggaaaaagt cctagataag
+     2941 gtcttccgtg cttctgagtc acaaattctg agcatagcag aaaaaatgct tgatactcgt
+     3001 gtggctgaaa atagagatct gggaatgaac gaaaataaca tatttgaaga ggctgcagtg
+     3061 cttgatgaca ttcaagacct catctatttt gtcaggtaca agcactccac agcagaggag
+     3121 acagccacac tggtgatggc accacctcta gaggaaggct tgggtggagc aatggaagag
+     3181 atgcaaccac tgcatgaaga taatttctca cgagagaaga cagcagaact taatgtgcag
+     3241 gttcctgaag aacccaccca cttggaccaa cgtgtgattg gggacactca tgcctcagaa
+     3301 gtgtcacaga agccaaatac tgagaaagac ctggacccag ggccagttac aacagaagac
+     3361 actcctatgg atgctattga tgcaaacaag caaccagaga cagccgccga agagccggca
+     3421 agtgtcacac ctttggaaaa cgcaatcctt ctaatatatt cattcatgtt ttatttaact
+     3481 aagtcgctag ttgctacatt gcctgatgat gttcagcctg ggcctgattt ttatggactg
+     3541 ccatggaaac ctgtatttat cactgccttc ttgggaattg cttcgtttgc cattttctta
+     3601 tggagaactg tccttgttgt gaaggataga gtatatcaag tcacggaaca gcaaatttct
+     3661 gagaagttga agactatcat gaaagaaaat acagaacttg tacaaaaatt gtcaaattat
+     3721 gaacagaaga tcaaggaatc aaagaaacat gttcaggaaa ccaggaaaca aaatatgatt
+     3781 ctctctgatg aagcaattaa atataaggat aaaatcaaga cacttgaaaa aaatcaggaa
+     3841 attctggatg acacagctaa aaatcttcgt gttatgctag aatctgagag agaacagaat
+     3901 gtcaagaatc aggacttgat atcagaaaac aagaaatcta tagagaagtt aaaggatgtt
+     3961 atttcaatga atgcctcaga attttcagag gttcagattg cacttaatga agctaagctt
+     4021 agtgaagaga aggtgaagtc tgaatgccat cgggttcaag aagaaaatgc taggcttaag
+     4081 aagaaaaaag agcagttgca gcaggaaatc gaagactgga gtaaattaca tgctgagctc
+     4141 agtgagcaaa tcaaatcatt tgagaagtct cagaaagatt tggaagtagc tcttactcac
+     4201 aaggatgata atattaatgc tttgactaac tgcattacac agttgaatct gttagagtgt
+     4261 gaatctgaat ctgagggtca aaataaaggt ggaaatgatt cagatgaatt agcaaatgga
+     4321 gaagtgggag gtgaccggaa tgagaagatg aaaaatcaaa ttaagcagat gatggatgtc
+     4381 tctcggacac agactgcaat atcggtagtt gaagaggatc taaagctttt acagcttaag
+     4441 ctaagagcct ccgtgtccac taaatgtaac ctggaagacc aggtaaagaa attggaagat
+     4501 gaccgcaact cactacaagc tgccaaagct ggactggaag atgaatgcaa aaccttgagg
+     4561 cagaaagtgg agattctgaa tgagctctat cagcagaagg agatggcttt gcaaaagaaa
+     4621 ctgagtcaag aagagtatga acggcaagaa agagagcaca ggctgtcagc tgcagatgaa
+     4681 aaggcagttt cggctgcaga ggaagtaaaa acttacaagc ggagaattga agaaatggag
+     4741 gatgaattac agaagacaga gcggtcattt aaaaaccaga tcgctaccca tgagaagaaa
+     4801 gctcatgaaa actggctcaa agctcgtgct gcagaaagag ctatagctga agagaaaagg
+     4861 gaagctgcca atttgagaca caaattatta gaattaacac aaaagatggc aatgctgcaa
+     4921 gaagaacctg tgattgtaaa accaatgcca ggaaaaccaa atacacaaaa ccctccacgg
+     4981 agaggtcctc tgagccagaa tggctctttt ggcccatccc ctgtgagtgg tggagaatgc
+     5041 tcccctccat tgacagtgga gccacccgtg agacctctct ctgctactct caatcgaaga
+     5101 gatatgccta gaagtgaatt tggatcagtg gacgggcctc tacctcatcc tcgatggtca
+     5161 gctgaggcat ctgggaaacc ctctccttct gatccaggat ctggtacagc taccatgatg
+     5221 aacagcagct caagaggctc ttcccctacc agggtactcg atgaaggcaa gcaaactgtt
+     5281 ctccaagagc ctgaagtccc ctcagttccc agcattacat ctttggctga gcgtccagta
+     5341 gcagttaata tggctccaaa agggccccct cctttcccag gagtccctct catgagcacc
+     5401 cccatgggag gccctgtacc accacccatt cgatatggac caccacctca gctctgcgga
+     5461 ccttttgggc ctcggccact tcctccaccc tttggccctg gtatgcgtcc accactaggc
+     5521 ttaagagaat ttgcaccagg cgttccacca ggaagacggg acctgcctct ccaccctcgg
+     5581 ggatttttac ctggacacgc accatttaga cctttaggtt cacttggccc aagagagtac
+     5641 tttattcctg gtacccgatt accaccccca acccatggtc cccaggaata cccaccacca
+     5701 cctgctgtaa gagacttact gccgtcaggc tctagagatg agcctccacc tgcctctcag
+     5761 agcactagcc aggactgttc acaggcttta aaacagagcc cataaaacta tgacctctga
+     5821 ggtttcattg gaaagaaagt gtactgtgca ttatccatta cagtaaagga tttcattggc
+     5881 ttcaaaatcc aaaagtttat tttaaaaggt ttgttgttag aactaagctg ccttggcagt
+     5941 gtgcattttt gagccaaaca attcaaaaat gtcatttctt ccctaaataa aaatcacctt
+     6001 ttaagctaga gcgtccttac aactttgaaa tgtgcaataa agaatacctg tgttttagct
+     6061 aatgtagcat atgtaattgc aaaatgattt agaatgtcat gaaaaatatg aacatttcct
+     6121 gtggaaatgc tttaagaaca tgtatttcca ttatcctatt tttagtgtac accagctgaa
+     6181 tacggagcaa tggtgtttat aagcgttttt ttaaactatc tggtcacaaa gactgttacg
+     6241 ctaaaaatgt ttactaaaag atcactaaac tatctcccct cttgctgaag ttctttgtag
+     6301 taatagctca taaaaatttg tttattaata tttcccaagt gtctgttgac tcattggact
+     6361 gttatgaggc ttgtgccatt tggggaacat gtaaactcag gctcccagaa ctgaagatgg
+     6421 tggctggtgg cacacttccg gctgctcctc cgtcacctgt gaactctaca agtgacgtct
+     6481 ttttatttca aagaagttta tttcccactt gtatagcatt cacatgcttt ctttacgatc
+     6541 ctcattgtct atttgagaat ggttttctga gagtgagttt acattagtag caagagttgt
+     6601 ttgacctgat gttccattgt ttttaccatt cctgtagaaa aagggtgcac aacagaaaaa
+     6661 tgaaaatgat gtgtcatggc cataaaagta tagaaatctt taaaaatttt aaaatgtaca
+     6721 gtcccttatc tatctttccc attccttgcc actgattttt gaggaatata ataaaaagat
+     6781 tggaagagta taatgccatg agaaagaatg atttaggact gtgagggtta taacatgccc
+     6841 taggtcagca accaagggtt gaaatcagtt ctgttttagg gggaaatggg ggcgacagat
+     6901 attattccaa aattaatatt aattaatatt taaacgttgg tgtttttatt taaaaatcag
+     6961 taactaacca tctggaattg caccatactt aaagtcttat ccattactac actgtcttta
+     7021 aaacaatgtt tctttaaata ctctacaacg tttctaagaa cgaacttcag acattttaat
+     7081 tacagtaata atagcactcc ttttaaggag tttcagatcc acactaaaac taaaatcata
+     7141 aaaggctgat acttttgttt gctgctaggc tatattcttc cattctttga agtcctatga
+     7201 tgtaatattt ttgaaaccta gtgtatgtct tgtcactgtt gtgatattta atcgattaag
+     7261 aataccttgt aaaaaggagc aaaagcttca atgtgaaaca attttctctc tttatactaa
+     7321 acaactgaag atagatagtt tagaaagata aggacctttg aaagaagaca actctgtcaa
+     7381 agttcataag gaatataaaa attcttcagg aaaagagaat tcaatctata tgtcctcccg
+     7441 tttaatatca agaatagaag aaattaagag gaaaactcca cagaagagca taggccactt
+     7501 ttagccatgt aaaaataaga ttaagtcaca aatacaactt ttgaatttac ctgtcaatat
+     7561 ctctttagga cacaaaacaa tgctgaagtt aatataattt ctaattttaa atgtcattta
+     7621 agtgtagatt atgccatcta ggaaggtaag taggaaaggt aaattaaatc tatttttaaa
+     7681 attcaaaata ttagagtatt tttcccctct aaagcctttt ttggtgatta ttctgtatct
+     7741 gacataattg agaaactggt aagctgtaaa gattccagtg tagcttctct gagaagttgt
+     7801 gagccagtcc ataactgctt cctcacatcc atctgattgc accatttctg cagcaaaccc
+     7861 caaagcaggg tgccaatatg cagatggcat agggagtatc atccctcagc caaatcactt
+     7921 ttccatctct aaagtttcat ctattttgga agtcatctcc aactaattgt gtctggattt
+     7981 agttgctaaa attgtcttat ttatgaagca gcaatattca gcctgaaagc atttctgcca
+     8041 tagttgttgt agttatatcg ccaatggctg atttttttca ttggaaagta aatttaagta
+     8101 attcgtggga tgtggtatat tctgtgtcaa cttcaagata atcactcatt ttctcgttat
+     8161 attcaggtct gaattaaagt taagttaatc acacagtg
+//

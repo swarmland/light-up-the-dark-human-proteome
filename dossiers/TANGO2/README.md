@@ -25,4 +25,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [a073127585](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/a073127585e283d8e9e4158d8d3e32d3ac24171f) | Replayed eleven source requests, confirmed the 276-residue human reference and both crystal chains, and checked the GGG-to-AGG substitution on archived NM_152906.5. Reviewed the family data, the purified acyl-CoA competition assay and the separate HepG2 localization and lipidomics experiments. |

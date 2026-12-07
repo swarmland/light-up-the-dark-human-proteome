@@ -23,4 +23,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [5453c7b1ec](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/5453c7b1ecfc2f784509f1d564a3f8bea1de4861) | Replayed nine public sources. Verified the 554-residue reference and the Asn263 and Asn232 isoform mappings. Reviewed the human cholestasis and patient-cell cilia findings separately from mouse liver expression. |

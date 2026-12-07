@@ -26,5 +26,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [f3d5daa3e7](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/f3d5daa3e73d32ef673c02a7c10105cb5ab9bf5d) | Replayed seven source requests, compared the UniProt and RefSeq chains, and checked human ascertainment and zebrafish probe interpretation against the primary papers. |
 | | | | |

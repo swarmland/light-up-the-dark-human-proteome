@@ -1,0 +1,179 @@
+attempt	dossier	record	source_url	result
+initial	NACC1	identity.json	https://rest.uniprot.org/uniprotkb/Q96RE7.json	identical
+initial	NACC1	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q96RE7	identical
+initial	NACC1	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q96RE7/	identical
+initial	NACC1	atlas.json	https://www.proteinatlas.org/ENSG00000160877.json	identical
+initial	NACC1	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000292431&species=9606&limit=10&required_score=400	identical
+initial	NACC1	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_443108.1&rettype=fasta&retmode=text	outer whitespace only
+initial	NACC1	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=28132692,40910719,37533751,33327466,39225042&retmode=json	request or extraction failed: curl: (56) The requested URL returned error: 429
+initial	NACC1	historical.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_052876.3&rettype=gb&retmode=text	request or extraction failed: curl: (56) The requested URL returned error: 429
+initial	NACC1	mouse.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_080064.3&rettype=fasta&retmode=text	outer whitespace only
+initial	NACC1	structure.json	https://data.rcsb.org/rest/v1/core/entry/8YZS	identical
+initial	NACC1	chain.json	https://data.rcsb.org/rest/v1/core/polymer_entity/8YZS/1	identical
+initial	NACC1	dna.json	https://data.rcsb.org/rest/v1/core/polymer_entity/8YZS/2	identical
+initial	NACC1	verifier		failed or incomplete
+initial	P4HTM	identity.json	https://rest.uniprot.org/uniprotkb/Q9NXG6.json	identical
+initial	P4HTM	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q9NXG6	identical
+initial	P4HTM	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q9NXG6/	identical
+initial	P4HTM	atlas.json	https://www.proteinatlas.org/ENSG00000178467.json	identical
+initial	P4HTM	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000341422&species=9606&limit=10&required_score=400	identical
+initial	P4HTM	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_808808.1&rettype=fasta&retmode=text	outer whitespace only
+initial	P4HTM	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=30940925,33334883,35908151,17726031&retmode=json	request or extraction failed: curl: (56) The requested URL returned error: 429
+initial	P4HTM	long.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_808807.2&rettype=fasta&retmode=text	request or extraction failed: curl: (56) The requested URL returned error: 429
+initial	P4HTM	long.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_177938.2&rettype=gb&retmode=text	content differs
+initial	P4HTM	structure.json	https://data.rcsb.org/rest/v1/core/entry/6TP5	identical
+initial	P4HTM	chain.json	https://data.rcsb.org/rest/v1/core/polymer_entity/6TP5/1	identical
+initial	P4HTM	short.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_177939.3&rettype=gb&retmode=text	content differs
+initial	P4HTM	calcium.json	https://data.rcsb.org/rest/v1/core/nonpolymer_entity/6TP5/9	identical
+initial	P4HTM	iron.json	https://data.rcsb.org/rest/v1/core/nonpolymer_entity/6TP5/6	identical
+initial	P4HTM	analogue.json	https://data.rcsb.org/rest/v1/core/nonpolymer_entity/6TP5/5	identical
+initial	P4HTM	verifier		failed or incomplete
+initial	PLEKHM1	identity.json	https://rest.uniprot.org/uniprotkb/Q9Y4G2.json	identical
+initial	PLEKHM1	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q9Y4G2	identical
+initial	PLEKHM1	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q9Y4G2/	identical
+initial	PLEKHM1	atlas.json	https://www.proteinatlas.org/ENSG00000225190.json	identical
+initial	PLEKHM1	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000389913&species=9606&limit=10&required_score=400	identical
+initial	PLEKHM1	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_055613.1&rettype=fasta&retmode=text	outer whitespace only
+initial	PLEKHM1	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=17404618,25498145,28655748,27864321&retmode=json	identical
+initial	PLEKHM1	transcript.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_014798.3&rettype=gb&retmode=text	content differs
+initial	PLEKHM1	structure.json	https://data.rcsb.org/rest/v1/core/entry/5DPS	identical
+initial	PLEKHM1	chain.json	https://data.rcsb.org/rest/v1/core/polymer_entity/5DPS/1	identical
+initial	PLEKHM1	splice-reference.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NG_012932.1&seq_start=17634&seq_stop=17888&rettype=fasta&retmode=text	outer whitespace only
+initial	PLEKHM1	gabarap.json	https://rest.uniprot.org/uniprotkb/O95166.json	identical
+initial	PLEKHM1	verifier		passed
+initial	SLC25A46	identity.json	https://rest.uniprot.org/uniprotkb/Q96AG3.json	identical
+initial	SLC25A46	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q96AG3	identical
+initial	SLC25A46	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q96AG3/	identical
+initial	SLC25A46	atlas.json	https://www.proteinatlas.org/ENSG00000164209.json	identical
+initial	SLC25A46	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000348211&species=9606&limit=10&required_score=400	identical
+initial	SLC25A46	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_620128.1&rettype=fasta&retmode=text	outer whitespace only
+initial	SLC25A46	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=26168012,27390132,36977595,28057766,40749828&retmode=json	identical
+initial	SLC25A46	transcript.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_138773.4&rettype=gb&retmode=text	content differs
+initial	SLC25A46	structure.json	https://data.rcsb.org/rest/v1/core/entry/8TMU	identical
+initial	SLC25A46	peptide.json	https://data.rcsb.org/rest/v1/core/polymer_entity/8TMU/4	identical
+initial	SLC25A46	verifier		passed
+initial	ATPSCKMT	identity.json	https://rest.uniprot.org/uniprotkb/Q6P4H8.json	identical
+initial	ATPSCKMT	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q6P4H8	identical
+initial	ATPSCKMT	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q6P4H8/	identical
+initial	ATPSCKMT	atlas.json	https://www.proteinatlas.org/ENSG00000150756.json	identical
+initial	ATPSCKMT	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000422338&species=9606&limit=10&required_score=400	identical
+initial	ATPSCKMT	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_954584.2&rettype=fasta&retmode=text	outer whitespace only
+initial	ATPSCKMT	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=30530489,25608518&retmode=json	identical
+initial	ATPSCKMT	atp5mc1.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001002027.1&rettype=fasta&retmode=text	request or extraction failed: curl: (56) The requested URL returned error: 429
+initial	ATPSCKMT	atp5mc2.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001002031.1&rettype=fasta&retmode=text	outer whitespace only
+initial	ATPSCKMT	atp5mc3.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001002258.1&rettype=fasta&retmode=text	request or extraction failed: curl: (56) The requested URL returned error: 429
+initial	ATPSCKMT	atp5mc1.json	https://rest.uniprot.org/uniprotkb/P05496.json	identical
+initial	ATPSCKMT	verifier		failed or incomplete
+initial	KIFBP	identity.json	https://rest.uniprot.org/uniprotkb/Q96EK5.json	identical
+initial	KIFBP	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q96EK5	identical
+initial	KIFBP	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q96EK5/	identical
+initial	KIFBP	atlas.json	https://www.proteinatlas.org/ENSG00000198954.json	identical
+initial	KIFBP	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000354848&species=9606&limit=10&required_score=400	identical
+initial	KIFBP	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_056449.1&rettype=fasta&retmode=text	outer whitespace only
+initial	KIFBP	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=15883926,34797717,23427148,32939943,33252036&retmode=json	identical
+initial	KIFBP	transcript.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_015634.4&rettype=gb&retmode=text	content differs
+initial	KIFBP	kazusa.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=AB033105.1&rettype=gb&retmode=text	content differs
+initial	KIFBP	structure.json	https://data.rcsb.org/rest/v1/core/entry/7RYP	identical
+initial	KIFBP	entity1.json	https://data.rcsb.org/rest/v1/core/polymer_entity/7RYP/1	identical
+initial	KIFBP	entity2.json	https://data.rcsb.org/rest/v1/core/polymer_entity/7RYP/2	identical
+initial	KIFBP	kif15.json	https://rest.uniprot.org/uniprotkb/Q9NS87.json	identical
+initial	KIFBP	verifier		passed
+initial	CCDC47	identity.json	https://rest.uniprot.org/uniprotkb/Q96A33.json	identical
+initial	CCDC47	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q96A33	identical
+initial	CCDC47	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q96A33/	identical
+initial	CCDC47	atlas.json	https://www.proteinatlas.org/ENSG00000108588.json	identical
+initial	CCDC47	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000225726&species=9606&limit=10&required_score=400	identical
+initial	CCDC47	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_064583.2&rettype=fasta&retmode=text	outer whitespace only
+initial	CCDC47	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=30401460,32814900,36261528,32820719&retmode=json	identical
+initial	CCDC47	historical.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_020198.2&rettype=gb&retmode=text	content differs
+initial	CCDC47	transcript.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_020198.3&rettype=gb&retmode=text	content differs
+initial	CCDC47	structure.json	https://data.rcsb.org/rest/v1/core/entry/6W6L	identical
+initial	CCDC47	chain.json	https://data.rcsb.org/rest/v1/core/polymer_entity/6W6L/53	identical
+initial	CCDC47	verifier		passed
+initial	CRIPT	identity.json	https://rest.uniprot.org/uniprotkb/Q9P021.json	identical
+initial	CRIPT	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q9P021	identical
+initial	CRIPT	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q9P021/	identical
+initial	CRIPT	atlas.json	https://www.proteinatlas.org/ENSG00000119878.json	identical
+initial	CRIPT	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000238892&species=9606&limit=10&required_score=400	identical
+initial	CRIPT	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_054890.1&rettype=fasta&retmode=text	outer whitespace only
+initial	CRIPT	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=24389050,27250922,9581762,8674113,31831623&retmode=json	identical
+initial	CRIPT	transcript.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_014171.6&rettype=gb&retmode=text	content differs
+initial	CRIPT	historical.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_014171.4&rettype=gb&retmode=text	content differs
+initial	CRIPT	structure.json	https://data.rcsb.org/rest/v1/core/entry/1BE9	identical
+initial	CRIPT	pdz.json	https://data.rcsb.org/rest/v1/core/polymer_entity/1BE9/1	identical
+initial	CRIPT	peptide.json	https://data.rcsb.org/rest/v1/core/polymer_entity/1BE9/2	identical
+initial	CRIPT	verifier		passed
+initial	SERAC1	identity.json	https://rest.uniprot.org/uniprotkb/Q96JX3.json	identical
+initial	SERAC1	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q96JX3	identical
+initial	SERAC1	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q96JX3/	identical
+initial	SERAC1	atlas.json	https://www.proteinatlas.org/ENSG00000122335.json	identical
+initial	SERAC1	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000496731&species=9606&limit=10&required_score=400	identical
+initial	SERAC1	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_116250.3&rettype=fasta&retmode=text	outer whitespace only
+initial	SERAC1	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=22683713,23401890,34751152&retmode=json	identical
+initial	SERAC1	transcript.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_032861.4&rettype=gb&retmode=text	content differs
+initial	SERAC1	splice-reference.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NG_032889.1&seq_start=55460&seq_stop=55561&rettype=fasta&retmode=text	outer whitespace only
+initial	SERAC1	verifier		passed
+initial	TMEM63A	identity.json	https://rest.uniprot.org/uniprotkb/O94886.json	identical
+initial	TMEM63A	model.json	https://alphafold.ebi.ac.uk/api/prediction/O94886	identical
+initial	TMEM63A	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/O94886/	identical
+initial	TMEM63A	atlas.json	https://www.proteinatlas.org/ENSG00000196187.json	identical
+initial	TMEM63A	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000355800&species=9606&limit=10&required_score=400	identical
+initial	TMEM63A	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_055513.2&rettype=fasta&retmode=text	outer whitespace only
+initial	TMEM63A	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=31587869,37543036,40694323&retmode=json	identical
+initial	TMEM63A	NM_014698.2.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_014698.2&rettype=gb&retmode=text	content differs
+initial	TMEM63A	NM_014698.3.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_014698.3&rettype=gb&retmode=text	content differs
+initial	TMEM63A	structure.json	https://data.rcsb.org/rest/v1/core/entry/8EHW	identical
+initial	TMEM63A	chain.json	https://data.rcsb.org/rest/v1/core/polymer_entity/8EHW/1	identical
+initial	TMEM63A	verifier		passed
+serial full retry	NACC1	identity.json	https://rest.uniprot.org/uniprotkb/Q96RE7.json	identical
+serial full retry	NACC1	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q96RE7	identical
+serial full retry	NACC1	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q96RE7/	identical
+serial full retry	NACC1	atlas.json	https://www.proteinatlas.org/ENSG00000160877.json	identical
+serial full retry	NACC1	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000292431&species=9606&limit=10&required_score=400	identical
+serial full retry	NACC1	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_443108.1&rettype=fasta&retmode=text	outer whitespace only
+serial full retry	NACC1	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=28132692,40910719,37533751,33327466,39225042&retmode=json	identical
+serial full retry	NACC1	historical.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_052876.3&rettype=gb&retmode=text	line trailing whitespace only
+serial full retry	NACC1	mouse.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_080064.3&rettype=fasta&retmode=text	outer whitespace only
+serial full retry	NACC1	structure.json	https://data.rcsb.org/rest/v1/core/entry/8YZS	identical
+serial full retry	NACC1	chain.json	https://data.rcsb.org/rest/v1/core/polymer_entity/8YZS/1	identical
+serial full retry	NACC1	dna.json	https://data.rcsb.org/rest/v1/core/polymer_entity/8YZS/2	identical
+serial full retry	NACC1	verifier		passed
+serial full retry	P4HTM	identity.json	https://rest.uniprot.org/uniprotkb/Q9NXG6.json	identical
+serial full retry	P4HTM	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q9NXG6	identical
+serial full retry	P4HTM	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q9NXG6/	identical
+serial full retry	P4HTM	atlas.json	https://www.proteinatlas.org/ENSG00000178467.json	identical
+serial full retry	P4HTM	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000341422&species=9606&limit=10&required_score=400	identical
+serial full retry	P4HTM	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_808808.1&rettype=fasta&retmode=text	outer whitespace only
+serial full retry	P4HTM	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=30940925,33334883,35908151,17726031&retmode=json	identical
+serial full retry	P4HTM	long.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_808807.2&rettype=fasta&retmode=text	outer whitespace only
+serial full retry	P4HTM	long.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_177938.2&rettype=gb&retmode=text	line trailing whitespace only
+serial full retry	P4HTM	structure.json	https://data.rcsb.org/rest/v1/core/entry/6TP5	identical
+serial full retry	P4HTM	chain.json	https://data.rcsb.org/rest/v1/core/polymer_entity/6TP5/1	identical
+serial full retry	P4HTM	short.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_177939.3&rettype=gb&retmode=text	line trailing whitespace only
+serial full retry	P4HTM	calcium.json	https://data.rcsb.org/rest/v1/core/nonpolymer_entity/6TP5/9	identical
+serial full retry	P4HTM	iron.json	https://data.rcsb.org/rest/v1/core/nonpolymer_entity/6TP5/6	identical
+serial full retry	P4HTM	analogue.json	https://data.rcsb.org/rest/v1/core/nonpolymer_entity/6TP5/5	identical
+serial full retry	P4HTM	verifier		passed
+serial whitespace follow-up	PLEKHM1	transcript.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_014798.3&rettype=gb&retmode=text	line trailing whitespace only
+serial whitespace follow-up	SLC25A46	transcript.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_138773.4&rettype=gb&retmode=text	line trailing whitespace only
+serial full retry	ATPSCKMT	identity.json	https://rest.uniprot.org/uniprotkb/Q6P4H8.json	identical
+serial full retry	ATPSCKMT	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q6P4H8	identical
+serial full retry	ATPSCKMT	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q6P4H8/	identical
+serial full retry	ATPSCKMT	atlas.json	https://www.proteinatlas.org/ENSG00000150756.json	identical
+serial full retry	ATPSCKMT	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000422338&species=9606&limit=10&required_score=400	identical
+serial full retry	ATPSCKMT	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_954584.2&rettype=fasta&retmode=text	outer whitespace only
+serial full retry	ATPSCKMT	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=30530489,25608518&retmode=json	identical
+serial full retry	ATPSCKMT	atp5mc1.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001002027.1&rettype=fasta&retmode=text	outer whitespace only
+serial full retry	ATPSCKMT	atp5mc2.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001002031.1&rettype=fasta&retmode=text	outer whitespace only
+serial full retry	ATPSCKMT	atp5mc3.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001002258.1&rettype=fasta&retmode=text	outer whitespace only
+serial full retry	ATPSCKMT	atp5mc1.json	https://rest.uniprot.org/uniprotkb/P05496.json	identical
+serial full retry	ATPSCKMT	verifier		passed
+serial whitespace follow-up	KIFBP	transcript.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_015634.4&rettype=gb&retmode=text	line trailing whitespace only
+serial whitespace follow-up	KIFBP	kazusa.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=AB033105.1&rettype=gb&retmode=text	line trailing whitespace only
+serial whitespace follow-up	CCDC47	historical.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_020198.2&rettype=gb&retmode=text	line trailing whitespace only
+serial whitespace follow-up	CCDC47	transcript.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_020198.3&rettype=gb&retmode=text	line trailing whitespace only
+serial whitespace follow-up	CRIPT	transcript.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_014171.6&rettype=gb&retmode=text	line trailing whitespace only
+serial whitespace follow-up	CRIPT	historical.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_014171.4&rettype=gb&retmode=text	line trailing whitespace only
+serial whitespace follow-up	SERAC1	transcript.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_032861.4&rettype=gb&retmode=text	line trailing whitespace only
+serial whitespace follow-up	TMEM63A	NM_014698.2.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_014698.2&rettype=gb&retmode=text	line trailing whitespace only
+serial whitespace follow-up	TMEM63A	NM_014698.3.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_014698.3&rettype=gb&retmode=text	line trailing whitespace only

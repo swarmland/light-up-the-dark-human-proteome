@@ -24,4 +24,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [bdbbf5e172](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/bdbbf5e172717d30e383cf2772f58a55cc49efdc) | Replayed nine public sources and matched all 293 residues. Both transcripts support the two original allele names. Checked paternal and maternal segregation, patient plasma GC-MS fold changes and the separate later patient report. |

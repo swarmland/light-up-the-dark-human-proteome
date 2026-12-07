@@ -1,0 +1,7 @@
+identity.json	https://rest.uniprot.org/uniprotkb/A2RUB6.json
+model.json	https://alphafold.ebi.ac.uk/api/prediction/A2RUB6
+domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/A2RUB6/
+atlas.json	https://www.proteinatlas.org/ENSG00000180376.json
+partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000378167&species=9606&limit=10&required_score=400
+canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001135419.1&rettype=fasta&retmode=text
+studies.xml	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=28369829,37852749,19777273&retmode=xml

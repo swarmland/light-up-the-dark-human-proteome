@@ -2,3 +2,17 @@
 Light up the dark human proteome: Open, source-cited function dossiers for 100 poorly characterised human proteins, under two-person review.
 
 To prepare a dossier, copy the [protein dossier template](templates/protein-dossier.md), enter the canonical accession, and document the four evidence searches. Link each claim to a source and retain the query results for both reviewers.
+
+## Review the first ten dossiers
+
+The [first-ten review index](https://github.com/swarmland/light-up-the-dark-human-proteome/blob/fc49f9b99f2778a363f6c2fc999bf1e5ef5f58e4/FIRST-TEN-REVIEW.md) links the source revision and Git tree ID for each dossier. Fetch the review branch and check out the pinned revision to run the checks against the same ten dossiers.
+
+```sh
+git fetch origin review/first-ten-current
+git switch --detach fc49f9b99f2778a363f6c2fc999bf1e5ef5f58e4
+python3 scripts/check_review_indexes.py
+python3 -m unittest discover -s scripts -p 'test_*.py' -v
+python3 scripts/check_dossiers.py
+```
+
+Each dossier includes commands for retrieving its sources. Reviewers can use the table in each dossier to record their identity, date, revision, checks and findings. Preserve the author's entries and record independent checks under the second reviewer's own identity.

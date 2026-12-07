@@ -26,5 +26,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [1ffb48495bcf](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/1ffb48495bcf37a44e7c1b68e62273f5dcb3ecfd) | Immunofluorescence on unfixed human retinal sections localized FAM161A to the narrow ciliary region between photoreceptor inner and outer segments. [Primary localization study](https://pubmed.ncbi.nlm.nih.gov/22791751/) |
 | | | | |

@@ -24,4 +24,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [b7981919b0](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/b7981919b082a4e545069be621221c22ce8445b7) | Replayed ten public records. Verified Tyr51Cys, all 226 reference residues, the Tyr51 entity position in human 2YUA and the patient fibroblast respiration and subunit turnover results. |

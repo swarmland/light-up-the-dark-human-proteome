@@ -25,4 +25,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [bf3fe4a87a](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/bf3fe4a87a8da9f79e57d00ab945a48a4cd5ba01) | Replayed nine public source requests, independently matched all 514 human residues, aligned the complete 217-base exon and confirmed the genomic GT donor at c.1213+1. Checked the original family cDNA and immunoblot, human cilia observations, and separate zebrafish and mouse experiments. |

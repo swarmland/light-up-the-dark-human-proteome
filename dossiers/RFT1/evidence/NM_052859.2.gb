@@ -1,0 +1,130 @@
+LOCUS       NM_052859               2810 bp    mRNA    linear   PRI 04-JUN-2008
+DEFINITION  Homo sapiens RFT1 homolog (S. cerevisiae) (RFT1), mRNA.
+ACCESSION   NM_052859
+VERSION     NM_052859.2
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (bases 1 to 2810)
+  AUTHORS   Haeuptle,M.A., Pujol,F.M., Neupert,C., Winchester,B.,
+            Kastaniotis,A.J., Aebi,M. and Hennet,T.
+  TITLE     Human RFT1 deficiency leads to a disorder of N-linked glycosylation
+  JOURNAL   Am. J. Hum. Genet. 82 (3), 600-606 (2008)
+   PUBMED   18313027
+  REMARK    GeneRIF: RFT1 deficiency in both yeast and human cells leads to the
+            accumulation of incomplete DolPP-GlcNAc(2)Man(5) and to a profound
+            glycosylation disorder in humans.
+REFERENCE   2  (bases 1 to 2810)
+  AUTHORS   Helenius,J., Ng,D.T., Marolda,C.L., Walter,P., Valvano,M.A. and
+            Aebi,M.
+  TITLE     Translocation of lipid-linked oligosaccharides across the ER
+            membrane requires Rft1 protein
+  JOURNAL   Nature 415 (6870), 447-450 (2002)
+   PUBMED   11807558
+COMMENT     PROVISIONAL REFSEQ: This record has not yet been subject to final
+            NCBI review. The reference sequence was derived from BC043595.1.
+
+            [WARNING] On Dec 23, 2008 this sequence was replaced by
+            NM_052859.3.
+
+            On Jun 4, 2003 this sequence version replaced NM_052859.1.
+
+            Summary: N-glycosylation of proteins follows a highly conserved
+            pathway that begins with the synthesis of a
+            Man(5)GlcNAc(2)-dolichylpyrophosphate (PP-Dol) intermediate on the
+            cytoplasmic side of the endoplasmic reticulum (ER) membrane
+            followed by the translocation of Man(5)GlcNAc (2)-PP-Dol to the
+            luminal side of the ER membrane. RFT1 is the flippase enzyme that
+            catalyzes this translocation (Helenius et al., 2002 [PubMed
+            11807558]).[supplied by OMIM].
+FEATURES             Location/Qualifiers
+     source          1..2810
+                     /organism="Homo sapiens"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:9606"
+                     /chromosome="3"
+                     /map="3p21.1"
+     gene            1..2810
+                     /gene="RFT1"
+                     /gene_synonym="CDG1N"
+                     /note="RFT1 homolog (S. cerevisiae)"
+                     /db_xref="GeneID:91869"
+                     /db_xref="HGNC:HGNC:30220"
+                     /db_xref="HPRD:15239"
+                     /db_xref="MIM:611908"
+     CDS             48..1673
+                     /gene="RFT1"
+                     /gene_synonym="CDG1N"
+                     /note="putative endoplasmic reticulum multispan
+                     transmembrane protein; RFT1, requiring fifty three 1
+                     homolog"
+                     /codon_start=1
+                     /product="RFT1 homolog"
+                     /protein_id="NP_443091.1"
+                     /db_xref="CCDS:CCDS2869.1"
+                     /db_xref="GeneID:91869"
+                     /db_xref="HGNC:HGNC:30220"
+                     /db_xref="HPRD:15239"
+                     /db_xref="MIM:611908"
+                     /translation="MGSQEVLGHAARLASSGLLLQVLFRLITFVLNAFILRFLSKEIV
+                     GVVNVRLTLLYSTTLFLAREAFRRACLSGGTQRDWSQTLNLLWLTVPLGVFWSLFLGW
+                     IWLQLLEVPDPNVVPHYATGVVLFGLSAVVELLGEPFWVLAQAHMFVKLKVIAESLSV
+                     ILKSVLTAFLVLWLPHWGLYIFSLAQLFYTTVLVLCYVIYFTKLLGSPESTKLQTLPV
+                     SRITDLLPNITRNGAFINWKEAKLTWSFFKQSFLKQILTEGERYVMTFLNVLNFGDQG
+                     VYDIVNNLGSLVARLIFQPIEESFYIFFAKVLERGKDATLQKQEDVAVAAAVLESLLK
+                     LALLAGLTITVFGFAYSQLALDIYGGTMLSSGSGPVLLRSYCLYVLLLAINGVTECFT
+                     FAAMSKEEVDRYNFVMLALSSSFLVLSYLLTRWCGSVGFILANCFNMGIRITQSLCFI
+                     HRYYRRSPHRPLAGLHLSPVLLGTFALSGGVTAVSEVFLCCEQGWPARLAHIAVGAFC
+                     LGATLGTAFLTETKLIHFLRTQLGVPRRTDKMT"
+ORIGIN
+        1 cggagtggcg gcggcatttc ctggtgtctg agcctggcgc ggaggctatg ggcagccagg
+       61 aggtgctggg ccacgcggcc cggctggcct cctccggtct cctcctgcag gtgttgtttc
+      121 ggttgatcac ctttgtcttg aatgcattta ttcttcgctt cctgtcaaag gaaatcgttg
+      181 gcgtagtaaa tgtaagacta acgctgcttt actcaaccac cctcttcctg gccagagagg
+      241 ccttccgcag agcatgtctc agtgggggca cccagcgaga ctggagccag accctcaacc
+      301 tgctgtggct aacagtcccc ctgggtgtgt tttggtcctt attcctgggc tggatctggt
+      361 tgcagctgct tgaagtgcct gatcctaatg ttgtccctca ctatgcaact ggagtggtgc
+      421 tgtttggtct ctcggcagtg gtggagcttc taggagagcc cttttgggtc ttggcacaag
+      481 cacatatgtt tgtgaagctc aaggtgattg cagagagcct gtcggtaatt cttaagagcg
+      541 ttctgacagc ttttctcgtg ctgtggttgc ctcactgggg attgtacatt ttctctttgg
+      601 cccagctttt ctataccaca gttctggtgc tctgctatgt tatttatttc acaaagttac
+      661 tgggttcccc agaatcaacc aagcttcaaa ctcttcctgt ctccagaata acagatctgt
+      721 tacccaatat tacaagaaat ggagcgttta taaactggaa agaggctaaa ctgacttgga
+      781 gttttttcaa acagtctttc ttgaaacaga ttttgacaga aggcgagcga tatgtgatga
+      841 catttttgaa tgtattgaac tttggtgatc agggtgtgta tgatatagtg aataatcttg
+      901 gctcccttgt ggccagatta attttccagc caatagagga aagtttttat atattttttg
+      961 ctaaggtgct ggagagggga aaggatgcca cacttcagaa gcaggaggac gttgctgtgg
+     1021 ctgctgcagt cttggagtcc ctgctcaagc tggccctgct ggccggcctg accatcactg
+     1081 tttttggctt tgcctattct cagctggctc tggatatcta cggagggacc atgcttagct
+     1141 caggatccgg tcctgttttg ctgcgttcct actgtctcta tgttctcctg cttgccatca
+     1201 atggagtgac agagtgtttc acatttgctg ccatgagcaa agaggaggtc gacaggtaca
+     1261 attttgtgat gctggccctg tcctcctcat tcctggtgtt atcctatctc ttgacccgtt
+     1321 ggtgtggcag cgtgggcttc atcttggcca actgctttaa catgggcatt cggatcacgc
+     1381 agagcctttg cttcatccac cgctactacc gaaggagccc ccacaggccc ctggctggcc
+     1441 tgcacctatc gccagtcctg ctcgggacat ttgccctcag tggtggggtt actgctgttt
+     1501 cggaggtatt cctctgctgt gagcagggct ggccagccag actggcacac attgctgtgg
+     1561 gggccttctg tctgggagca actctcggga cagcattcct cacagagacc aagctgatcc
+     1621 atttcctcag gactcagtta ggtgtgccca gacgcactga caaaatgaca tgacttcagg
+     1681 gaagcctgga cacccgaggc acctggacca gctatgggta gttctgtggg tggaacacat
+     1741 tctgtgtaag agccccactg agggctctgc agcggagtga cagcaacccc agagatgagg
+     1801 caccagagag tgccactgca tgagacacct gtgaccattc gaagtctgaa atgcgggggg
+     1861 ggagtttcat ttttaagtga agaccaaaag ccctttaaaa ataatagttt tttatcattt
+     1921 tatagtaatc agcattttct cttttactaa tatactcatt ccttttgcgt atgattggcc
+     1981 tttggagcta catgctccaa caaactatat cttaattgtt aactgttaat aattatctgg
+     2041 cccagaaaaa gagatgcagt gattttaccc ttcacaggaa tattgaactt cttctgtaaa
+     2101 agagagagag aaacctctct ctttcatgca ccacatggaa acagagtgtg gccctgaagt
+     2161 tgtggctttc tttgtgtcaa aactgtggtc tgagttttta gagaaggaaa aatgctactc
+     2221 agtgagaaat ccaagaaatg aaaccaggaa ggttttcaga tcacatttcc cagagtgagt
+     2281 tcgggagaat cttggctgtc gtgatcacac tgttccccgc cgccccaggt cagcacatac
+     2341 ttgacccaga gtgggctctc aggatttgtt gattgaaggg tgggtgaaag ctggctggag
+     2401 actcctggcc tggccacctg caagaggcgg actttgaaga aaactgtgat ccagttgagc
+     2461 cactttgtcc ctgaggggaa tgctgctttg cagctttctg taacttctca catgggaatt
+     2521 gcactggtga cagataaggt ttaacagatg tactttttta tcctcagaat aagacaaggc
+     2581 aaactctata tggctagtat tactgagtca ggtccctccc gttgacccat taattccagc
+     2641 attgatcaat acaaccaaat tccagcccca ggacaagagt ggcaggcatg ggggcctggt
+     2701 actccaggct acagtgtgag cccaggtgtt ctgcaccttg cagcctgcac actgcaggtg
+     2761 aaatcatgag cagtgttttg gaaaaaaaaa aaaaaaaaaa aaaaaaaaaa
+//

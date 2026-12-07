@@ -1,0 +1,9 @@
+identity.json	https://rest.uniprot.org/uniprotkb/Q96AA3.json
+model.json	https://alphafold.ebi.ac.uk/api/prediction/Q96AA3
+domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q96AA3/
+atlas.json	https://www.proteinatlas.org/ENSG00000163933.json
+partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000296292&species=9606&limit=10&required_score=400
+canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_443091.1&rettype=fasta&retmode=text
+studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=18313027,19267216,38886340&retmode=json
+NM_052859.2.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_052859.2&db=nuccore&report=genbank&retmode=text
+NM_052859.4.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_052859.4&db=nuccore&report=genbank&retmode=text

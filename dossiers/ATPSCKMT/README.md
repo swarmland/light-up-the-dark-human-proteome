@@ -24,4 +24,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [12a5e2a3c3](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/12a5e2a3c3d5508c9367ea6b9406e83bde141edb) | Replayed eleven exact source requests, matched the full 233-residue human enzyme, and verified the three mappings of mature Lys43. Checked the HAP1 mass spectrometry and complementation, and the separate native-assembly, ATP generation and respiration measurements. |

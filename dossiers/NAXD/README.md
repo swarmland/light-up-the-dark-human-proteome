@@ -24,5 +24,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [71fbf83bdd](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/71fbf83bddc3dac8743641474b650c94d04e8762) | Replayed eight source requests and verified the canonical, clinical and shared cytosolic sequence coordinates. Checked patient LC–MS and rescue, the recombinant variants, and the HAP1 and organoid endpoints against both primary studies. |
 | | | | |

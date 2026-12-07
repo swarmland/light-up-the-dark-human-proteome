@@ -24,4 +24,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [3c7a40aeeb](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/3c7a40aeebb3a626f4f0f614a5fb4d797a60a28d) | Replayed nine sources and matched all 541 residues. Both transcript versions confirm Arg67Cys. Checked the original fibroblast glycan profile and complementation alongside the later purified-protein translocation study. |

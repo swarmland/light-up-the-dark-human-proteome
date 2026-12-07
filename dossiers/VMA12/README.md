@@ -25,5 +25,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [5534dd0ffc](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/5534dd0ffc38c4e430fb545ce0fdacaff1e19d0a) | Replayed eleven requests and checked the archived human translation, three clinical residue sites and yeast 8EAS chain B with its unassigned positions. Checked the patient fibroblast rescue, HeLa localization and human HIF1α readout against their primary studies. |
 | | | | |

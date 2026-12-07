@@ -1,0 +1,278 @@
+LOCUS       NM_001080414            7523 bp    mRNA    linear   PRI 19-MAR-2011
+DEFINITION  Homo sapiens coiled-coil domain containing 88C (CCDC88C), mRNA.
+ACCESSION   NM_001080414 XM_029353
+VERSION     NM_001080414.2
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (bases 1 to 7523)
+  AUTHORS   Enomoto,A., Ping,J. and Takahashi,M.
+  TITLE     Girdin, a novel actin-binding protein, and its family of proteins
+            possess versatile functions in the Akt and Wnt signaling pathways
+  JOURNAL   Ann. N. Y. Acad. Sci. 1086, 169-184 (2006)
+   PUBMED   17185515
+  REMARK    Review article
+REFERENCE   2  (bases 1 to 7523)
+  AUTHORS   Girard,A., Sachidanandam,R., Hannon,G.J. and Carmell,M.A.
+  TITLE     A germline-specific class of small RNAs binds mammalian Piwi
+            proteins
+  JOURNAL   Nature 442 (7099), 199-202 (2006)
+   PUBMED   16751776
+REFERENCE   3  (bases 1 to 7523)
+  AUTHORS   Oshita,A., Kishida,S., Kobayashi,H., Michiue,T., Asahara,T.,
+            Asashima,M. and Kikuchi,A.
+  TITLE     Identification and characterization of a novel Dvl-binding protein
+            that suppresses Wnt signalling pathway
+  JOURNAL   Genes Cells 8 (12), 1005-1017 (2003)
+   PUBMED   14750955
+COMMENT     VALIDATED REFSEQ: This record has undergone validation or
+            preliminary review. The reference sequence was derived from
+            DR006516.1, DC402942.1, EG328265.1, AL133153.3, CR747498.1,
+            CR998718.1, BX283171.1, AB040942.2 and BC028565.2.
+
+            [WARNING] On Jun 9, 2011 this sequence was replaced by
+            NM_001080414.3.
+
+            On Jun 12, 2007 this sequence version replaced NM_001080414.1.
+
+            Sequence Note: This RefSeq record was created from transcript and
+            genomic sequence data because no single transcript was available
+            for the full length of the gene. The extent of this transcript is
+            supported by transcript alignments.
+            COMPLETENESS: complete on the 3' end.
+PRIMARY     REFSEQ_SPAN         PRIMARY_IDENTIFIER PRIMARY_SPAN        COMP
+            1-167               DR006516.1         62-228
+            168-552             DC402942.1         3-387
+            553-739             EG328265.1         1-187
+            740-743             AL133153.3         35069-35072         c
+            744-785             EG328265.1         192-233
+            786-1230            CR747498.1         12-456
+            1231-1299           CR998718.1         386-454
+            1300-1300           AL133153.3         20546-20546         c
+            1301-1310           CR998718.1         456-465
+            1311-1792           BX283171.1         2-483
+            1793-2203           AL133153.3         9338-9748           c
+            2204-7133           AB040942.2         1-4930
+            7134-7523           BC028565.2         2064-2453
+FEATURES             Location/Qualifiers
+     source          1..7523
+                     /organism="Homo sapiens"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:9606"
+                     /chromosome="14"
+                     /map="14q32.11"
+     gene            1..7523
+                     /gene="CCDC88C"
+                     /gene_synonym="DAPLE; FLJ00354; HkRP2; KIAA1509"
+                     /note="coiled-coil domain containing 88C"
+                     /db_xref="GeneID:440193"
+                     /db_xref="HGNC:HGNC:19967"
+                     /db_xref="MIM:611204"
+     CDS             100..6186
+                     /gene="CCDC88C"
+                     /gene_synonym="DAPLE; FLJ00354; HkRP2; KIAA1509"
+                     /note="Dvl-associating protein with a high frequency of
+                     leucine residues; hDaple; hook-related protein 2;
+                     coiled-coil domain-containing protein 88C"
+                     /codon_start=1
+                     /product="protein Daple"
+                     /protein_id="NP_001073883.2"
+                     /db_xref="CCDS:CCDS45151.1"
+                     /db_xref="GeneID:440193"
+                     /db_xref="HGNC:HGNC:19967"
+                     /db_xref="MIM:611204"
+                     /translation="MDVTVSELLELFLQSPLVTWVKTFGPFGSGSQDNLTMYMDLVDG
+                     IFLNQIMLQIDPRPTNQRINKHVNNDVNLRIQNLTILVRNIKTYYQEVLQQLIVMNLP
+                     NVLMIGRDPLSGKSMEEIKKVLLLVLGCAVQCERKEEFIERIKQLDIETQAGIVAHIQ
+                     EVTHNQENVFDLQWLELPDVAPEELEALSRSMVLHLRRLIDQRDECTELIVDLTQERD
+                     YLQAQHPPSPIKSSSADSTPSPTSSLSSEDKQHLAVELADTKARLRRVRQELEDKTEQ
+                     LVDTRHEVDQLVLELQKVKQENIQLAADARSARAYRDELDSLREKANRVERLELELTR
+                     CKEKLHDVDFYKARMEELREDNIILIETKAMLEEQLTAARARGDKVHELEKENLQLKS
+                     KLHDLELDRDTDKKRIEELLEENMVLEIAQKQSMNESAHLGWELEQLSKNADLSDASR
+                     KSFVFELNECASSRILKLEKENQSLQSTIQGLRDASLVLEESGLKCGELEKENHQLSK
+                     KIEKLQTQLEREKQSNQDLETLSEELIREKEQLQSDMETLKADKARQIKDLEQEKDHL
+                     NRAMWSLRERSQVSSEARMKDVEKENKALHQTVTEANGKLSQLEFEKRQLHRDLEQAK
+                     EKGERAEKLERELQRLQEENGRLARKVTSLETATEKVEALEHESQGLQLENRTLRKSL
+                     DTLQNVSLQLEGLERDNKQLDAENLELRRLVETMRFTSTKLAQMERENQQLEREKEEL
+                     RKNVDLLKALGKKSERLELSYQSVSAENLRLQQSLESSSHKTQTLESELGELEAERQA
+                     LRRDLEALRLANAQLEGAEKDRKALEQEVAQLEKDKKLLEKEAKRLWQQVELKDAVLD
+                     DSTAKLSAVEKESRALDKELARCRDAAGKLKELEKDNRDLTKQVTVHARTLTTLREDL
+                     VLEKLKSQQLSSELDKLSQELEKVGLNRELLLQEDDSGSDTKYKILEGRNESALKTTL
+                     AMKEEKIVLLEAQMEEKASLNRQLESELQMLKKECETLRQNQGEGQHLQNSFKHPAGK
+                     TAASHQGKEAWGPGHKEATMELLRVKDRAIELERNNAALQAEKQLLKEQLQHLETQNV
+                     TFSSQILTLQKQSAFLQEHNTTLQTQTAKLQVENSTLSSQSAALTAQYTLLQNHHTAK
+                     ETENESLQRQQEQLTAAYEALLQDHEHLGTLHERQSAEYEALIRQHSCLKTLHRNLEL
+                     EHKELGERHGDMLKRKAELEEREKVLTTEREALQQEQRTNALAMGENQRLRGELDRVN
+                     FLHHQLKGEYEELHAHTKELKTSLNNAQLELNRWQARFDELKEQHQTMDISLTKLDNH
+                     CELLSRLKGNLEEENHHLLSQIQLLSQQNQMLLEQNMENKEQYHEEQKQYIDKLNALR
+                     RHKEKLEEKIMDQYKFYDPPPKKKNHWIGAKALVKLIKPKKEGSRERLKSTVDSPPWQ
+                     LESSDPASPAASQPLRSQAENPDTPALGSNCAEERDAHNGSVGKGPGDLKPKRGSPHR
+                     GSLDRTDASTDLAMRSWPSELGSRTCSTSATTTAPSNSTPIARHPGRTKGYNSDDNLC
+                     EPSLEFEVPNHRQYVSRPSSLESSRNTSSNSSPLNLKGSSEQLHGRSESFSSEDLIPS
+                     RDLATLPREASTPGRNALGRHEYPLPRNGPLPQEGAQKRGTAPPYVGVRPCSASPSSE
+                     MVTLEEFLEESNRSSPTHDTPSCRDDLLSDYFRKASDPPAIGGQPGPPAKKEGAKMPT
+                     NFVAPTVKMAAPTSEGRPLKPGQYVKPNFRLTEAEAPPSVAPRQAQPPQSLSLGRPRQ
+                     APVPPASHAPASRSASLSRAFSLASADLLRASGPEACKQESPQKLGAPEALGGRETGS
+                     HTLQSPAPPSSHSLARERTPLVGKAGSSCQGPGPRSRPLDTRRFSLAPPKEERLAPLH
+                     QSATAPAIATAGAGAAAAGSGSNSQLLHFSPAAAPAARTKPKAPPRSGEVATITPVRA
+                     GLSLSEGDGVPGQGCSEGLPAKSPGRSPDLAPHLGRALEDCSRGSVSKSSPASPEPGG
+                     DPQTVWYEYGCV"
+     misc_feature    4429..4431
+                     /gene="CCDC88C"
+                     /gene_synonym="DAPLE; FLJ00354; HkRP2; KIAA1509"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="Phosphoserine; propagated from UniProtKB/Swiss-Prot
+                     (Q9P219.3); phosphorylation site"
+     misc_feature    5515..5517
+                     /gene="CCDC88C"
+                     /gene_synonym="DAPLE; FLJ00354; HkRP2; KIAA1509"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="Phosphoserine; propagated from UniProtKB/Swiss-Prot
+                     (Q9P219.3); phosphorylation site"
+     misc_feature    6172..6183
+                     /gene="CCDC88C"
+                     /gene_synonym="DAPLE; FLJ00354; HkRP2; KIAA1509"
+                     /inference="non-experimental evidence, no additional
+                     details recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9P219.3);
+                     Region: PDZ-binding (Potential)"
+     misc_feature    6175..6183
+                     /gene="CCDC88C"
+                     /gene_synonym="DAPLE; FLJ00354; HkRP2; KIAA1509"
+                     /inference="non-experimental evidence, no additional
+                     details recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9P219.3);
+                     Region: DVL1-binding (By similarity)"
+ORIGIN
+        1 ccccgcgccc gctgctcgct gcggagccgt tttgtgccgc ggcgcggggg aacggggacg
+       61 cggggcgggg ggcgcggagc cggcgggcgc agcctcagca tggacgtgac agtctcggag
+      121 ctcctggagc tcttcctgca gagcccgctg gtgacctggg tgaaaacttt tggcccgttt
+      181 ggaagcggca gccaggacaa cctgactatg tacatggatt tagtggacgg catctttttg
+      241 aaccaaatta tgctgcaaat agatcccagg cccacaaatc aacgcatcaa taagcacgtc
+      301 aacaatgatg tgaaccttcg cattcagaat ttgaccatct tggtgagaaa cattaagacc
+      361 tactaccagg aagttctcca gcagctgatt gtaatgaatt tgcccaatgt tttgatgatt
+      421 ggcagagacc cactgtctgg gaagagcatg gaggaaatca agaaggtgct gctgctggtg
+      481 ctgggctgtg ctgtccagtg tgagaggaaa gaggagttca ttgaaagaat caaacagctg
+      541 gacattgaga cccaggctgg catcgtggcc catatccagg aggtgactca caaccaagag
+      601 aacgtgtttg acctgcagtg gctggagctg cccgacgtgg ctccggagga gctggaggcc
+      661 ctgtcgagga gcatggtgct ccacctgcgg aggctcatcg accagcggga cgagtgcacc
+      721 gagctgatcg tggacctcac tcaggaacgg gactacctgc aggcacagca tccacccagc
+      781 cccatcaagt cctccagcgc cgactccact cccagcccca ccagcagcct ctctagcgaa
+      841 gacaagcagc acctggccgt agagctggcc gacaccaagg ccaggctgcg gcgcgtcagg
+      901 caggagctgg aggataagac agagcagctt gtggacacca gacatgaggt ggaccagctg
+      961 gtgctggaac tgcagaaagt taagcaggag aacatccagc tagcggcaga cgcccggtct
+     1021 gctcgtgcct atcgagacga gctggattcc ctgcgggaga aggcgaaccg cgtggagagg
+     1081 ctggagctgg agctgacccg ctgcaaggag aagctgcacg acgtggactt ctacaaggcc
+     1141 cgcatggagg agctgagaga agataatatc attttaattg aaaccaaggc catgctggag
+     1201 gaacagctga ctgctgctcg ggcccggggc gataaagtcc atgagctgga aaaggagaac
+     1261 ctgcagctga aatccaagct tcacgacctg gaattggacc gggacacaga taagaaacga
+     1321 attgaggagc tgctggaaga aaacatggtc cttgagattg cacagaagca gagcatgaac
+     1381 gaatctgccc accttggctg ggagctggag cagctgtcca agaacgcaga cttgtcagac
+     1441 gcctccagga agtcgtttgt gtttgagctg aacgaatgtg cgtccagccg catcctgaag
+     1501 ctggagaagg agaatcagag cctccagagc accatccagg ggctgcggga cgcgtccctg
+     1561 gtgttggagg agagcggcct caagtgcggg gagctggaga aggagaacca ccagctcagc
+     1621 aagaagattg aaaagttaca aacccagctg gagagagaaa agcagagcaa ccaagatctg
+     1681 gagaccctca gtgaggagct gatcagagag aaggagcagc tgcagagtga catggagacc
+     1741 ctgaaggctg acaaagccag gcagatcaag gaccttgagc aggaaaagga ccacctcaac
+     1801 cgagccatgt ggtcgctgcg ggagaggtcg caggtcagca gtgaggcccg catgaaagac
+     1861 gtggagaagg agaacaaagc cctccaccag acggtgacgg aggccaatgg caagctcagc
+     1921 cagttggagt ttgagaagcg gcagctgcac agggacttgg agcaggccaa ggagaagggg
+     1981 gagcgggcag agaagctgga gagggagcta cagcgactcc aggaggagaa cgggaggctg
+     2041 gccaggaagg tgacctccct ggagacagcc accgagaaag tcgaggccct ggagcatgag
+     2101 agccagggcc tgcagctgga gaaccggact ctgaggaagt ctctggacac cttgcagaac
+     2161 gtgtccctgc agcttgaggg cctggagcgt gacaacaagc agctggacgc agagaacctg
+     2221 gagctgcgca ggctggtgga gaccatgcgc ttcaccagca ccaagctggc acagatggag
+     2281 agggagaacc agcagctgga gcgtgagaag gaggagctga ggaagaacgt ggatctgctc
+     2341 aaggcgctgg gcaagaagtc agagcgcctg gagctcagct accagagcgt gagcgctgag
+     2401 aacctccggc tgcagcagag cctggagagc agcagccaca agacgcagac cttggagagt
+     2461 gagctgggcg agctggaggc tgagcgccag gcgctgcggc gggacctgga ggccctccgg
+     2521 ctggccaatg cacagttgga gggggccgag aaggacagga aggccctgga gcaggaggtg
+     2581 gcccagctcg agaaggataa gaagctgctg gagaaggagg ccaagcggct gtggcagcag
+     2641 gtggagctca aggatgcagt cttggacgat agcactgcca aactgtccgc cgttgagaag
+     2701 gagagccgcg cgctggacaa ggagctggcc cgctgcaggg acgcagccgg caagctgaag
+     2761 gagctggaga aggacaaccg ggacctcacc aagcaagtca ccgtgcatgc aaggacactg
+     2821 acaactctga gggaggacct ggtgctcgag aagctgaaga gccagcagct cagcagtgag
+     2881 ctggacaagc tgagccagga actggagaag gtcggcctca acagggagct gctgttgcag
+     2941 gaggacgaca gcggcagtga cacaaaatac aagattttgg agggcagaaa tgaatcagca
+     3001 ttaaaaacaa cactagccat gaaagaagaa aagattgtgc tcttagaagc acagatggaa
+     3061 gagaaagcga gcctaaatcg ccagttagag agtgagctgc agatgctaaa gaaggagtgt
+     3121 gagaccctca ggcagaacca gggagagggg cagcacttgc agaactcttt caagcaccct
+     3181 gcggggaaga cagccgccag tcaccagggg aaggaggcct gggggcccgg ccataaggaa
+     3241 gccaccatgg agcttctccg agtgaaggac cgggccatcg agctggagcg gaataatgca
+     3301 gctctgcagg ctgagaagca gctgctaaag gaacagctgc agcacctgga gacccagaac
+     3361 gtgaccttca gcagccagat cttgacactg cagaaacaga gcgccttcct gcaggagcac
+     3421 aacaccacac tgcagaccca gaccgccaag ctgcaggtgg agaactccac gctgagttcc
+     3481 cagagcgcag cgctcaccgc gcagtacacg ctgctgcaga accaccacac ggccaaggag
+     3541 acggagaacg aaagcctgca gaggcagcag gagcaactta cagcggccta cgaggccctg
+     3601 ctgcaggacc acgagcacct gggcacgctg cacgagcggc aatcggccga gtacgaggcc
+     3661 ctcatccgcc agcacagctg cctaaagaca ctgcatcgga atctggagct ggagcacaag
+     3721 gagctcgggg agaggcacgg tgacatgctg aagcgcaagg cggagctgga ggagcgggag
+     3781 aaggtcttga ccactgagcg agaggcgctg cagcaggagc agaggacaaa cgccctcgcc
+     3841 atgggcgaga accagaggct gcggggcgag ctggacaggg tcaatttcct gcaccaccag
+     3901 ctgaaggggg agtacgagga gctgcacgcc cacaccaagg agctgaaaac ctcactgaac
+     3961 aacgcgcagc tggagctcaa ccgctggcag gcccgcttcg acgagctgaa ggagcagcac
+     4021 cagaccatgg acatctcgct gaccaagctg gacaaccact gtgagctgct ctcccgtctc
+     4081 aaggggaact tggaggaaga aaatcatcac ctcctgagcc agatccagct gttgagccag
+     4141 cagaaccaga tgcttctgga gcagaacatg gagaacaagg agcagtacca tgaggagcag
+     4201 aagcagtaca tagacaaatt aaatgcctta cgaagacata aggaaaagct ggaagaaaaa
+     4261 atcatggatc aatacaagtt ctatgatcct cctccaaaga agaagaacca ctggattgga
+     4321 gccaaagcct tagtcaaact catcaaacca aagaaagagg gttcgaggga acgcttaaaa
+     4381 tccaccgtgg acagccctcc ctggcagctg gagtcctcag accccgcctc gccggcggcc
+     4441 tctcagccgc tcagatcaca ggccgagaac cccgacaccc ccgcactggg ctccaactgt
+     4501 gcagaagagc gcgacgccca caacgggtct gtggggaaag gccctgggga tctaaaacca
+     4561 aagcgaggct ccccacacag aggcagcctt gaccgcacag atgcctccac cgatctggcc
+     4621 atgaggtcct ggccctcgga gctgggctcc cggacttgct caacttcagc caccactaca
+     4681 gccccttcca actccacccc catcgcccgg cacccaggcc gcaccaaagg ctataactca
+     4741 gatgacaacc tctgtgagcc atccctggag tttgaggtcc ccaaccacag gcagtacgtg
+     4801 tcgcggccaa gtagcttaga gagcagtaga aacacatcca gcaacagctc acctcttaac
+     4861 ctaaaaggct cctccgagca gctccatggc cggtctgaga gcttcagcag cgaagacctg
+     4921 atccccagca gggacctggc cactttgccc cgggaagcca gcacaccggg acgcaacgcc
+     4981 ctcggccgcc acgagtaccc cttgcctcgg aacgggcctc tcccacagga gggtgcccag
+     5041 aagaggggca cagcccctcc ctacgtcgga gtgcggccct gctcggcctc ccccagcagt
+     5101 gagatggtca ccttggagga gttcctggag gagagcaacc gcagctcccc cacccatgac
+     5161 actcccagtt gccgggatga cctgctgagt gactacttcc gaaaggccag cgatccccca
+     5221 gccatcggag gccaaccagg accacctgcc aagaaagaag gggccaagat gcccaccaac
+     5281 tttgtggccc ccaccgtcaa aatggccgcc cccacctcgg aggggaggcc gctgaagccc
+     5341 gggcagtacg taaagccaaa cttcagactg actgaggccg aggccccacc cagcgtggcc
+     5401 ccgagacagg cccagcctcc ccagagcctg tctctgggca gaccccggca ggctccggtg
+     5461 cccccagctt cccatgcacc tgccagccgc agtgcctcct tgagccgggc cttcagcctg
+     5521 gcctcagctg accttctccg ggccagcggg ccagaggcct gcaaacagga gtcccctcag
+     5581 aagctggggg ctcctgaggc cttagggggc agagagacag gcagccacac cctgcaaagc
+     5641 cccgcacccc ccagctccca tagcctggcc cgggagcgga ccccacttgt gggaaaggct
+     5701 ggcagctcct gtcagggccc aggtccccgc agccggccgc tggacacgag gcgcttctcc
+     5761 ctggctcccc caaaggagga gaggctggcc cccctgcatc agtctgccac agcccccgcc
+     5821 attgccactg caggtgctgg tgctgctgct gctggcagtg gcagcaactc ccagctcctg
+     5881 cacttctcac ctgctgcagc cccggctgcc aggaccaagc ccaaggcgcc cccacgctca
+     5941 ggggaggtgg ccaccatcac ccctgtccgg gcagggctca gcctctcaga gggagacggg
+     6001 gtcccggggc agggctgcag tgaggggctt ccggccaaga gcccaggtcg gtctcccgat
+     6061 ttggctcccc acctcggccg ggccctggag gactgcagtc gagggagcgt ctcaaagagc
+     6121 agtccggcct ccccggagcc cggcggggat ccgcagaccg tgtggtatga gtacggctgt
+     6181 gtgtgactgt ctcgtggttg agctcgcaaa cctgaaaact actgacgcgc cttccgactc
+     6241 tcacggcctt ttctcttgct tgcctgcggt gccaggagag ggtttggaat gaggaaaggg
+     6301 gttcccacgc atttctgctg tttgttctgt gaatggaaac actgtgccaa gccccaagag
+     6361 gattacgctt ccaggtgtgt aacgtgtttt ctgtgtctgc cgcttccagc agctgatatc
+     6421 tttggaacaa ataatccacg tcagcatggg gaccaattag gatgcaatga caaactgact
+     6481 tcccccaaag cagacactac tccagtatgt cccagtagaa cactcatttg caatgtgttg
+     6541 agctccgtta agcacacaca cactcacaca acaggcttac gaggctcagg cctggcgggt
+     6601 cagaaagccc actccctctc ccaaggccac tggatcccag gagaagccca gactggcgat
+     6661 actacaaagg tctccagggc ctggcagacc ccagagtcag gcctgctgtt aaaaagtgag
+     6721 agtgctgctg ttccattcct ggggtcccaa gcacttccct ttaccccagg acccagggca
+     6781 gcctgcaggg cagctggcgg tggccttggc catttgcccc cagcctccag ctggctcctg
+     6841 agctctgcac cagggggttt ggggaccaca caggcacctg ccttcctaga tttccctggc
+     6901 tcacttttct gcaaacactg gatctgccag gcctggggat tggggggcag gaaagaggcc
+     6961 cccatccagc cccctccagg ccagtgtgca cagtgcaccg aggggtcatc cgcacagagc
+     7021 gaggtgcaag ctcgatgtgt aacctggctg cggcacccga catccccggt ctcggggtgt
+     7081 tgatttattt ctgaataact ttttgggtat agaaaccaat tttttttaat atatgacatg
+     7141 tatatgtaca cactcatgtg aaatatgtat actttggggg gatctattta tgttccagtg
+     7201 ggagtcactc tcttctgtcg ggaatcttat ctgctgcttt gtgtctttgg tcagattcct
+     7261 gacaatttag tttcctgttg taaaggtgct tttcctgggg tgaactaaac ctattgattt
+     7321 ttttttttta agattttttt ttccttttga tttaatatac tgagaaagaa atgggagact
+     7381 tttgaatgtt aacaagatcc attttaggag tgtttggggt tgtgtattaa atagccattc
+     7441 attctggaac tcaaggacag gactgtaata aaatggaatg gaaccgaaaa aaaaaaaaaa
+     7501 aaaaaaaaaa aaaaaaaaaa aaa
+//

@@ -26,5 +26,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [7f9a8dc11f](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/7f9a8dc11f682fdf4c3d1bf40bab7ba3fc2c41de) | Replayed seven exact requests and verified the full reference. Checked the downstream start coordinate, the human pedigrees, and the separate collagen and zinc readouts. |
 | | | | |

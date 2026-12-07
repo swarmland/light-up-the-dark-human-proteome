@@ -24,4 +24,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [d5164ef62c](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/d5164ef62c9569e142c52e13f8e3dc58f7447841) | Replayed nine sources and matched all 141 residues. Both versioned transcripts verified the same 11-base deletion and tenth-codon stop. Reviewed the original patient MRI, immunoblot and separate fusion localization evidence. |

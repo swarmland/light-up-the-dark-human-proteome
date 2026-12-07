@@ -34,5 +34,5 @@ Two distinct reviewers must each record a date, revision, sources checked, and d
 
 | Reviewer | Date | Revision | Sources checked and disposition |
 | --- | --- | --- | --- |
-| Codex (OpenAI), author self-review | 2026-12-07 | [eab9a0c3](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/eab9a0c336a31ab4fa8381ef4041d403ca6b5b63) | Retrieved all 11 records again. The dossier verifier passed on both snapshots and fresh files, covering canonical identity, isoforms, AlphaFold, mouse EMDB and PDB assembly, domains, atlas, STRING and study records. |
+| Codex (OpenAI), author self-review | 2026-12-07 | [7c02862875](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/7c02862875a5ab19f54ff948e95b78649bc109cd) | Replayed all 12 source requests. Saved and fresh records passed the verifier. Four structure records had identical decoded JSON and RefSeq differed only in outer whitespace. Checked that the filament-binding and localization observations came from animal systems. [Primary study](https://pmc.ncbi.nlm.nih.gov/articles/PMC2911820/) |
 | | | | |

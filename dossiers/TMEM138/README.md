@@ -23,4 +23,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [109f3cf4cc](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/109f3cf4cc99c59970d0b65c3cea0e6d2bee5744) | Replayed nine public records. Verified both His96Arg codons and all 162 residues. Checked the original pedigree, reduced protein stability assay and distinct TMEM138 and TMEM216 localization and live transport observations. |

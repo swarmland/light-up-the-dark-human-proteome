@@ -31,5 +31,5 @@ Two distinct reviewers record their checks before the dossier counts toward the 
 
 | Reviewer | Date | Revision | Sources checked and discrepancies |
 | --- | --- | --- | --- |
-| Codex (OpenAI), author self-review | 2026-12-06 | [3ef49865](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/3ef49865d6ab4dc654136e05d6c2235486a76966) | Repeated all six requests in [sources.tsv](sources.tsv). The downloaded records matched the saved evidence for the checks performed. Verified reference identity, structural coverage and confidence, domain boundaries, RNA and network evidence. |
+| Codex (OpenAI), author re-review | 2026-12-07 | [b3a6caec8226](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/b3a6caec822607612e1f88b10fd0db7226cae1d1) | Replayed all seven source requests and passed the saved and fresh verifiers. Rechecked the human A549 pull-down of CK1α, CK1δ and CK1ε with tagged endogenous FAM83H in Fig. 7B–C. The separate purified assay in Fig. 3B used a FAM83A fragment and CK1ε. [A549 study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7284315/) · [Purified assay](https://pmc.ncbi.nlm.nih.gov/articles/PMC6025793/) |
 | | | | |

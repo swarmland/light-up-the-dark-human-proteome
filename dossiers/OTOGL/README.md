@@ -31,5 +31,5 @@ Two distinct reviewers must record their checks before the dossier counts toward
 
 | Reviewer | Date | Revision | Sources checked and discrepancies |
 | --- | --- | --- | --- |
-| Codex (OpenAI), author self-review | 2026-12-06 | [ecb2741f](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/ecb2741f238cc12f2d7a519e73bcc2b36939b08c) | Repeated all six requests in [sources.tsv](sources.tsv). The downloaded records matched the saved evidence for the checks performed. Verified three RefSeq chains, model coverage and confidence, domain intervals, RNA and STRING scores. |
+| Codex (OpenAI), author re-review | 2026-12-07 | [41d01d3a7a16](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/41d01d3a7a16cb391d3f149ce88ba7705e526b27) | Replayed all seven source requests and passed the saved and fresh verifiers. Checked the mouse hair-bundle cohesion and stereocilin microscopy. Fig. 7 reports that wild-type P14 mice showed rows of stereocilin-positive tectorial membrane imprints that were absent in Otogl-null and Otog-null mice. [Primary study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6926040/) |
 | | | | |

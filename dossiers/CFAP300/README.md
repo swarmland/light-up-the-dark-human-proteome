@@ -25,5 +25,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [d2879a9973](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/d2879a99731dad2812c7f44775859f6b9328779c) | Replayed seven exact requests and checked all 267 reference residues. Verified both original family studies and the distinct human airway microscopy and motility findings. |
 | | | | |

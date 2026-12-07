@@ -26,5 +26,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [7cc128150f74](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/7cc128150f746be6062d0e3ed34e6d6c50914df8) | Purified tagged full-length mouse taperin produced F-actin bundles in vitro. Negative-stain electron microscopy and low-speed co-sedimentation provide complementary readouts. [Figs. 3 and 5](https://doi.org/10.1083/jcb.202408026) |
 | | | | |

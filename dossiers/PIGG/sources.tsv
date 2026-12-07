@@ -1,0 +1,7 @@
+identity.json	https://rest.uniprot.org/uniprotkb/Q5H8A4.json
+model.json	https://alphafold.ebi.ac.uk/api/prediction/Q5H8A4
+domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q5H8A4/
+atlas.json	https://www.proteinatlas.org/ENSG00000174227.json
+partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000415203&species=9606&limit=10&required_score=400
+canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001120650.1&rettype=fasta&retmode=text
+studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=26996948,28581210,34113002,35603428&retmode=json

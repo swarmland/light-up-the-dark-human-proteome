@@ -1,0 +1,7 @@
+identity.json	https://rest.uniprot.org/uniprotkb/B3SHH9.json
+model.json	https://alphafold.ebi.ac.uk/api/prediction/B3SHH9
+domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/B3SHH9/?page_size=200
+atlas.json	https://www.proteinatlas.org/ENSG00000232258.json
+partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000484263&species=9606&limit=10&required_score=400
+canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001139808.1&rettype=fasta&retmode=text
+studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=17492639,21689651&retmode=json

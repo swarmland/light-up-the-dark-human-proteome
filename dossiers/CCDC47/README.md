@@ -24,4 +24,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [5e6a0c205f](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/5e6a0c205fe1131c00f884e771036b42da899e32) | Replayed eleven public records. Verified identical archived and current 483-residue human translations, the c.1145delT and c.811C>T codons, and full deposited 6W6L polymer sequence. Reviewed the patient fibroblast calcium endpoints and distinct PAT complex assays. |

@@ -1,0 +1,566 @@
+LOCUS       NM_030813              10053 bp    mRNA    linear   PRI 06-SEP-2026
+DEFINITION  Homo sapiens ClpB family mitochondrial disaggregase (CLPB),
+            transcript variant 1, mRNA; nuclear gene for mitochondrial product.
+ACCESSION   NM_030813
+VERSION     NM_030813.6
+KEYWORDS    RefSeq; MANE Plus Clinical.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (bases 1 to 10053)
+  AUTHORS   Baker,M.J., Blau,K.U., Anderson,A.J., Palmer,C.S., Fielden,L.F.,
+            Crameri,J.J., Milenkovic,D., Thorburn,D.R., Frazier,A.E., Langer,T.
+            and Stojanovski,D.
+  TITLE     CLPB disaggregase dysfunction impacts the functional integrity of
+            the proteolytic SPY complex
+  JOURNAL   J Cell Biol 223 (3) (2024)
+   PUBMED   38270563
+  REMARK    GeneRIF: CLPB disaggregase dysfunction impacts the functional
+            integrity of the proteolytic SPY complex.
+REFERENCE   2  (bases 1 to 10053)
+  AUTHORS   Wu,D., Liu,Y., Dai,Y., Wang,G., Lu,G., Chen,Y., Li,N., Lin,J. and
+            Gao,N.
+  TITLE     Comprehensive structural characterization of the human AAA+
+            disaggregase CLPB in the apo- and substrate-bound states reveals a
+            unique mode of action driven by oligomerization
+  JOURNAL   PLoS Biol 21 (2), e3001987 (2023)
+   PUBMED   36745679
+  REMARK    GeneRIF: Comprehensive structural characterization of the human
+            AAA+ disaggregase CLPB in the apo- and substrate-bound states
+            reveals a unique mode of action driven by oligomerization.
+REFERENCE   3  (bases 1 to 10053)
+  AUTHORS   Cupo,R.R., Rizo,A.N., Braun,G.A., Tse,E., Chuang,E., Gupta,K.,
+            Southworth,D.R. and Shorter,J.
+  TITLE     Unique structural features govern the activity of a human
+            mitochondrial AAA+ disaggregase, Skd3
+  JOURNAL   Cell Rep 40 (13), 111408 (2022)
+   PUBMED   36170828
+REFERENCE   4  (bases 1 to 10053)
+  AUTHORS   Capo-Chichi,J.M., Boissel,S., Brustein,E., Pickles,S.,
+            Fallet-Bianco,C., Nassif,C., Patry,L., Dobrzeniecka,S., Liao,M.,
+            Labuda,D., Samuels,M.E., Hamdan,F.F., Vande Velde,C., Rouleau,G.A.,
+            Drapeau,P. and Michaud,J.L.
+  TITLE     Disruption of CLPB is associated with congenital microcephaly,
+            severe encephalopathy and 3-methylglutaconic aciduria
+  JOURNAL   J Med Genet 52 (5), 303-311 (2015)
+   PUBMED   25650066
+  REMARK    GeneRIF: Disruption of CLPB is associated with congenital
+            microcephaly, severe encephalopathy and 3-methylglutaconic aciduria
+REFERENCE   5  (bases 1 to 10053)
+  AUTHORS   Saunders,C., Smith,L., Wibrand,F., Ravn,K., Bross,P., Thiffault,I.,
+            Christensen,M., Atherton,A., Farrow,E., Miller,N., Kingsmore,S.F.
+            and Ostergaard,E.
+  TITLE     CLPB variants associated with autosomal-recessive mitochondrial
+            disorder with cataract, neutropenia, epilepsy, and methylglutaconic
+            aciduria
+  JOURNAL   Am J Hum Genet 96 (2), 258-265 (2015)
+   PUBMED   25597511
+  REMARK    GeneRIF: CLPB is proposed to function as a mitochondrial chaperone
+            involved in disaggregation of misfolded proteins, resulting from
+            stress such as heat denaturation.
+REFERENCE   6  (bases 1 to 10053)
+  AUTHORS   Wortmann,S.B., Zietkiewicz,S., Kousi,M., Szklarczyk,R., Haack,T.B.,
+            Gersting,S.W., Muntau,A.C., Rakovic,A., Renkema,G.H.,
+            Rodenburg,R.J., Strom,T.M., Meitinger,T., Rubio-Gozalbo,M.E.,
+            Chrusciel,E., Distelmaier,F., Golzio,C., Jansen,J.H., van
+            Karnebeek,C., Lillquist,Y., Lucke,T., Ounap,K., Zordania,R.,
+            Yaplito-Lee,J., van Bokhoven,H., Spelbrink,J.N., Vaz,F.M.,
+            Pras-Raves,M., Ploski,R., Pronicka,E., Klein,C., Willemsen,M.A., de
+            Brouwer,A.P., Prokisch,H., Katsanis,N. and Wevers,R.A.
+  TITLE     CLPB mutations cause 3-methylglutaconic aciduria, progressive brain
+            atrophy, intellectual disability, congenital neutropenia,
+            cataracts, movement disorder
+  JOURNAL   Am J Hum Genet 96 (2), 245-257 (2015)
+   PUBMED   25597510
+  REMARK    GeneRIF: Mutations in CLPB define a syndrome with intellectual
+            disability, congenital neutropenia, progressive brain atrophy,
+            movement disorder, cataracts, and 3-methylglutaconic aciduria.
+REFERENCE   7  (bases 1 to 10053)
+  AUTHORS   Haslberger,T., Zdanowicz,A., Brand,I., Kirstein,J., Turgay,K.,
+            Mogk,A. and Bukau,B.
+  TITLE     Protein disaggregation by the AAA+ chaperone ClpB involves partial
+            threading of looped polypeptide segments
+  JOURNAL   Nat Struct Mol Biol 15 (6), 641-650 (2008)
+   PUBMED   18488042
+  REMARK    GeneRIF: ClpB-DnaK reactivated all aggregated fusion proteins with
+            similar efficiency, without unfolding native domains, demonstrating
+            that partial threading of the misfolded moiety is sufficient to
+            solubilize aggregates.
+REFERENCE   8  (bases 1 to 10053)
+  AUTHORS   Perier,F., Radeke,C.M., Raab-Graham,K.F. and Vandenberg,C.A.
+  TITLE     Expression of a putative ATPase suppresses the growth defect of a
+            yeast potassium transport mutant: identification of a mammalian
+            member of the Clp/HSP104 family
+  JOURNAL   Gene 152 (2), 157-163 (1995)
+   PUBMED   7835694
+REFERENCE   9  (bases 1 to 10053)
+  AUTHORS   Wortmann,S.B. and Wevers,R.A.
+  TITLE     CLPB Deficiency
+  JOURNAL   (in) Adam MP, Bick S, Mirzaa GM, Wallace SE and Amemiya A (Eds.);
+            GENEREVIEWS(R);
+            (1993)
+   PUBMED   27891836
+REFERENCE   10 (bases 1 to 10053)
+  AUTHORS   Rahman,S., Thorburn,D.R. and Ball,M.
+  TITLE     Nuclear Gene-Encoded Leigh Syndrome Spectrum Overview
+  JOURNAL   (in) Adam MP, Bick S, Mirzaa GM, Wallace SE and Amemiya A (Eds.);
+            GENEREVIEWS(R);
+            (1993)
+   PUBMED   26425749
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from DC396265.1, BC006404.2 and
+            AP000593.4.
+
+            On Mar 7, 2019 this sequence version replaced NM_030813.5.
+
+            Summary: This gene belongs to the ATP-ases associated with diverse
+            cellular activities (AAA+) superfamily. Members of this superfamily
+            form ring-shaped homo-hexamers and have highly conserved ATPase
+            domains that are involved in various processes including DNA
+            replication, protein degradation and reactivation of misfolded
+            proteins. All members of this family hydrolyze ATP through their
+            AAA+ domains and use the energy generated through ATP hydrolysis to
+            exert mechanical force on their substrates. In addition to an AAA+
+            domain, the protein encoded by this gene contains a C-terminal D2
+            domain, which is characteristic of the AAA+ subfamily of
+            Caseinolytic peptidases to which this protein belongs. It
+            cooperates with Hsp70 in the disaggregation of protein aggregates.
+            Allelic variants of this gene are associated with
+            3-methylglutaconic aciduria, which causes cataracts and
+            neutropenia. Alternative splicing results in multiple transcript
+            variants. [provided by RefSeq, Apr 2015].
+
+            Transcript Variant: This variant (1) encodes the longest isoform
+            (1).
+
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+
+            ##Evidence-Data-START##
+            Transcript exon combination :: HM005551.1, BC006404.2 [ECO:0000332]
+            RNAseq introns              :: mixed sample support SAMEA1965299,
+                                           SAMEA1966682 [ECO:0006172]
+            ##Evidence-Data-END##
+
+            ##RefSeq-Attributes-START##
+            gene product(s) localized to mito. :: reported by MitoCarta
+            MANE Ensembl match                 :: ENST00000294053.9/
+                                                  ENSP00000294053.3
+            ##RefSeq-Attributes-END##
+            COMPLETENESS: complete on the 3' end.
+PRIMARY     REFSEQ_SPAN         PRIMARY_IDENTIFIER PRIMARY_SPAN        COMP
+            1-7                 DC396265.1         150-156
+            8-3123              BC006404.2         1-3116
+            3124-10053          AP000593.4         74355-81284         c
+FEATURES             Location/Qualifiers
+     source          1..10053
+                     /organism="Homo sapiens"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:9606"
+                     /chromosome="11"
+                     /map="11q13.4"
+     gene            1..10053
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /note="ClpB family mitochondrial disaggregase"
+                     /db_xref="GeneID:81570"
+                     /db_xref="HGNC:HGNC:30664"
+                     /db_xref="MIM:616254"
+     exon            1..460
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /inference="alignment:Splign:2.1.0"
+     CDS             58..2181
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /EC_number="3.6.1.3"
+                     /note="isoform 1 is encoded by transcript variant 1;
+                     suppressor of potassium transport defect 3; testicular
+                     secretory protein Li 11; caseinolytic peptidase B protein
+                     homolog; ClpB caseinolytic peptidase B homolog;
+                     ankyrin-repeat containing bacterial clp fusion; ClpB
+                     homolog, mitochondrial AAA ATPase chaperonin; caseinolytic
+                     mitochondrial matrix peptidase chaperone subunit B;
+                     mitochondrial disaggregase"
+                     /codon_start=1
+                     /product="mitochondrial disaggregase isoform 1"
+                     /protein_id="NP_110440.1"
+                     /db_xref="CCDS:CCDS8215.1"
+                     /db_xref="GeneID:81570"
+                     /db_xref="HGNC:HGNC:30664"
+                     /db_xref="MIM:616254"
+                     /translation="MLGSLVLRRKALAPRLLLRLLRSPTLRGHGGASGRNVTTGSLGE
+                     PQWLRVATGGRPGTSPALFSGRGAATGGRQGGRFDTKCLAAATWGRLPGPEETLPGQD
+                     SWNGVPSRAGLGMCALAAALVVHCYSKSPSNKDAALLEAARANNMQEVSRLLSEGADV
+                     NAKHRLGWTALMVAAINRNNSVVQVLLAAGADPNLGDDFSSVYKTAKEQGIHSLEDGG
+                     QDGASRHITNQWTSALEFRRWLGLPAGVLITREDDFNNRLNNRASFKGCTALHYAVLA
+                     DDYRTVKELLDGGANPLQRNEMGHTPLDYAREGEVMKLLRTSEAKYQEKQRKREAEER
+                     RRFPLEQRLKEHIIGQESAIATVGAAIRRKENGWYDEEHPLVFLFLGSSGIGKTELAK
+                     QTAKYMHKDAKKGFIRLDMSEFQERHEVAKFIGSPPGYVGHEEGGQLTKKLKQCPNAV
+                     VLFDEVDKAHPDVLTIMLQLFDEGRLTDGKGKTIDCKDAIFIMTSNVASDEIAQHALQ
+                     LRQEALEMSRNRIAENLGDVQISDKITISKNFKENVIRPILKAHFRRDEFLGRINEIV
+                     YFLPFCHSELIQLVNKELNFWAKRAKQRHNITLLWDREVADVLVDGYNVHYGARSIKH
+                     EVERRVVNQLAAAYEQDLLPGGCTLRITVEDSDKQLLKSPELPSPQAEKRLPKLRLEI
+                     IDKDSKTRRLDIRAPLHPEKVCNTI"
+     transit_peptide 58..165
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /note="Mitochondrion. /evidence=ECO:0000255; propagated
+                     from UniProtKB/Swiss-Prot (Q9H078.1)"
+     mat_peptide     166..2178
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /product="Mitochondrial disaggregase. /id=PRO_0000191239"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9H078.1)"
+     misc_feature    331..435
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9H078.1);
+                     Region: Autoinhibitory.
+                     /evidence=ECO:0000269|PubMed:32573439"
+     misc_feature    433..438
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /note="Cleavage, by PARL.
+                     /evidence=ECO:0000269|PubMed:28288130; propagated from
+                     UniProtKB/Swiss-Prot (Q9H078.1); cleavage site"
+     mat_peptide     436..2178
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /product="Mitochondrial disaggregase, cleaved form.
+                     /evidence=ECO:0000269|PubMed:28288130. /id=PRO_0000458241"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9H078.1)"
+     misc_feature    454..543
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9H078.1);
+                     Region: ANK 1"
+     misc_feature    553..642
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9H078.1);
+                     Region: ANK 2"
+     misc_feature    850..942
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9H078.1);
+                     Region: ANK 3"
+     misc_feature    949..1038
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9H078.1);
+                     Region: ANK 4"
+     misc_feature    1576..1662
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9H078.1);
+                     Region: Regulatory, slows ATPase and disaggregase
+                     activities. /evidence=ECO:0000269|PubMed:36170828"
+     misc_feature    1822..1824
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0007744|PubMed:19608861; propagated from
+                     UniProtKB/Swiss-Prot (Q9H078.1); acetylation site"
+     exon            461..512
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /inference="alignment:Splign:2.1.0"
+     exon            513..599
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /inference="alignment:Splign:2.1.0"
+     exon            600..703
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /inference="alignment:Splign:2.1.0"
+     exon            704..793
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /inference="alignment:Splign:2.1.0"
+     exon            794..922
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /inference="alignment:Splign:2.1.0"
+     exon            923..1020
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1021..1135
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1136..1213
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1214..1269
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1270..1314
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1315..1476
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1477..1633
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1634..1707
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1708..1827
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1828..1932
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1933..10053
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /inference="alignment:Splign:2.1.0"
+     regulatory      2218..2223
+                     /regulatory_class="polyA_signal_sequence"
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /note="hexamer: AATAAA"
+     polyA_site      2247
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /note="major polyA site"
+     polyA_site      5094
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+     regulatory      9632..9637
+                     /regulatory_class="polyA_signal_sequence"
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /note="hexamer: AATAAA"
+     polyA_site      9654
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+     regulatory      10034..10039
+                     /regulatory_class="polyA_signal_sequence"
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+                     /note="hexamer: AATAAA"
+     polyA_site      10053
+                     /gene="CLPB"
+                     /gene_synonym="ANKCLB; ANKCLP; HSP78; MEGCANN; MGCA7;
+                     MGCA7A; SCN9; SKD3"
+ORIGIN
+        1 gttggacgtg gtcagcacag gggccggcac cacggggtta tcgaagcagc tgtcaagatg
+       61 ctggggtccc tggtgttgag gagaaaagca ctggcgccac ggctactcct ccggctgctc
+      121 aggtccccaa cgctccgggg ccatggaggt gcttccggcc ggaatgtgac tactgggagt
+      181 ctcggggagc cgcagtggct gagggtagcc accggggggc gccctggaac atcgccggcc
+      241 ttgttctccg gacgtggggc agccaccggg gggcgccagg gaggacgctt cgataccaaa
+      301 tgcctcgcgg ctgccacttg gggacgcctt cctggtcccg aagaaacact cccaggacag
+      361 gacagctgga acggggtccc cagcagggcc ggactgggca tgtgcgccct ggccgcagcg
+      421 ctggtggttc attgctacag caagagtccg tccaacaagg atgcagccct gttggaagct
+      481 gcccgtgcca acaatatgca agaagtcagc aggctgttgt cagaaggtgc agatgtcaat
+      541 gcaaagcaca gacttggctg gacagcactc atggtggcag ccatcaaccg aaacaacagt
+      601 gtggtacagg tcctgcttgc tgctggggct gatccaaacc ttggagatga tttcagcagt
+      661 gtttacaaga ctgccaagga acagggaatc cattctttgg aagatggggg acaggacggt
+      721 gcaagccggc acatcacaaa ccagtggaca agtgccctgg agttcaggag atggctagga
+      781 ctccccgctg gcgtcctgat cacccgagag gatgacttca acaacaggct gaacaaccgc
+      841 gccagtttca agggctgcac ggccttgcac tatgctgttc ttgctgatga ctaccgcact
+      901 gtcaaggagc tgcttgatgg aggagccaac cccctgcaga ggaatgaaat gggacacaca
+      961 cccttggatt atgcccgaga aggggaagtg atgaagcttc tgaggacttc tgaagccaag
+     1021 taccaagaga agcagcggaa gcgtgaggct gaggagcggc gccgcttccc cctggagcag
+     1081 cgactaaagg agcacatcat tggccaggag agcgccatcg ccacagtggg tgctgcgatc
+     1141 cggaggaagg agaatggctg gtacgatgaa gaacaccctc tggtcttcct cttcttggga
+     1201 tcatctggaa taggaaaaac agagctggcc aagcagacag ccaaatatat gcacaaagat
+     1261 gctaaaaagg gcttcatcag gctggacatg tccgagttcc aggagcgaca cgaggtggcc
+     1321 aagtttattg ggtctccacc aggctacgtt ggccatgagg agggtggcca gctgaccaag
+     1381 aagttgaagc agtgccccaa tgctgtggtg ctctttgatg aagtagacaa ggcccatcca
+     1441 gatgtgctca ccatcatgct gcagctgttt gatgagggcc ggctgacaga tggaaaaggg
+     1501 aagaccattg attgcaagga cgccatcttc atcatgacct ccaatgtggc cagcgacgag
+     1561 atcgcacagc acgcgctgca gctgaggcag gaagctttgg agatgagccg taaccgtatt
+     1621 gccgaaaacc tgggggatgt ccagataagt gacaagatca ccatctcaaa gaacttcaag
+     1681 gagaatgtga ttcgccctat cctgaaagct cacttccgga gggatgagtt tctgggacgg
+     1741 atcaatgaga tcgtctactt cctccccttc tgccactcgg agctcatcca actcgtcaac
+     1801 aaggaactaa acttctgggc caagagagcc aagcaaaggc acaacatcac gctgctctgg
+     1861 gaccgcgagg tggcagatgt gctggtcgac ggctacaatg tgcactatgg cgcccgctcc
+     1921 atcaaacatg aggtagaacg ccgtgtggtg aaccagctgg cagcagccta tgagcaggac
+     1981 ctgctgccag ggggctgtac tttgcgcatc acggtggagg actcagacaa gcagctactc
+     2041 aaaagcccag aactgccctc accccaggct gagaagcgcc tccccaagct gcgtctggag
+     2101 atcatcgaca aggacagcaa gactcgcaga ctggacatcc gggcaccact gcaccctgag
+     2161 aaggtgtgca acaccatcta gcagccacct gcctgctcct atgtgccctc accatccaat
+     2221 aaaggcccct tggctgtggc atggcaactg acttaccttc ccctcatgcc gctcccatct
+     2281 ctacccagtc tcaggcctgc ttacctcctc acagcccatg aagacccctt ctcagcccca
+     2341 aaacctgaag gaggaatttc gccctactct ggcccctttg ttgtgggccc ataacctgct
+     2401 aacaagcctt caggagagga gctgcctttc cacccccttc aaggcaagga gggatggagg
+     2461 tcccttattt ccttcagaat gatccccatc ccccatagtc gccagacttt ctcatgttcc
+     2521 caggaagctc agaagtatgg cagctaagaa cacagctggc tggaagaaga cagggaccag
+     2581 actgaactgc caccctctgc tagtcctcat gcaactcagt ccccagaatg gctccactgg
+     2641 gagtggagga agagctcaga ggcccaggtg cagatagttc tgcaatttag tctgtagcct
+     2701 cctcgttccc taccctaaaa ttctaagggg aagggaccca tagaggcttg cctgtttccg
+     2761 ctactatatt atgcccagtg ttcctcctca ccccacgtcc tggggtcagg ccagaccatg
+     2821 tttcgtcagc cttggggact aggccagtgt tgggcacctc caggaggagg cctgactggt
+     2881 tcattaccct cccctactca gactgagcag cagtcccaga taaccaagca agctcagctc
+     2941 tgtgggggcc tccttcaaaa gaccaacatc gcagacatta ggaagctgta ggaagagaga
+     3001 tcatgggttt gacctctgcc cacatggcca tggagtcagc ctcagccctg tctgtactgc
+     3061 tcgtccagct aaacgagcct ggaataaaca tgcagtttat tcagtctgca tgttagtcac
+     3121 aaagcagagg gtctggacac cgtcccccaa gggcatttca cagaccagcc aatgtttcaa
+     3181 gcccacctta gccaggcaca gtaaggcctg gtgcatcctt gggcaccatc tacagtagcc
+     3241 actgctgata agcagtccac ccaccttccc ccacaggccc ttcatggaac cctcgcgtag
+     3301 tgttagctag tctttcagga agcagagaat ggggccagga atcaaagtcc cttgggtaat
+     3361 ggaagcatgt cctaacagta tggtgggtat gaggcagtca gaatccaggg tgtgagctcc
+     3421 agcagatgct tggatcactg tctacccctc aggggctgct gctccctacc tcactgactg
+     3481 cctttttttt tttttttttt tttttgagac agagtctcac tctgtccccc aagctggagt
+     3541 gcagtggcgc gatctcggct cactgcaagc cctgcctccc aggttcacgc cattctcctg
+     3601 cctcagcctc ccgagtagct gggactacag gtgcccacca ccacgcccgg ctaccttttt
+     3661 gtatttttag tagagacagg gtttcaccat gttagccagg atggtctcaa tctcctgacc
+     3721 ttgtgatctg cctgcctcgg cctcccaaag tgctgggatt acaggcatga gccactggac
+     3781 ccggcctgct tttcattgtt ttttactttt tgttttgaaa taattttaga cttagagaaa
+     3841 gttgcagaaa tagtagaaaa ttcccatgta tctttcatct agcatctccc aatgattaca
+     3901 tcctacaaag ccatactgta gtttatcaaa accaggaaat tgccgggtgt ggtggctcat
+     3961 gcctgtaatt ccagcacttt gggaggctga ggcaggcaga ttacctgagg tcaggagttc
+     4021 gagaccagcc tggccaacat ggtgaaaccc tgtctgtact aaaaatacaa aaattagcca
+     4081 ggcccgctgg tgcccacctg taatcccagc tacttgggag gctgaggcag gagaatcact
+     4141 tgagcccagg aggcggaggt tgcagtgagc tgaaatcacg ccactgcact ccagcctggg
+     4201 cgacagagtg agactccgtc tcaaaaaaag aaaaccagga agttaacatt gataaactac
+     4261 tactaactaa tctacggaca ttcaaatttt gccagttttc ccgatgatgt cctttgtctg
+     4321 gtccagggtc ccatattgca ttttgttgtg gtgtttcctt catctctgtc agcctgtgac
+     4381 agtttcttgg tctttatctt tcatgacctt gacactttgg aagagtccag gccagttatt
+     4441 ttatagaata ttccccagtt ttagtttgtt taatgttttt acatgatatg attgaggatc
+     4501 tgcatttttg ccaagacaac cacagaagtg atactgtgct attcttagtg cctcctagcg
+     4561 gagggtggtg gtaacttttt gttttggttt tttttttttt tttgagacgg agtcccgctc
+     4621 tgtcacccag gatggagtgc agtggcgcaa tctcggctca ctgcaacctc tgcctcctgg
+     4681 gttcaaagtg attctcctgc ctcagcctcc tgagtagctg ggattgcagg tgcccaccac
+     4741 cacacccagc taatttttgt atttttagta gagacaggtt ttcgccatgt tggccaggct
+     4801 ggtcttgaac tcctgacctc aggtgatcca cccacctcgg cctcccaaag tgctgagatt
+     4861 acaggcatga gccaccacac ctagactagg tggtggtaac tttgatcaca tggctaaggt
+     4921 ggtgtgtgcc aggtttctcc actgtaaaat taggaatttt ccctttgaaa ttaacaagaa
+     4981 tcttccactt tgaagctatg tgaatgtctt attcttaaaa ttttgcctac tgattttcat
+     5041 ttccatcatc aatgattctt gcttataaca ggtattaatg ttatgcttgc ctaatggtga
+     5101 ctttgtttca ttattttacc tgtatttatt aattggtatt ctactataag gaagagctgt
+     5161 cccttttccc catttattta tttgataatt tatatcagta tgaatgagtg gatatctgtt
+     5221 ttattctaca ggctacaatc taatgctaac agtttatttg gttgctcaaa ttggctcaga
+     5281 tttggccagt gagaactcat tgaagttggc actgtgttgt ttcgacattg cccctgtcac
+     5341 tttttaagca ttttctggca ccacaagatg tttcaggctt cctcacattt tccctatctc
+     5401 agccctggca tcagtcattc tctaagaagc tcccagttcc ttttattcca gaaaaaagga
+     5461 acttagaaac caagttgttt cttgatgcca ctggaaacca agatctggac agaatatata
+     5521 ctcctggcta gagtatcatt ggcggagtgt cattgcttgt aggcctgctc agcagacaga
+     5581 gctagaaaac atatatgtat atatgttaaa acatgcaaat acaagcacct gaatttatta
+     5641 ttctatccat ctgtatgtta ttaaaaaccg tgagccaggt atggtggctc gtgcctgtat
+     5701 cccaggactt tgggaggcca aagtgggagg atcacttgag cccaggagtt caagaccagc
+     5761 ctgcgcatca tagcaagacc tcatcctcca aacgtttaaa aaataaaaaa ttagccaggc
+     5821 atggtggtgc attcctgtaa tcctagctac gtaggaggct gaggcaggag gatcgcttga
+     5881 gttcagaagg ttgaggctgt agtgaactgt gattgtacca ctgcactgca gcctgagtga
+     5941 cagagcaaga ctccgtttca tatttttaaa aataaataaa aatcatgagt ttagatacgg
+     6001 ttttaattca ataccatagg gtttgcgact gccattttta taaccttact attctttttc
+     6061 tgctttttct cctgctatct ctgtttctgc tcctttctat ttgatgttta gacttcccat
+     6121 agaggctcta gttaagtcag ctagtaacca gcctgtgtgc agtattccta ctagatagag
+     6181 gtcttatgcc cggctgtcag tccgttggtt cagttaactg tggccaggaa tactaggcat
+     6241 ataacttaaa atcagataac ttttatacaa gaaaagccaa tggccacctt cctgagaata
+     6301 ggataaggag acaggggtag aaccttagat tctaaggaac ctaattaaga atcacttctg
+     6361 gccgggcgtg gtggctcatg cctgtaatcc caacactctg gaggccatgt aggggcagat
+     6421 cacgagatca agagattgag accatcctga ccaacatggt gaaaccccat ctctactaaa
+     6481 aatacaaaaa ttagccaggc gtggtggcgg gcgcctgtag tctcagctac tcgggaggct
+     6541 gaggcaggag aatcgcttga acccgggagg tggaggttgc agtgagccga aattgtgcca
+     6601 ctgcactcca gcctggtgac agagccagcc tccgtctcca acaaaaacaa acaaaaaaag
+     6661 aattacttct tccagagatt ctctgccaga actcctaggt ggtgttggac ccatatcttt
+     6721 tacttccata gcatcccagg ctcagctcac ttgtcctact tgttctgtgt cttcatcact
+     6781 agaatgtaag ttctaagagg gcagatgcca agctgttcag ccattcacag aacctggcac
+     6841 agtgcaggca tatgacagat gttcctttat tattatactt gggtgagtgg atgggacctg
+     6901 cagcaagtgc agatcttctc agtgggctct ggaacagaaa agtattgttt gtttgctcag
+     6961 catattttta tttgtcccat gttgctgtgg ccaggatttg agctctgaga caatgcagca
+     7021 aggtgagacc cagatttctt ttgttttgtt ttgttttttg agacagagtc ttgctctgtc
+     7081 gcccaggctg gagtgcggtg gtgcaatctt ggctcactgc aacctccacc tccagttcaa
+     7141 gcaggtctca tgcctcagcc tcctcagtag ctgggactac aggcatatgc caccataccc
+     7201 agctaatttt ttttgtattt ttagtaaaga cggggtttca ccatgtttgc caggctagtc
+     7261 tcaaactcct ggtctcaagt gatccaccca ccttggcctc ccagagtgct gagattacaa
+     7321 gcgtcaacga ctgtacccgg ccccaaattc cttattgagg atcctagaat acatgagacc
+     7381 agacttggaa atgaaagtgt aacatgttta ttgttcaaaa agaaaaactc aaaggtgtgt
+     7441 agtgatttta aaatttaggg aaattcctca atatagtgaa agaagaaaaa caagaaagaa
+     7501 atttaggaaa gaaacacact taaaccataa aaaatagaaa atggaccaat aaagataaaa
+     7561 gctaaactta acaaggtagg aaaaagaaaa agaataaatt aaaaaattct ttgaaagcac
+     7621 caataaaata gataaaacct cctgagcctg ataaaagggg aaaggagcca aaaaaattaa
+     7681 caaaattagg catgagaaat tagacataac catatatatt gaggaattga gaagaagaat
+     7741 agaactctat ggcaacaaat ttgaaatcag aggaaatgga taatttccca gcaaacactg
+     7801 atcctagaaa tagtttgaat aggccagttg gttacccaag aagaaactgg aaaggtggtt
+     7861 aaaattttat cctttttgag caccataaga tggtgaaaaa taaataaaat tttatccttg
+     7921 taaaagattg atggccaggc atggtggtgg cccacacctg taatcctagc actttggaag
+     7981 gccaaggcag gcagatcact tgagccccgg agtctgagac cagcctgggc aacatggcaa
+     8041 gaccccacct ctactaaaaa taccaaaatt agccaggcat gatggtgctt gcctgtagtc
+     8101 aacagctact tgggaggctg aggtggggaa gatggtttaa gcccaggagg cagaggttgc
+     8161 agtgagccaa gactgtgctg ctgcactcca gcctgggtga cagagcgaga ccatgtccca
+     8221 aaaataaaaa attgttttta attaaacttt ttaattgaaa aatatatggg aaattgtaca
+     8281 aatcacaagt atgcagctca gtgaatgatt acaaagtaaa cacactccta tagccatcac
+     8341 tcaaccccca aaatagatga gttttaacta ttattgtact caaacctgat aaagtgccag
+     8401 aaagaatgct atagcctaat ctcacctatg gccatagatg caaaaatccc aaataaaatc
+     8461 aagttgaatt gcacactctg attacataag gtttatttta gcaatgcaag gctcagtgtc
+     8521 aggaaattta ttaatttatt acatcaagaa cttaaatgtt atttaaatgt ctagagagtg
+     8581 ctagtgttgt taaattttct cattttgata attatactat gattacagaa gagaacgtcc
+     8641 ttgttttcag aaaatgtaag tatttagagg ttaaaggtaa acctctaatt tggtttgcca
+     8701 gtatttcaga taactacaca cacacacaca cacacacaca cacacacgga atgataaagc
+     8761 aaaaagtaag gtgttggcaa ggcatggtgg ctcacacctg taattccaac actttgggag
+     8821 gcccaggcag gtggatcacc taggtctgga gttcgagacc agcctggaca acatggtgaa
+     8881 acccctcttt attaaagtac aaaaattagc cggacatagt ggcacatgcc ggtaattcca
+     8941 gctatttggg aggctgaggc acaggaatcc cttgaacctg gaggcagagg ttgtagtgag
+     9001 cctacatcac accactgcac tccagcctgg atgacagagt gagactgtct caaaaacaaa
+     9061 caaaaaaaag atgttaacat ttgggaaatc tgagggaatg atgtacatga attctttgta
+     9121 ttgtttttgc aacttttaag tataaagtta tttcaggcca ggcatggtag tgcatgcctg
+     9181 tatacccagc tactcgaggc tgaggtggaa gattccttga gtctaggagt atgaggttac
+     9241 agtgagctat gatcatgcca ctgcactcca ggctgggtgg cagagtgaca ccctatctct
+     9301 taaaaaaaaa aaaaaaaaaa aaaacaggtg cagtatctca cacctgtaat ctcaacagaa
+     9361 cactgagggg tcaaggcagg tggactgctt gagcccagga gttcaagacc agcctgagca
+     9421 acatggtgaa accccatctc tgcaaaaaat tagctggttg tggtggcatc cacctgtggt
+     9481 ctcagctact tgggaggctg aggtgggaat ataactggag ctcaggaggt ggaggttgct
+     9541 gtgagatgag atcgtgccac tgcactccag cctatctcca aaaaaaaaaa aaaggctata
+     9601 gtagaagcct attagcatgg ataagtgtct gaataaaaga taactgtaca aaaatcaatt
+     9661 gttttttctg tattctagca ataatcaact agaaacagta tcaaaagaaa aacattccat
+     9721 ttacaattgc aacaaatagg tatatatata tttgctcttc tacacataac ctatttctgg
+     9781 aagggagcag aactgggcaa ttcagggaca gcaatggaag gggaacactg ctatgttatt
+     9841 ttaaatactt tttagtaagc tttgaaccat attaatgtat tacctgttca aaattatact
+     9901 taataaattt aacaagaaaa ccatattgaa gggcataaaa ataagacctg acaagtgaaa
+     9961 aaacatcaag ttttagaaag gatgatttaa tactaaaata tacatttctt aatatataac
+    10021 ttaatgtaaa cctaataaat aatttaatac aaa
+//

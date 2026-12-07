@@ -1,0 +1,13 @@
+identity.json	https://rest.uniprot.org/uniprotkb/P51157.json
+model.json	https://alphafold.ebi.ac.uk/api/prediction/P51157
+domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/P51157/
+atlas.json	https://www.proteinatlas.org/ENSG00000157869.json
+partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000328551&species=9606&limit=10&required_score=400
+canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001017979.1&rettype=fasta&retmode=text
+studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=23746546,30228185&retmode=json
+NM_001017979.2.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_001017979.2&rettype=gb&retmode=text
+NM_001017979.3.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_001017979.3&rettype=gb&retmode=text
+NM_004249.4.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_004249.4&rettype=gb&retmode=text
+NM_001159601.2.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_001159601.2&rettype=gb&retmode=text
+structure.json	https://data.rcsb.org/rest/v1/core/entry/2HXS
+chain.json	https://data.rcsb.org/rest/v1/core/polymer_entity/2HXS/1

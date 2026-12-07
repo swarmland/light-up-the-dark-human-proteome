@@ -1,0 +1,13 @@
+identity.json	https://rest.uniprot.org/uniprotkb/P22570.json
+model.json	https://alphafold.ebi.ac.uk/api/prediction/P22570
+domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/P22570/
+atlas.json	https://www.proteinatlas.org/ENSG00000161513.json
+partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000416515&species=9606&limit=10&required_score=400
+canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_077728.2&rettype=fasta&retmode=text
+studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=28965846,29040572&retmode=json
+NM_004110.5.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_004110.5&db=nuccore&report=genbank&retmode=text
+NM_004110.6.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_004110.6&db=nuccore&report=genbank&retmode=text
+NM_024417.5.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_024417.5&db=nuccore&report=genbank&retmode=text
+NM_024417.3.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_024417.3&db=nuccore&report=genbank&retmode=text
+bovine.json	https://data.rcsb.org/rest/v1/core/entry/1CJC
+bovine-chain.json	https://data.rcsb.org/rest/v1/core/polymer_entity/1CJC/1

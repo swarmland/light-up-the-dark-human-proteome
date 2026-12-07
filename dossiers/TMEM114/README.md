@@ -26,5 +26,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [2c8982beacf3](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/2c8982beacf3fe3cefc9c9650ba4b2db3e80c056) | The balanced familial t(16;22) segregated with congenital lamellar cataract. Sequencing mapped the chromosome 16 breakpoint to the TMEM114 promoter region. [Primary family study](https://pubmed.ncbi.nlm.nih.gov/17492639/) |
 | | | | |

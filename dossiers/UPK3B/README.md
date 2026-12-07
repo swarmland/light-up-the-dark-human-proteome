@@ -26,5 +26,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [098eb0a4310d](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/098eb0a4310dbcc9a17391c0123bee01c261b6cf) | Transmission electron micrographs of Upk3b-null mouse ureter still showed fusiform vesicles and apical urothelial plaques in umbrella cells. [Fig. 8B](https://pmc.ncbi.nlm.nih.gov/articles/PMC4229118/) |
 | | | | |

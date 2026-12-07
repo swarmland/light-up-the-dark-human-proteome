@@ -8,7 +8,7 @@
 
 | Evidence | Observation | Interpretation |
 | --- | --- | --- |
-| Expression in human biopsies | Table 1 reports mean C1orf68 RNA expression of 385.8 FPKM across three skin samples. The highest mean in other sampled tissues was 0.1 FPKM. | This establishes skin enrichment in the sampled panel. Table 1 classifies cellular location by prediction. It provides no protein-localization assay for XP32. [Edqvist et al., Table 1](https://doi.org/10.1369/0022155414562646) |
+| Expression in human biopsies | Table 2 reports mean C1orf68 RNA expression of 385.8 FPKM across three skin samples. The highest mean in other sampled tissues was 0.1 FPKM. | This establishes skin enrichment in the sampled panel. Table 2 classifies cellular location by prediction. It provides no protein-localization assay for XP32. [Edqvist et al., Table 2](https://doi.org/10.1369/0022155414562646) |
 | Reference expression atlas | The HPA tissue-specific RNA summary for ENSG00000198854 lists skin 1 at 639.5 nTPM. | FPKM and nTPM use different normalizations. The two reported values should be interpreted within their respective datasets. [Human Protein Atlas](https://www.proteinatlas.org/ENSG00000198854) · [Snapshot](evidence/atlas.json) |
 | Structure | AlphaFold DB v6 model AF-Q5T750-F1 has a mean pLDDT of 44.94, with 68.4% of residues in the very-low-confidence category. | The model provides limited support for assigning a fold or binding interface. [AlphaFold record](https://alphafold.ebi.ac.uk/entry/Q5T750) · [Snapshot](evidence/model.json) |
 | Domain search | InterPro reports family IPR053348 over residues 32–156 inclusive. Its underlying PANTHER entry is PTHR35022. | This is a family classification. The matched interval does not establish an independently folded domain. [InterPro record](https://www.ebi.ac.uk/interpro/protein/UniProt/Q5T750/) · [Snapshot](evidence/families.json) |
@@ -32,5 +32,5 @@ Each of two distinct reviewers records the revision, sources checked, and discre
 
 | Reviewer | Date | Revision | Checks and findings |
 | --- | --- | --- | --- |
-| Codex (OpenAI), author self-review | 2026-12-06 | [a9e73b76](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/a9e73b76bda1bcf6a7e496774b8215ea2d924969) | Repeated all six requests in [sources.tsv](sources.tsv). The downloaded records matched the saved evidence for the checks performed. Verified canonical sequence and structure, family, expression and interaction records. |
+| Codex (OpenAI), author self-review | 2026-12-07 | [5eb68f24](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/5eb68f242f5f0234a353660572ced81610c22658) | Repeated seven queries and passed the verifier. Checked the current and historical sequences, model confidence, families, atlas and network data. Compared the RNA values to Edqvist et al. and corrected the table reference to Table 2. |
 | | | | |

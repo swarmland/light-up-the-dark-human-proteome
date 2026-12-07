@@ -25,5 +25,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [b9d1b58f06](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/b9d1b58f06a2c20ade597c926f9fbd25663d74b4) | Replayed eleven source requests and checked both protein isoforms, the archived longer transcript, the clinical coordinate offset and the complete NMR construct. Checked the patient biopsies, organoids, epithelial rescue and nonmuscle myosin II experiments against the original reports. |
 | | | | |

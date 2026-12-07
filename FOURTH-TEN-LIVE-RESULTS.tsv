@@ -1,0 +1,84 @@
+WDR72	identity.json	identical
+WDR72	model.json	identical
+WDR72	domains.json	identical
+WDR72	atlas.json	identical
+WDR72	partners.json	identical
+WDR72	canonical.fa	outer whitespace only
+WDR72	studies.json	equivalent JSON
+WDR72	verifier	passed
+TPRN	identity.json	identical
+TPRN	model.json	identical
+TPRN	domains.json	identical
+TPRN	atlas.json	identical
+TPRN	partners.json	identical
+TPRN	canonical.fa	outer whitespace only
+TPRN	studies.json	identical
+TPRN	verifier	passed
+TOMT	identity.json	identical
+TOMT	model.json	identical
+TOMT	domains.json	identical
+TOMT	atlas.json	identical
+TOMT	partners.json	identical
+TOMT	canonical.fa	outer whitespace only
+TOMT	studies.json	identical
+TOMT	lrrc51.json	identical
+TOMT	lrrc51.fa	outer whitespace only
+TOMT	verifier	passed
+IMPG2	identity.json	identical
+IMPG2	model.json	identical
+IMPG2	domains.json	identical
+IMPG2	atlas.json	identical
+IMPG2	partners.json	identical
+IMPG2	canonical.fa	outer whitespace only
+IMPG2	studies.json	identical
+IMPG2	verifier	passed
+CYS1	identity.json	identical
+CYS1	model.json	identical
+CYS1	domains.json	identical
+CYS1	atlas.json	identical
+CYS1	partners.json	identical
+CYS1	canonical.fa	outer whitespace only
+CYS1	studies.json	identical
+CYS1	verifier	passed
+POC1B	identity.json	identical
+POC1B	model.json	identical
+POC1B	domains.json	identical
+POC1B	atlas.json	identical
+POC1B	partners.json	identical
+POC1B	canonical.fa	outer whitespace only
+POC1B	studies.json	identical
+POC1B	verifier	passed
+CCDC66	identity.json	identical
+CCDC66	model.json	identical
+CCDC66	domains.json	identical
+CCDC66	atlas.json	identical
+CCDC66	partners.json	identical
+CCDC66	canonical.fa	outer whitespace only
+CCDC66	studies.xml	identical
+CCDC66	verifier	passed
+LCA5	identity.json	identical
+LCA5	model.json	identical
+LCA5	domains.json	identical
+LCA5	atlas.json	identical
+LCA5	partners.json	identical
+LCA5	canonical.fa	outer whitespace only
+LCA5	studies.xml	identical
+LCA5	verifier	passed
+MINAR2	identity.json	identical
+MINAR2	model.json	identical
+MINAR2	domains.json	identical
+MINAR2	atlas.json	identical
+MINAR2	partners.json	identical
+MINAR2	canonical.fa	outer whitespace only
+MINAR2	studies.xml	line-end whitespace only
+MINAR2	verifier	passed
+CLUAP1	identity.json	equivalent JSON
+CLUAP1	model.json	equivalent JSON
+CLUAP1	domains.json	equivalent JSON
+CLUAP1	atlas.json	identical
+CLUAP1	partners.json	equivalent JSON
+CLUAP1	canonical.fa	outer whitespace only
+CLUAP1	short.fa	outer whitespace only
+CLUAP1	zebrafish.fa	outer whitespace only
+CLUAP1	studies.json	identical
+CLUAP1	verifier	passed

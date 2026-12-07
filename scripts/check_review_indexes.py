@@ -7,7 +7,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 ROW = re.compile(
-    r"\| \[(?P<gene>[A-Z0-9-]+)\]\(dossiers/(?P=gene)/README\.md\) \| "
+    r"\| \[(?P<gene>[A-Za-z0-9-]+)\]\(dossiers/(?P=gene)/README\.md\) \| "
     r"\[(?P<label>[a-f0-9]+)\]\(https://github\.com/swarmland/"
     r"light-up-the-dark-human-proteome/commit/(?P<sha>[a-f0-9]{40})\) \| "
     r"`(?P<tree>[a-f0-9]{40})` \|"

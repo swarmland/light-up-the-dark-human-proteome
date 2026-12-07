@@ -23,7 +23,7 @@ assert identity["entryAudit"]["sequenceVersion"] == 1
 canonical = fasta("canonical", "NP_116142.1")
 assert len(canonical) == 184
 assert canonical == identity["sequence"]["value"] == fasta("alternate", "NP_001306003.2")
-assert (canonical[111], canonical[155]) == ("P", "A")
+assert (canonical[86], canonical[111], canonical[155]) == ("R", "P", "A")
 
 model, = record("model")
 assert model["entryId"] == "AF-Q96IS3-F1" and model["sequence"] == canonical

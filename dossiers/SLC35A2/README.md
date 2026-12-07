@@ -24,4 +24,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [fe125482b7](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/fe125482b706c0ab73c50dc1e972f21505143237) | Replayed nine public records. Verified the canonical 396 residues, two transcript codons for mosaic Val331Ile, the original fibroblast transport result and the separate glycosphingolipid measurements. |

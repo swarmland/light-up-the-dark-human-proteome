@@ -1,0 +1,49 @@
+LOCUS       AB096957                 384 bp    mRNA    linear   PRI 06-OCT-2005
+DEFINITION  Homo sapiens KRTAP20-2 mRNA for keratin associated protein,
+            complete cds.
+ACCESSION   AB096957
+VERSION     AB096957.1
+KEYWORDS    .
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1
+  AUTHORS   Obayashi,I., Shibuya,K., Minoshima,S., Kudoh,J. and Shimizu,N.
+  TITLE     Identification of complete Keratin-Associated Protein (KAP) Gene
+            Cluster Spanning 800 kb region on Human Chromosome 21q22.11
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 384)
+  AUTHORS   Shimizu,N., Kudoh,J., Shibuya,K. and Obayashi,I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (22-NOV-2002) Nobuyoshi Shimizu, Keio University, School
+            of Medicine, Molecular Biology; 35 Shinanomachi, Shinjuku-ku, Tokyo
+            160-8582, Japan (E-mail:nshimizu@dmb.med.keio.ac.jp,
+            Tel:81-3-5363-3754, Fax:81-3-3351-2370)
+FEATURES             Location/Qualifiers
+     source          1..384
+                     /organism="Homo sapiens"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:9606"
+                     /chromosome="21"
+                     /map="21q22.11"
+                     /tissue_type="hair roots"
+     gene            1..384
+                     /gene="KRTAP20-2"
+     CDS             29..226
+                     /gene="KRTAP20-2"
+                     /codon_start=1
+                     /product="keratin associated protein"
+                     /protein_id="BAE46372.1"
+                     /translation="MCYYSNYYGGLRYGYGVLGGGYGCGCGYGHGYGGLGCGYGRGYG
+                     GYGYGCCRPSCYGRYWSCGFY"
+ORIGIN
+        1 ctcaaccaaa tcctccactc ttgaaaccat gtgctactac agcaactact atggtggtct
+       61 gcgttatggc tatggagtcc tgggcggtgg ctatggctgt ggctgtggtt atggccatgg
+      121 ctatggaggc ctgggctgtg gctatggccg tggctatggt ggctatggat atggctgctg
+      181 ccgcccatct tgctatggaa gatactggtc ctgtggcttc tactgagaaa tatctggcaa
+      241 ctcaacctcg tggtctcttc cacatggact tcctaaattt gccttcataa ttcttcatat
+      301 gagtaattca tttttctgtt gtaaaatgtc aacatcatcc ttaagtatct ggaagaaaaa
+      361 ataggtcaga tgctgcaagc ctca
+//

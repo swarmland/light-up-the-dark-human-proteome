@@ -25,5 +25,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [99a6ff3c71](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/99a6ff3c719984322f69c510b5bdcff0d9068bb7) | Replayed ten requests, checked three human translations and the archived transcript, and verified both fibroblast comparisons and the isoform-specific residue numbering. |
 | | | | |

@@ -1,0 +1,199 @@
+LOCUS       NM_006745               2214 bp    mRNA    linear   PRI 13-AUG-2011
+DEFINITION  Homo sapiens sterol-C4-methyl oxidase-like (SC4MOL), transcript
+            variant 1, mRNA.
+ACCESSION   NM_006745
+VERSION     NM_006745.3
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (bases 1 to 2214)
+  AUTHORS   He,M., Kratz,L.E., Michel,J.J., Vallejo,A.N., Ferris,L.,
+            Kelley,R.I., Hoover,J.J., Jukic,D., Gibson,K.M., Wolfe,L.A.,
+            Ramachandran,D., Zwick,M.E. and Vockley,J.
+  TITLE     Mutations in the human SC4MOL gene encoding a methyl sterol oxidase
+            cause psoriasiform dermatitis, microcephaly, and developmental
+            delay
+  JOURNAL   J. Clin. Invest. 121 (3), 976-984 (2011)
+   PUBMED   21285510
+  REMARK    GeneRIF: human SC4MOL encodes a methyl sterol oxidase that may have
+            a role in psoriasiform dermatitis, microcephaly, and developmental
+            delay
+REFERENCE   2  (bases 1 to 2214)
+  AUTHORS   Lu,Y., Dolle,M.E., Imholz,S., van 't Slot,R., Verschuren,W.M.,
+            Wijmenga,C., Feskens,E.J. and Boer,J.M.
+  TITLE     Multiple genetic variants along candidate pathways influence plasma
+            high-density lipoprotein cholesterol concentrations
+  JOURNAL   J. Lipid Res. 49 (12), 2582-2589 (2008)
+   PUBMED   18660489
+  REMARK    GeneRIF: Observational study of gene-disease association. (HuGE
+            Navigator)
+REFERENCE   3  (bases 1 to 2214)
+  AUTHORS   Lim,J., Hao,T., Shaw,C., Patel,A.J., Szabo,G., Rual,J.F.,
+            Fisk,C.J., Li,N., Smolyar,A., Hill,D.E., Barabasi,A.L., Vidal,M.
+            and Zoghbi,H.Y.
+  TITLE     A protein-protein interaction network for human inherited ataxias
+            and disorders of Purkinje cell degeneration
+  JOURNAL   Cell 125 (4), 801-814 (2006)
+   PUBMED   16713569
+REFERENCE   4  (bases 1 to 2214)
+  AUTHORS   Li,L. and Kaplan,J.
+  TITLE     Characterization of yeast methyl sterol oxidase (ERG25) and
+            identification of a human homologue
+  JOURNAL   J. Biol. Chem. 271 (28), 16927-16933 (1996)
+   PUBMED   8663358
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from BX441001.2, U93162.1,
+            BC010653.1 and AV704962.1.
+
+            [WARNING] On Sep 6, 2011 this sequence was replaced by NM_006745.4.
+
+            On Apr 22, 2005 this sequence version replaced NM_006745.2.
+
+            Summary: Sterol-C4-mehtyl oxidase-like protein was isolated based
+            on its similarity to the yeast ERG25 protein. It contains a set of
+            putative metal binding motifs with similarity to that seen in a
+            family of membrane desaturases-hydroxylases. The protein is
+            localized to the endoplasmic reticulum membrane and is believed to
+            function in cholesterol biosynthesis. Alternatively spliced
+            transcript variants encoding distinct isoforms have been found for
+            this gene. [provided by RefSeq, Jul 2008].
+
+            Transcript Variant: This variant (1) encodes the longer isoform
+            (1).
+            COMPLETENESS: complete on the 3' end.
+PRIMARY     REFSEQ_SPAN         PRIMARY_IDENTIFIER PRIMARY_SPAN        COMP
+            1-40                BX441001.2         1-40
+            41-1454             U93162.1           1-1414
+            1455-2032           BC010653.1         1349-1926
+            2033-2214           AV704962.1         271-452
+FEATURES             Location/Qualifiers
+     source          1..2214
+                     /organism="Homo sapiens"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:9606"
+                     /chromosome="4"
+                     /map="4q32-q34"
+     gene            1..2214
+                     /gene="SC4MOL"
+                     /gene_synonym="DESP4; ERG25"
+                     /note="sterol-C4-methyl oxidase-like"
+                     /db_xref="GeneID:6307"
+                     /db_xref="HGNC:HGNC:10545"
+                     /db_xref="HPRD:07396"
+                     /db_xref="MIM:607545"
+     misc_feature    125..127
+                     /gene="SC4MOL"
+                     /gene_synonym="DESP4; ERG25"
+                     /note="upstream in-frame stop codon"
+     CDS             131..1012
+                     /gene="SC4MOL"
+                     /gene_synonym="DESP4; ERG25"
+                     /EC_number="1.14.13.72"
+                     /note="isoform 1 is encoded by transcript variant 1; C-4
+                     methyl sterol; C-4 methylsterol oxidase; methylsterol
+                     monooxygenase"
+                     /codon_start=1
+                     /product="C-4 methylsterol oxidase isoform 1"
+                     /protein_id="NP_006736.1"
+                     /db_xref="CCDS:CCDS3809.1"
+                     /db_xref="GeneID:6307"
+                     /db_xref="HGNC:HGNC:10545"
+                     /db_xref="HPRD:07396"
+                     /db_xref="MIM:607545"
+                     /translation="MATNESVSIFSSASLAVEYVDSLLPENPLQEPFKNAWNYMLNNY
+                     TKFQIATWGSLIVHEALYFLFCLPGFLFQFIPYMKKYKIQKDKPETWENQWKCFKVLL
+                     FNHFCIQLPLICGTYYFTEYFNIPYDWERMPRWYFLLARCFGCAVIEDTWHYFLHRLL
+                     HHKRIYKYIHKVHHEFQAPFGMEAEYAHPLETLILGTGFFIGIVLLCDHVILLWAWVT
+                     IRLLETIDVHSGYDIPLNPLNLIPFYAGSRHHDFHHMNFIGNYASTFTWWDRIFGTDS
+                     QYNAYNEKRKKFEKKTE"
+     misc_feature    293..355
+                     /gene="SC4MOL"
+                     /gene_synonym="DESP4; ERG25"
+                     /inference="non-experimental evidence, no additional
+                     details recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q15800.1);
+                     transmembrane region"
+     misc_feature    428..490
+                     /gene="SC4MOL"
+                     /gene_synonym="DESP4; ERG25"
+                     /inference="non-experimental evidence, no additional
+                     details recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q15800.1);
+                     transmembrane region"
+     misc_feature    599..613
+                     /gene="SC4MOL"
+                     /gene_synonym="DESP4; ERG25"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q15800.1);
+                     Region: Histidine box-1"
+     misc_feature    638..652
+                     /gene="SC4MOL"
+                     /gene_synonym="DESP4; ERG25"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q15800.1);
+                     Region: Histidine box-2"
+     misc_feature    725..787
+                     /gene="SC4MOL"
+                     /gene_synonym="DESP4; ERG25"
+                     /inference="non-experimental evidence, no additional
+                     details recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q15800.1);
+                     transmembrane region"
+     misc_feature    875..895
+                     /gene="SC4MOL"
+                     /gene_synonym="DESP4; ERG25"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q15800.1);
+                     Region: Histidine box-3"
+     regulatory      2115..2120
+                     /regulatory_class="polyA_signal_sequence"
+                     /gene="SC4MOL"
+                     /gene_synonym="DESP4; ERG25"
+     polyA_site      2139
+                     /gene="SC4MOL"
+                     /gene_synonym="DESP4; ERG25"
+ORIGIN
+        1 cccggctcca cccccaagcc aggcgaggca ggttccgagg ttggaacacc tggcgagtcc
+       61 tcggtgtcgg tggccggcag tcatctcgcg gccgttcaga attataaggc tgtctgcaga
+      121 gatttgaaaa atggcaacaa atgaaagtgt cagcatcttt agttcagcat ccttggctgt
+      181 ggaatatgta gattcacttt tacctgagaa tcctctgcaa gaaccattta aaaatgcttg
+      241 gaactatatg ttgaataatt atacaaagtt ccagattgca acatggggat cccttatagt
+      301 tcatgaagcc ctttatttct tattctgttt acctggattt ttatttcaat ttatacctta
+      361 tatgaaaaaa tacaaaattc aaaaggataa gccagagaca tgggaaaacc aatggaagtg
+      421 tttcaaagtt cttctcttta atcacttctg tatccagctg cctttgattt gtggaaccta
+      481 ttattttaca gagtatttca atattcctta tgattgggaa agaatgccaa gatggtattt
+      541 tcttttggca agatgctttg gttgtgcagt cattgaagat acttggcact attttctgca
+      601 tagactctta caccacaaaa gaatatacaa gtatattcat aaagttcatc atgagtttca
+      661 ggctccattt ggaatggaag ctgaatatgc acatcctttg gagactctaa ttcttggaac
+      721 tggatttttc attggaatcg tgcttttgtg tgatcatgta attcttcttt gggcatgggt
+      781 gaccattcgt ttattagaaa ctattgatgt ccatagtggt tatgatattc ctctcaaccc
+      841 tttaaatctg atccctttct atgctggttc tcggcatcat gatttccacc acatgaactt
+      901 cattggaaac tatgcttcaa catttacatg gtgggatcga atttttggaa cagactctca
+      961 gtataatgcc tataatgaaa agaggaagaa gtttgagaaa aagactgaat aaatatctca
+     1021 cgtaaacctt cctgaaagat aaacgttttc ctgaattcag aaactagtag ctaacattgc
+     1081 ttctggagag cagaaataag catgtcttct ggctactaag tgataaaaag aacattaaca
+     1141 acctttaatt accttcctag tgggaacttt ttctacttta cctacaagtt ctatatatgt
+     1201 agaaatgaat aaatatatat ttaagtacag ttttcatgag gaagttttaa aagaccatgt
+     1261 tcctaagctt ccaagaaggt tttggatact agaagtatta atctatggct tttctcccag
+     1321 taaaaccata ggcctgaagt tcacattggg tctttaaatc ttttagatat atactggtca
+     1381 tttcagaaaa ttcttcatag tggtattggc cttatattta actttttttt tatttttttt
+     1441 ttgagacaaa gccacactct gtctccttgg ctggagtgtg gtggcacagt ctcagctcac
+     1501 tgcaacctct gcctcccagt tcaagcaatt cttctgcctc agcctcccaa gtagctggga
+     1561 ttacaggcac ccgccaccac gcccagctaa tttttgtatt tttgtagaga tggggtttca
+     1621 cgatgttggc caggctggtc tcaaacttct gacctcaagt gatctgccca ccttggcctc
+     1681 ccaaagtgct gggattacag gtgtaagcca ctgcgcccgg cctttttaac tttaaacatg
+     1741 ttttagaatt cacctaaaga tcaaaatatc atggattgaa cctcatcaat tgatagcagt
+     1801 gagtgactga agcttccaaa tcaagaaaag ccggcaccaa gaacttccat tctaatctag
+     1861 agctgaccag tttgagctga ttctctcttt gaagagtcct tcttgattgc agtgcagtac
+     1921 tggcatttct gaatggatgt aagtggagta ttttagtcta aaggcttttc aaattacttg
+     1981 aattttttta aaaattgagg agctttattt ctatttaccc ttccattttt gtatatcaaa
+     2041 tttccattgt cattaaaaac tgtatcttga aactttgtga actgacttgc tgtatttgca
+     2101 ctttgagctc ttgaaataaa tgtgattttt gtgtgattaa aacaaaaaaa aaaaaaaaaa
+     2161 aaaaaaaaaa aaaaaaaaaa aaaaaaaaaa aaaaaaaaaa aaaaaaaaaa aaaa
+//

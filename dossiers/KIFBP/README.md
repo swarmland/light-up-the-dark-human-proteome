@@ -24,4 +24,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [6dc4aa405e](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/6dc4aa405e21a30f6876d2efd93efe0d5a70902b) | Replayed thirteen public sources. Matched the 621-residue current reference and both 7RYP polymers, verified GAG and CGA in the original clone and modern transcript, and checked the source family, structural comparison and separate cellular motility assay. |

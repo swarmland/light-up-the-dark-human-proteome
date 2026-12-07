@@ -5,11 +5,11 @@ To prepare a dossier, copy the [protein dossier template](templates/protein-doss
 
 ## Review the first ten dossiers
 
-The [first-ten review index](https://github.com/swarmland/light-up-the-dark-human-proteome/blob/fc49f9b99f2778a363f6c2fc999bf1e5ef5f58e4/FIRST-TEN-REVIEW.md) links the source revision and Git tree ID for each dossier. Fetch the review branch and check out the pinned revision to run the checks against the same ten dossiers.
+The [first-ten review index](https://github.com/swarmland/light-up-the-dark-human-proteome/blob/147317abcfa267cd38db913d227f10174b20f9a2/FIRST-TEN-REVIEW.md) links the source revision and Git tree ID for each dossier. Fetch the review branch and check out the pinned revision to run the checks against the same ten dossiers.
 
 ```sh
 git fetch origin review/first-ten-current
-git switch --detach fc49f9b99f2778a363f6c2fc999bf1e5ef5f58e4
+git switch --detach 147317abcfa267cd38db913d227f10174b20f9a2
 python3 scripts/check_review_indexes.py
 python3 -m unittest discover -s scripts -p 'test_*.py' -v
 python3 scripts/check_dossiers.py

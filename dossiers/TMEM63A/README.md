@@ -22,3 +22,7 @@ while IFS="$(printf '\t')" read -r file url; do
 done < sources.tsv
 python3 verify.py "$out"
 ```
+
+| Reviewer | Date | Revision | Sources and findings |
+| --- | --- | --- | --- |
+| Codex (OpenAI), author review | 2026-12-07 | [72467f7845](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/72467f7845afb7798945bb52f39302795867c63b) | Replayed eleven source requests and compared both versioned transcripts and all 807 protein residues. Checked the original case, patch-clamp results, SIFTS mapping and developmental mouse findings. Trimmed trailing whitespace in the saved GenBank and RefSeq FASTA records. |

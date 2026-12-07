@@ -24,5 +24,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [fb98a5fc3f](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/fb98a5fc3f3df713536e55dafd0feadfadf98961) | Replayed twelve source requests, compared both human isoforms and reconstructed the entire deposited Skywalker chain. Checked the three DFNB86 families, the 5HJQ ligand and the lipid-binding and co-immunoprecipitation assays against their primary sources. |
 | | | | |

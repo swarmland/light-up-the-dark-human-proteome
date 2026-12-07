@@ -25,5 +25,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [6c26c43fd3](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/6c26c43fd3918a7d7fcc77b68c7cc4d06e9dfab7) | Replayed eleven source requests, matched the archived clinical translation to the full human sequence and verified the two deposited riboflavin instances. Checked the variant uptake and comparative RFVT2/RFVT3 experiments against their primary sources. |
 | | | | |

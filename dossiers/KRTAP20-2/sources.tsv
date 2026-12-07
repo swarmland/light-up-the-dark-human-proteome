@@ -1,0 +1,8 @@
+identity.json	https://rest.uniprot.org/uniprotkb/Q3LI61.json
+model.json	https://alphafold.ebi.ac.uk/api/prediction/Q3LI61
+domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q3LI61/
+atlas.json	https://www.proteinatlas.org/ENSG00000184032.json
+partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000330746&species=9606&limit=10&required_score=400
+refseq.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_853647.1&rettype=fasta&retmode=text
+hair-root-cdna.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=AB096957.1&rettype=gb&retmode=text
+follicle-study.xml	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=12359730&retmode=xml

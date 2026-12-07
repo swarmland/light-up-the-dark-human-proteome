@@ -1,0 +1,380 @@
+LOCUS       NM_014698               4469 bp    mRNA    linear   PRI 24-JUN-2018
+DEFINITION  Homo sapiens transmembrane protein 63A (TMEM63A), mRNA.
+ACCESSION   NM_014698 XM_375848
+VERSION     NM_014698.2
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (bases 1 to 4469)
+  AUTHORS   Schroder BA, Wrocklage C, Hasilik A and Saftig P.
+  TITLE     The proteome of lysosomes
+  JOURNAL   Proteomics 10 (22), 4053-4076 (2010)
+   PUBMED   20957757
+  REMARK    Review article
+REFERENCE   2  (bases 1 to 4469)
+  AUTHORS   Bailey SD, Xie C, Do R, Montpetit A, Diaz R, Mohan V, Keavney B,
+            Yusuf S, Gerstein HC, Engert JC and Anand S.
+  CONSRTM   DREAM investigators
+  TITLE     Variation at the NFATC2 locus increases the risk of
+            thiazolidinedione-induced edema in the Diabetes REduction
+            Assessment with ramipril and rosiglitazone Medication (DREAM) study
+  JOURNAL   Diabetes Care 33 (10), 2250-2253 (2010)
+   PUBMED   20628086
+  REMARK    GeneRIF: Observational study of gene-disease association,
+            gene-environment interaction, and pharmacogenomic / toxicogenomic.
+            (HuGE Navigator)
+REFERENCE   3  (bases 1 to 4469)
+  AUTHORS   Talmud PJ, Drenos F, Shah S, Shah T, Palmen J, Verzilli C, Gaunt
+            TR, Pallas J, Lovering R, Li K, Casas JP, Sofat R, Kumari M,
+            Rodriguez S, Johnson T, Newhouse SJ, Dominiczak A, Samani NJ,
+            Caulfield M, Sever P, Stanton A, Shields DC, Padmanabhan S,
+            Melander O, Hastie C, Delles C, Ebrahim S, Marmot MG, Smith GD,
+            Lawlor DA, Munroe PB, Day IN, Kivimaki M, Whittaker J, Humphries SE
+            and Hingorani AD.
+  CONSRTM   ASCOT investigators; NORDIL investigators; BRIGHT Consortium
+  TITLE     Gene-centric association signals for lipids and apolipoproteins
+            identified via the HumanCVD BeadChip
+  JOURNAL   Am. J. Hum. Genet. 85 (5), 628-642 (2009)
+   PUBMED   19913121
+  REMARK    GeneRIF: Observational study of gene-disease association. (HuGE
+            Navigator)
+REFERENCE   4  (bases 1 to 4469)
+  AUTHORS   Gonzales PA, Pisitkun T, Hoffert JD, Tchapyjnikov D, Star RA, Kleta
+            R, Wang NS and Knepper MA.
+  TITLE     Large-scale proteomics and phosphoproteomics of urinary exosomes
+  JOURNAL   J. Am. Soc. Nephrol. 20 (2), 363-379 (2009)
+   PUBMED   19056867
+REFERENCE   5  (bases 1 to 4469)
+  AUTHORS   Schroder B, Wrocklage C, Pan C, Jager R, Kosters B, Schafer H,
+            Elsasser HP, Mann M and Hasilik A.
+  TITLE     Integral and associated lysosomal membrane proteins
+  JOURNAL   Traffic 8 (12), 1676-1686 (2007)
+   PUBMED   17897319
+COMMENT     VALIDATED REFSEQ: This record has undergone validation or
+            preliminary review. The reference sequence was derived from
+            DA127076.1, AL117348.26, AB018335.1, AL591895.9 and BF512395.1.
+
+            [WARNING] On Nov 23, 2018 this sequence was replaced by
+            NM_014698.3.
+
+            On Dec 5, 2009 this sequence version replaced NM_014698.1.
+
+            ##Evidence-Data-START##
+            Transcript exon combination :: AB018335.1, SRR1660809.197047.1
+                                           [ECO:0000332]
+            RNAseq introns              :: mixed/partial sample support
+                                           SAMEA1965299, SAMEA1966682
+                                           [ECO:0000350]
+            ##Evidence-Data-END##
+            COMPLETENESS: complete on the 3' end.
+PRIMARY     REFSEQ_SPAN         PRIMARY_IDENTIFIER PRIMARY_SPAN        COMP
+            1-73                DA127076.1         2-74
+            74-190              AL117348.26        35098-35214         c
+            191-372             DA127076.1         192-373
+            373-1128            AB018335.1         1-756
+            1129-1129           AL117348.26        20462-20462         c
+            1130-1237           AB018335.1         758-865
+            1238-1238           AL117348.26        19200-19200         c
+            1239-4209           AB018335.1         867-3837
+            4210-4210           AL591895.9         30850-30850         c
+            4211-4446           AB018335.1         3839-4074
+            4447-4469           BF512395.1         1-23                c
+FEATURES             Location/Qualifiers
+     source          1..4469
+                     /organism="Homo sapiens"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:9606"
+                     /chromosome="1"
+                     /map="1q42.12"
+     gene            1..4469
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /note="transmembrane protein 63A"
+                     /db_xref="GeneID:9725"
+                     /db_xref="HGNC:HGNC:29118"
+     exon            1..417
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /inference="alignment:Splign:2.1.0"
+     exon            418..608
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /inference="alignment:Splign:2.1.0"
+     misc_feature    557..559
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /note="upstream in-frame stop codon"
+     exon            609..808
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /inference="alignment:Splign:2.1.0"
+     CDS             623..3046
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /codon_start=1
+                     /product="CSC1-like protein 1"
+                     /protein_id="NP_055513.2"
+                     /db_xref="CCDS:CCDS31042.1"
+                     /db_xref="GeneID:9725"
+                     /db_xref="HGNC:HGNC:29118"
+                     /translation="MMDSPFLELWQSKAVSIREQLGLGDRPNDSYCYNSAKNSTVLQG
+                     VTFGGIPTVLLIDVSCFLFLILVFSIIRRRFWDYGRIALVSEADSESRFQRLSSTSSS
+                     GQQDFENELGCCPWLTAIFRLHDDQILEWCGEDAIHYLSFQRHIIFLLVVVSFLSLCV
+                     ILPVNLSGDLLDKDPYSFGRTTIANLQTDNDLLWLHTIFAVIYLFLTVGFMRHHTQSI
+                     KYKEENLVRRTLFITGLPRDARKETVESHFRDAYPTCEVVDVQLCYNVAKLIYLCKEK
+                     KKTEKSLTYYTNLQVKTGQRTLINPKPCGQFCCCEVLGCEWEDAISYYTRMKDRLLER
+                     ITEEERHVQDQPLGMAFVTFQEKSMATYILKDFNACKCQSLQCKGEPQPSSHSRELYT
+                     SKWTVTFAADPEDICWKNLSIQGLRWWLQWLGINFTLFLGLFFLTTPSIILSTMDKFN
+                     VTKPIHALNNPIISQFFPTLLLWSFSALLPSIVYYSTLLESHWTKSGENQIMMTKVYI
+                     FLIFMVLILPSLGLTSLDFFFRWLFDKTSSEASIRLECVFLPDQGAFFVNYVIASAFI
+                     GNGMELLRLPGLILYTFRMIMAKTAADRRNVKQNQAFQYEFGAMYAWMLCVFTVIVAY
+                     SITCPIIAPFGLIYILLKHMVDRHNLYFVYLPAKLEKGIHFAAVNQALAAPILCLFWL
+                     YFFSFLRLGMKAPATLFTFLVLLLTILVCLAHTCFGCFKHLSPLNYKTEEPASDKGSE
+                     AEAHMPPPFTPYVPRILNGLASERTALSPQQQQQQTYGAIHNISGTIPGQCLAQSATG
+                     SVAAAPQEA"
+     misc_feature    770..832
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (O94886.3);
+                     transmembrane region"
+     misc_feature    1058..1120
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (O94886.3);
+                     transmembrane region"
+     misc_feature    1193..1255
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (O94886.3);
+                     transmembrane region"
+     misc_feature    1889..1951
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (O94886.3);
+                     transmembrane region"
+     misc_feature    2006..2068
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (O94886.3);
+                     transmembrane region"
+     misc_feature    2144..2206
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (O94886.3);
+                     transmembrane region"
+     misc_feature    2279..2341
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (O94886.3);
+                     transmembrane region"
+     misc_feature    2480..2542
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (O94886.3);
+                     transmembrane region"
+     misc_feature    2615..2677
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (O94886.3);
+                     transmembrane region"
+     misc_feature    2714..2776
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (O94886.3);
+                     transmembrane region"
+     misc_feature    2837..2839
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="Phosphoserine. {ECO:0000250|UniProtKB:Q91YT8};
+                     propagated from UniProtKB/Swiss-Prot (O94886.3);
+                     phosphorylation site"
+     exon            809..888
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /inference="alignment:Splign:2.1.0"
+     exon            889..955
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /inference="alignment:Splign:2.1.0"
+     exon            956..993
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /inference="alignment:Splign:2.1.0"
+     exon            994..1136
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1137..1188
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1189..1297
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1298..1368
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1369..1449
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1450..1573
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1574..1707
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1708..1845
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1846..1999
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2000..2106
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2107..2193
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2194..2256
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2257..2419
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2420..2525
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2526..2693
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2694..2809
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2810..2872
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2873..3052
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /inference="alignment:Splign:2.1.0"
+     exon            3053..4453
+                     /gene="TMEM63A"
+                     /gene_synonym="KIAA0792"
+                     /inference="alignment:Splign:2.1.0"
+ORIGIN
+        1 acgtttgcag atgctctccc tgcgccgcga ccaccctgtg cttggcccag ttctcccgga
+       61 ggcgtccaga gactgggctc gtgccggggg acggaagagg gtgcgccccg gcggatccct
+      121 tcttggagcc tggacgtgag ctggccggtc cggggcttgc agacctccgg gaggagctgc
+      181 ggggctgagc ggcgaccagg aggccaggcc ggggcagagg accgccgagg gccaccgcgg
+      241 gaggcgcagt cagctgcgta caggcttgcg ccgccgcggg ccaagactcc aaattgggaa
+      301 aggggtggcc gcagctctgc gcatgtgcag gaggcgccgg agtttcactt tgtaactttt
+      361 aagtggtcgg aacacgcccc gcgctgctgg gtcccgccag acacgccgcc gccgcaggaa
+      421 agtctacagt ttggtacccc aggactcgct ggtcaggaaa gccctgcagg acatgagtgt
+      481 taggcccgac gcctggccct tggcagcttg ggaggtggct ggggctgctt ttgcctttgc
+      541 cagagacagc tccaactgag gacctctcca acgggcccat ccacagtcct tccttcccct
+      601 agtgtctggg aagacaggcg cgatgatgga ctccccgttc ctggagctgt ggcagtccaa
+      661 ggcagtgtcc atcagggagc agctgggact cggggaccgg cccaacgact cctattgcta
+      721 caactcggcc aaaaacagca ccgtgctcca gggggtcacc tttggtggca tccccactgt
+      781 cctgctcata gacgtcagct gcttcctgtt cttaatcttg gtgttttcta ttataagaag
+      841 aagattctgg gactatggcc gcattgccct ggtgtcagaa gcagacagcg agtccagatt
+      901 tcagagattg tcatcgactt cctcctcagg tcaacaagac tttgaaaatg agctgggatg
+      961 ctgtccctgg ctgactgcca tcttccgtct gcatgatgac cagatcctgg aatggtgtgg
+     1021 ggaggacgcc atccactacc tgtccttcca gaggcacatc atcttcctgt tggtggtggt
+     1081 cagctttttg tccctgtgtg tcatcctgcc tgtcaacctc tcaggggact tgctggacaa
+     1141 agacccgtat agttttggga ggacaacaat agcaaaccta cagactgaca atgacctcct
+     1201 ttggctgcac accatctttg ctgtcattta cctcttcctc actgtgggtt tcatgcggca
+     1261 ccacactcag tccattaagt acaaagagga gaacctggtg aggcggaccc tgttcatcac
+     1321 aggactcccc agagatgcca ggaaggagac tgtggagagc cacttccggg acgcgtatcc
+     1381 cacgtgtgag gtggttgatg tgcagctgtg ctacaacgtg gccaaactga tctacctgtg
+     1441 caaggagaaa aagaagactg agaagagcct gacctattac acaaacctgc aggtgaagac
+     1501 aggccagcgg accctcatca accccaagcc ctgtggccag ttttgctgct gtgaagtgct
+     1561 gggctgtgag tgggaagacg ccatctctta ctacacacgg atgaaggaca ggctgctgga
+     1621 gaggatcaca gaggaagaac gccacgtcca ggaccagccc ctgggaatgg ccttcgtcac
+     1681 cttccaggag aagtccatgg ccacctacat cctgaaagat ttcaatgcct gcaagtgtca
+     1741 gagccttcag tgcaaaggtg agccccagcc gtcctcccat agcagggagc tctatacctc
+     1801 caagtggaca gtcacctttg ctgctgaccc tgaggacatc tgctggaaga acctctctat
+     1861 ccagggcctc cgctggtggc tacagtggct gggcatcaac ttcaccctct tcctggggct
+     1921 atttttcctg accacaccct ccatcatcct gtccaccatg gacaagttta atgtcaccaa
+     1981 acccatccat gcgctgaata acccgatcat cagccagttc ttccccaccc tcctgctctg
+     2041 gtccttctcg gccctgctcc cctccattgt ctactactct acactgctgg agtctcactg
+     2101 gaccaagtcg ggggaaaacc agatcatgat gaccaaagtc tacatattct tgatcttcat
+     2161 ggtgctgatc ctgccctccc tgggtctcac cagtctagat tttttcttcc ggtggctctt
+     2221 tgacaaaact tcctcggagg cctccatcag gttggagtgc gtcttcctgc ctgaccaggg
+     2281 tgccttcttt gtgaactatg tcatcgcctc ggccttcatc ggcaatggca tggagctgct
+     2341 gcggctgcca ggtctcatcc tctatacctt ccgcatgatc atggccaaga cggctgctga
+     2401 ccgcaggaat gtcaagcaga accaggcctt ccagtacgag tttggagcca tgtatgcatg
+     2461 gatgctgtgt gtcttcactg tcatcgtggc ctacagcatc acttgtccca tcatcgcgcc
+     2521 atttggcctc atctacatcc tgctcaagca catggtggac cggcacaacc tctacttcgt
+     2581 ctacctccca gccaagctgg agaaggggat ccactttgcc gctgtgaacc aggccttggc
+     2641 agcccccatc ctgtgcctct tctggctcta cttcttttcc ttcctgcgcc tgggtatgaa
+     2701 ggcccccgcc actctgttca ccttcctggt gctgctgctc accatcctgg tctgcctggc
+     2761 tcacacctgc tttggatgct tcaagcacct cagccctctg aactacaaaa cagaagagcc
+     2821 tgcaagtgac aaaggaagtg aggcagaggc ccacatgccc ccaccgttca caccctacgt
+     2881 gcctcggatt ctgaacggct tggcctcgga gaggacagca ctgtctccgc agcagcagca
+     2941 gcagcagacc tatggtgcca tccacaacat cagcgggact atccctggac agtgcttggc
+     3001 gcagagcgcc acgggcagtg tggctgctgc cccccaggag gcctgaggct gggtctcact
+     3061 gctctgaaaa gacacaacca gaatggcctg gggctcaggc ccttggctga gtgggaatgc
+     3121 gttgggactg cccagctgag ctatcaggtg cccatctttt ctggtcccag cagtggtgag
+     3181 gagagcacag gcaggcctcg cccctccctt gctcacccag tttcccctcc ggcacaagct
+     3241 tccagctctg cagctggggt gacatcccca gtggtttgtc gccaagacca tgtggtggac
+     3301 ttttcgcccc ccaaactgat gagtccggga gaatatatgg agagagagat gtaacaaggg
+     3361 gaaggcctcc tcccttctga gcacacacac aaccgataac caaagagatg ctgcagtcca
+     3421 ggtctgaggt cccgctggca tccagctccc tgctccatgg ccagtccctc cccagcccag
+     3481 cagtccctcc aggctacatc caggagtaag ctatggggaa caggttggga ggtggccagt
+     3541 gctcctgcca gctgtgcaca catctctgta tcccgctaga gttctgtgtt tttgtatcat
+     3601 gttgtcaggg acgctagctg ggtcagggtt accccatagc aggcagggac aaggaccact
+     3661 cataatatgc ccattggacc acagttaaga tccagcctct ctcacctctt cagggctgag
+     3721 tgcatgagtc tgcacctcca ggcaggctct gtgcagtact caccccctcc gtctgctccc
+     3781 tccaaggtgt gggggtgggc agtgctcagg gcctcctcgg agccaaagga cagcatggtc
+     3841 ggcacagagg aaggggtacc tgggctgggt gcagggccat cccactgccc ttgagctgtg
+     3901 gctctggcag gaaggagggg cagcccatcc ctcttctccc tcctggggat tctggggaat
+     3961 gggatgcaac ttaagacttc tgcctgagaa gcctcctccc tgctgcctcc agggggcacc
+     4021 aaggcacaag cctgtgcagt aggggcggga tgggggtgtg gaagagcagg tccaggctcc
+     4081 tagcacaact ggcctggggc cttggcacct ctgtaggccc tgcctgtgcc tgtccgctgg
+     4141 cctggggggc ctgggcttat ctgggccttc tcactcaggg actctcttga cgctgacttg
+     4201 cccccgcagt ggtggccagt gctgcctctg ctccaagctg cccctgcgct gggaggggtg
+     4261 ggggcggtgc cattggtctg gtgcagcata gccctggcca gtggcctcat ccccagcagg
+     4321 cctcccgtgc ctctgccagc aaggaggggc cggccagctc tgcttgcaca gggggcccca
+     4381 tgtggggtca gcgcacgctc atgtcactga gttccagccg cttttagagt aaagtcgttt
+     4441 atcatcaaag ccaaaaaaaa aaaaaaaaa
+//

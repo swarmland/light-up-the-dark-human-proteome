@@ -24,6 +24,7 @@ assert len(sequence) == 1775 and sequence == "".join(chain)
 model = record("model")[0]
 assert (model["entryId"], model["latestVersion"]) == ("AF-Q7RTU9-F1", 6)
 assert (model["uniprotStart"], model["uniprotEnd"]) == (1, 1775)
+assert model["sequence"] == sequence
 assert model["globalMetricValue"] == 68.75
 
 matches = {
@@ -46,6 +47,11 @@ assert (edge["score"], edge["tscore"], edge["escore"]) == (0.992, 0.987, 0)
 print("STRC sequence, model, domain intervals, expression and STRING channels verified")
 
 assert any(x["database"] == "GeneID" and x["id"] == "161497" for x in identity["uniProtKBCrossReferences"])
+functional, = record("functional-gene")["response"]["docs"]
+assert (functional["symbol"], functional["locus_type"]) == ("STRC", "gene with protein product")
+assert (functional["hgnc_id"], functional["entrez_id"], functional["ensembl_gene_id"]) == (
+    "HGNC:16035", "161497", "ENSG00000242866"
+)
 pseudo, = record("genes")["response"]["docs"]
 assert (pseudo["symbol"], pseudo["locus_type"]) == ("STRCP1", "pseudogene")
 assert (pseudo["hgnc_id"], pseudo["entrez_id"], pseudo["ensembl_gene_id"]) == (

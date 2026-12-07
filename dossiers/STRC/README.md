@@ -1,6 +1,6 @@
 # STRC and the evidence for stereocilin at cochlear hair bundles
 
-The functional human STRC gene (NCBI Gene 161497, ENSG00000242866) encodes stereocilin. Its homologous pseudogene STRCP1 has distinct identifiers (HGNC:33915, NCBI Gene 554225, ENSG00000166763). The reviewed STRC record Q7RTU9 (entry 156, sequence version 1) matches all 1,775 residues of NP_714544.1. The original gene discovery paper described a 1,809-residue product. Coordinates here follow the current matched records. [UniProt](evidence/identity.json) · [RefSeq](evidence/refseq.fa) · [HGNC pseudogene record](evidence/genes.json) · [Discovery paper](https://pubmed.ncbi.nlm.nih.gov/11687802/)
+The functional human STRC gene (HGNC:16035, NCBI Gene 161497, ENSG00000242866) encodes stereocilin. Its homologous pseudogene STRCP1 has distinct identifiers (HGNC:33915, NCBI Gene 554225, ENSG00000166763). The reviewed STRC record Q7RTU9 (entry 156, sequence version 1) matches all 1,775 residues of NP_714544.1. The original gene discovery paper described a 1,809-residue product. Coordinates here follow the current matched records. [UniProt](evidence/identity.json) · [RefSeq](evidence/refseq.fa) · [HGNC functional gene record](evidence/functional-gene.json) · [HGNC pseudogene record](evidence/genes.json) · [Discovery paper](https://pubmed.ncbi.nlm.nih.gov/11687802/)
 
 | Evidence | Finding |
 | --- | --- |
@@ -13,7 +13,7 @@ The functional human STRC gene (NCBI Gene 161497, ENSG00000242866) encodes stere
 
 ## Reproduction and review
 
-Run from this directory. The [seven source queries](sources.tsv) were retrieved on 2026-12-06 UTC. Verify saved evidence with `python3 verify.py evidence`. To compare live database records, use:
+Run from this directory. The [source queries](sources.tsv) include seven records retrieved on 2026-12-06 UTC and the functional gene record retrieved on 2026-12-07 UTC. Verify saved evidence with `python3 verify.py evidence`. To compare live database records, use:
 
 ```sh
 out=$(mktemp -d)

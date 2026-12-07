@@ -25,5 +25,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [64fbce45746d](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/64fbce45746dbbd361652f18f044115dddac76fc) | Fig. 3 shows basal-body enrichment of reference POC1B and loss of enrichment for Arg106Pro and Gln67del in cultured hTERT-RPE1 cells. [Primary localization study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4129401/) |
 | | | | |

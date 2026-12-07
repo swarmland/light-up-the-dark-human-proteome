@@ -25,5 +25,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [be4ece248b04](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/be4ece248b0451a920ee94b30ad18afbffe7038a) | The comparative cell assay supported GPI anchoring for expressed human nyctalopin. The mouse construct still reached the cell surface and showed a different response to phospholipase treatment. [Fig. 5](https://doi.org/10.1093/hmg/ddi194) |
 | | | | |

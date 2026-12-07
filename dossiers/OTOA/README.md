@@ -26,5 +26,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [b66030e653b1](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/b66030e653b182b949554f8aed202cac085bf096) | The Otoa-EGFP mouse study records tectorial membrane detachment from the spiral limbus, largely preserved basilar-membrane amplification and elevated compound action potential thresholds. [Mouse anatomy and physiology](https://pmc.ncbi.nlm.nih.gov/articles/PMC3511093/) |
 | | | | |

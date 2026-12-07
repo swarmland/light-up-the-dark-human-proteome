@@ -25,4 +25,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [10c6fcdc8d](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/10c6fcdc8dce132c4a28427f43beae5ab53260ea) | Replayed eleven sources, confirmed all 231 human residues and both Tyr137Cys codons, and mapped the 7MQZ construct. Reviewed cellular respiratory and assembly measurements separately from purified heme and disulfide assays. |

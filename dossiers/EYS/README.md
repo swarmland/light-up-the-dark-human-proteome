@@ -37,5 +37,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [892dab074158](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/892dab074158bbf37e2296bfe960046f6aa43173) | Fig. 2K–N reports signal basal to acetylated tubulin and within PNA-positive cones in one human donor. Re-extraction reproduced all ten AlphaFold archive fragments and their coverage of 3,165 canonical residues. [Primary imaging](https://pmc.ncbi.nlm.nih.gov/articles/PMC5155541/) · [Archive coordinates](evidence/archive-coverage.json) |
 | | | | |

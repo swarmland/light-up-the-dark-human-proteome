@@ -26,5 +26,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [160c3ee8e7eb](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/160c3ee8e7eb40ebd0a668bc0389fa0ab4c2b52d) | The primary human whole-eye cDNA library yielded no GRIFIN expressed sequence tags. The 5NMJ structure records lactose in a chicken GRIFIN crystal. [Human tissue study](https://www.molvis.org/molvis/v13/a251/) · [Chicken structure](https://www.rcsb.org/structure/5NMJ) |
 | | | | |

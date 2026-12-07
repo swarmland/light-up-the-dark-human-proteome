@@ -1,0 +1,46 @@
+dossier	record	source_url	result
+NYX	identity.json	https://rest.uniprot.org/uniprotkb/Q9GZU5.json	identical
+NYX	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q9GZU5	identical
+NYX	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q9GZU5/?page_size=200	identical
+NYX	atlas.json	https://www.proteinatlas.org/ENSG00000188937.json	identical
+NYX	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000340328&species=9606&limit=10&required_score=400	identical
+NYX	refseq.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_072089.2&rettype=fasta&retmode=text	outer whitespace only
+NYX	verifier		saved and fresh passed
+OTOA	identity.json	https://rest.uniprot.org/uniprotkb/Q7RTW8.json	identical
+OTOA	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q7RTW8	identical
+OTOA	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q7RTW8/?page_size=200	identical
+OTOA	atlas.json	https://www.proteinatlas.org/ENSG00000155719.json	identical
+OTOA	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000496564&species=9606&limit=10&required_score=400	identical
+OTOA	sequences.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_653273.3,DAA00022.1,AAI29993.1,AAI29994.1&rettype=fasta&retmode=text	outer whitespace only
+OTOA	verifier		saved and fresh passed
+OTOG	identity.json	https://rest.uniprot.org/uniprotkb/Q6ZRI0.json	identical
+OTOG	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q6ZRI0	identical
+OTOG	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q6ZRI0/?page_size=200	identical
+OTOG	atlas.json	https://www.proteinatlas.org/ENSG00000188162.json	identical
+OTOG	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000382323&species=9606&limit=10&required_score=400	identical
+OTOG	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001264198.1&rettype=fasta&retmode=text	outer whitespace only
+OTOG	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=23122587&retmode=json	identical
+OTOG	isoform2.fa	https://rest.uniprot.org/uniprotkb/Q6ZRI0-2.fasta	identical
+OTOG	verifier		saved and fresh passed
+PCARE	identity.json	https://rest.uniprot.org/uniprotkb/A6NGG8.json	identical
+PCARE	model.json	https://alphafold.ebi.ac.uk/api/prediction/A6NGG8	identical
+PCARE	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/A6NGG8/	identical
+PCARE	atlas.json	https://www.proteinatlas.org/ENSG00000179270.json	identical
+PCARE	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000332809&species=9606&limit=10&required_score=400	identical
+PCARE	refseq.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001025054.1&rettype=fasta&retmode=text	outer whitespace only
+PCARE	verifier		saved and fresh passed
+POC1B	identity.json	https://rest.uniprot.org/uniprotkb/Q8TC44.json	identical
+POC1B	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q8TC44	identical
+POC1B	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q8TC44/	identical
+POC1B	atlas.json	https://www.proteinatlas.org/ENSG00000139323.json	identical
+POC1B	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000323302&species=9606&limit=10&required_score=400	identical
+POC1B	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_758440.1&rettype=fasta&retmode=text	outer whitespace only
+POC1B	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=25018096&retmode=json	identical
+POC1B	verifier		saved and fresh passed
+PRCD	identity.json	https://rest.uniprot.org/uniprotkb/Q00LT1.json	identical
+PRCD	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q00LT1	identical
+PRCD	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q00LT1/	identical
+PRCD	atlas.json	https://www.proteinatlas.org/ENSG00000214140.json	identical
+PRCD	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000467661&species=9606&limit=10&required_score=400	identical
+PRCD	refseq.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001071088.1&rettype=fasta&retmode=text	outer whitespace only
+PRCD	verifier		saved and fresh passed

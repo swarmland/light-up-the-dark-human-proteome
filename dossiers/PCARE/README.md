@@ -30,5 +30,5 @@ Each of two distinct reviewers records the revision, sources checked and finding
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [89a81f0fecdd](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/89a81f0fecddb327c8479a332f61bbacc44ba15f) | The primary microscopy study observed endogenous PCARE and WASF3 at expanding ciliary tips in developing human retinal organoids. [Organoid microscopy](https://pmc.ncbi.nlm.nih.gov/articles/PMC7211956/) |
 | | | | |

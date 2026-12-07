@@ -36,5 +36,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [4c8f9029160e](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/4c8f9029160e0f2e70d2e04830768b342eb01593) | The family study reports the deletion in W00-384 and the two variants in S1778. The verifier mapped all three reference sites between the long human sequence and the shorter prediction-chain sequence. [Pedigree study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3487128/) |
 | | | | |

@@ -30,5 +30,5 @@ Each of two distinct reviewers records the revision, sources and findings before
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [ff468251efb8](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/ff468251efb83651a93afed14bb084b65eea3942) | The primary acylation study recovered PRCD from mouse retina by hydroxylamine-dependent capture. The cell-based lipid-labeling assay supports Cys2-dependent acylation. [Figs. 1 and 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC5087724/) |
 | | | | |

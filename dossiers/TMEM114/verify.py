@@ -17,6 +17,7 @@ header, *lines = (root / "canonical.fa").read_text().splitlines()
 seq = "".join(lines)
 assert header.split()[0] == ">NP_001139808.1" and seq == identity["sequence"]["value"]
 assert len(seq) == 223 and (seq[34], seq[105]) == ("I", "F")
+assert (seq[54], seq[88]) == ("N", "N")
 model, = record("model")
 assert model["entryId"] == "AF-B3SHH9-F1" and model["sequence"] == seq
 assert (model["latestVersion"], model["uniprotStart"], model["uniprotEnd"], model["globalMetricValue"]) == (6, 1, 223, 82.12)

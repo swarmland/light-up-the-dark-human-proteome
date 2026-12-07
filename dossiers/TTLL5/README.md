@@ -24,5 +24,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [33511fb30e](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/33511fb30eb84ceca6ffb1f7f55bda57a244bbc5) | Replayed eleven requests, checked the complete archived human translation and reconstructed the deposited TTLL5–RPGR fusion from both versioned protein references. Verified the pedigree, resolved crystal regions and substrate assays against primary reports. |
 | | | | |

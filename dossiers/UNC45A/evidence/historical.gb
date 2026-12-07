@@ -1,0 +1,412 @@
+LOCUS       NM_018671               3651 bp    mRNA    linear   PRI 01-JUL-2018
+DEFINITION  Homo sapiens unc-45 myosin chaperone A (UNC45A), transcript variant
+            2, mRNA.
+ACCESSION   NM_018671
+VERSION     NM_018671.4
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (bases 1 to 3651)
+  AUTHORS   Lehtimaki JI, Fenix AM, Kotila TM, Balistreri G, Paavolainen L,
+            Varjosalo M, Burnette DT and Lappalainen P.
+  TITLE     UNC-45a promotes myosin folding and stress fiber assembly
+  JOURNAL   J. Cell Biol. 216 (12), 4053-4072 (2017)
+   PUBMED   29055011
+  REMARK    GeneRIF: UNC-45a promotes generation of contractile actomyosin
+            bundles through synchronized non-muscle myosin II folding and
+            filament-assembly activities.
+REFERENCE   2  (bases 1 to 3651)
+  AUTHORS   Iizuka Y, Mooneyham A, Sieben A, Chen K, Maile M, Hellweg R, Schutz
+            F, Teckle K, Starr T, Thayanithy V, Vogel RI, Lou E, Lee MK and
+            Bazzaro M.
+  TITLE     UNC-45A is required for neurite extension via controlling NMII
+            activation
+  JOURNAL   Mol. Biol. Cell 28 (10), 1337-1346 (2017)
+   PUBMED   28356421
+  REMARK    GeneRIF: Results provide novel insights into the molecular
+            mechanisms of neurite growth and define UNC-45A as a novel and
+            master regulator of NMII-mediated cellular processes in neurons.
+REFERENCE   3  (bases 1 to 3651)
+  AUTHORS   Iizuka Y, Cichocki F, Sieben A, Sforza F, Karim R, Coughlin K,
+            Isaksson Vogel R, Gavioli R, McCullar V, Lenvik T, Lee M, Miller J
+            and Bazzaro M.
+  TITLE     UNC-45A Is a Nonmuscle Myosin IIA Chaperone Required for NK Cell
+            Cytotoxicity via Control of Lytic Granule Secretion
+  JOURNAL   J. Immunol. 195 (10), 4760-4770 (2015)
+   PUBMED   26438524
+  REMARK    GeneRIF: UNC-45A is a crucial component in regulating human NK cell
+            cytoskeletal dynamics via promoting the formation of actomyosin
+            complexes.
+REFERENCE   4  (bases 1 to 3651)
+  AUTHORS   Ni W and Odunuga OO.
+  TITLE     UCS proteins: chaperones for myosin and co-chaperones for Hsp90
+  JOURNAL   Subcell. Biochem. 78, 133-152 (2015)
+   PUBMED   25487020
+  REMARK    Review article
+REFERENCE   5  (bases 1 to 3651)
+  AUTHORS   Guo Z, Neilson LJ, Zhong H, Murray PS, Zanivan S and Zaidel-Bar R.
+  TITLE     E-cadherin interactome complexity and robustness resolved by
+            quantitative proteomics
+  JOURNAL   Sci Signal 7 (354), rs7 (2014)
+   PUBMED   25468996
+REFERENCE   6  (bases 1 to 3651)
+  AUTHORS   Chadli A, Felts SJ and Toft DO.
+  TITLE     GCUNC45 is the first Hsp90 co-chaperone to show alpha/beta isoform
+            specificity
+  JOURNAL   J. Biol. Chem. 283 (15), 9509-9512 (2008)
+   PUBMED   18285346
+  REMARK    GeneRIF: GCUNC45 is required for the normal cellular distribution
+            of Hsp90beta, but not Hsp90alpha.
+REFERENCE   7  (bases 1 to 3651)
+  AUTHORS   Bazzaro M, Santillan A, Lin Z, Tang T, Lee MK, Bristow RE, Shih IeM
+            and Roden RB.
+  TITLE     Myosin II co-chaperone general cell UNC-45 overexpression is
+            associated with ovarian cancer, rapid proliferation, and motility
+  JOURNAL   Am. J. Pathol. 171 (5), 1640-1649 (2007)
+   PUBMED   17872978
+  REMARK    GeneRIF: elevated GC UNC-45 protein expression in ovarian carcinoma
+            proliferation and metastasis.
+REFERENCE   8  (bases 1 to 3651)
+  AUTHORS   Chadli A, Graham JD, Abel MG, Jackson TA, Gordon DF, Wood WM, Felts
+            SJ, Horwitz KB and Toft D.
+  TITLE     GCUNC-45 is a novel regulator for the progesterone receptor/hsp90
+            chaperoning pathway
+  JOURNAL   Mol. Cell. Biol. 26 (5), 1722-1730 (2006)
+   PUBMED   16478993
+  REMARK    GeneRIF: GCUNC-45 is a novel modulator of progesterone receptor
+            chaperoning by hsp90.
+REFERENCE   9  (bases 1 to 3651)
+  AUTHORS   Colland F, Jacq X, Trouplin V, Mougin C, Groizeleau C, Hamburger A,
+            Meil A, Wojcik J, Legrain P and Gauthier JM.
+  TITLE     Functional proteomics mapping of a human signaling pathway
+  JOURNAL   Genome Res. 14 (7), 1324-1332 (2004)
+   PUBMED   15231748
+REFERENCE   10 (bases 1 to 3651)
+  AUTHORS   Price MG, Landsverk ML, Barral JM and Epstein HF.
+  TITLE     Two mammalian UNC-45 isoforms are related to distinct cytoskeletal
+            and muscle-specific functions
+  JOURNAL   J. Cell. Sci. 115 (Pt 21), 4013-4023 (2002)
+   PUBMED   12356907
+COMMENT     VALIDATED REFSEQ: This record has undergone validation or
+            preliminary review. The reference sequence was derived from
+            AC068831.17.
+
+            [WARNING] On Sep 5, 2018 this sequence was replaced by NM_018671.5.
+
+            On Apr 22, 2016 this sequence version replaced NM_018671.3.
+
+            Summary: UNC45A plays a role in cell proliferation and myoblast
+            fusion, binds progesterone receptor (PGR; MIM 607311) and HSP90
+            (HSPCA; MIM 140571), and acts as a regulator of the progesterone
+            receptor chaperoning pathway (Price et al., 2002 [PubMed 12356907];
+            Chadli et al., 2006 [PubMed 16478993]).[supplied by OMIM, Mar
+            2008].
+
+            Transcript Variant: This variant (2) encodes the longer isoform
+            (2).
+
+            Sequence Note: The RefSeq transcript and protein were derived from
+            genomic sequence to make the sequence consistent with the reference
+            genome assembly. The genomic coordinates used for the transcript
+            record were based on alignments.
+
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+
+            ##Evidence-Data-START##
+            Transcript exon combination :: BC006214.1, SRR1660805.32205.1
+                                           [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA1965299, SAMEA1968189
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+PRIMARY     REFSEQ_SPAN         PRIMARY_IDENTIFIER PRIMARY_SPAN        COMP
+            1-490               AC068831.17        23725-24214
+            491-652             AC068831.17        24383-24544
+            653-689             AC068831.17        24785-24821
+            690-865             AC068831.17        25124-25299
+            866-958             AC068831.17        28570-28662
+            959-1126            AC068831.17        29145-29312
+            1127-1295           AC068831.17        31276-31444
+            1296-1466           AC068831.17        31751-31921
+            1467-1638           AC068831.17        33731-33902
+            1639-1939           AC068831.17        35453-35753
+            1940-2034           AC068831.17        36635-36729
+            2035-2176           AC068831.17        36981-37122
+            2177-2317           AC068831.17        37493-37633
+            2318-2445           AC068831.17        38155-38282
+            2446-2512           AC068831.17        38493-38559
+            2513-2626           AC068831.17        38993-39106
+            2627-2742           AC068831.17        39339-39454
+            2743-2860           AC068831.17        41768-41885
+            2861-3016           AC068831.17        41994-42149
+            3017-3651           AC068831.17        42298-42932
+FEATURES             Location/Qualifiers
+     source          1..3651
+                     /organism="Homo sapiens"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:9606"
+                     /chromosome="15"
+                     /map="15q26.1"
+     gene            1..3651
+                     /gene="UNC45A"
+                     /gene_synonym="GC-UNC45; GCUNC-45; GCUNC45; IRO039700;
+                     SMAP-1; SMAP1; UNC-45A"
+                     /note="unc-45 myosin chaperone A"
+                     /db_xref="GeneID:55898"
+                     /db_xref="HGNC:HGNC:30594"
+                     /db_xref="MIM:611219"
+     exon            1..490
+                     /gene="UNC45A"
+                     /gene_synonym="GC-UNC45; GCUNC-45; GCUNC45; IRO039700;
+                     SMAP-1; SMAP1; UNC-45A"
+                     /inference="alignment:Splign:2.1.0"
+     misc_feature    326..328
+                     /gene="UNC45A"
+                     /gene_synonym="GC-UNC45; GCUNC-45; GCUNC45; IRO039700;
+                     SMAP-1; SMAP1; UNC-45A"
+                     /note="upstream in-frame stop codon"
+     CDS             440..3274
+                     /gene="UNC45A"
+                     /gene_synonym="GC-UNC45; GCUNC-45; GCUNC45; IRO039700;
+                     SMAP-1; SMAP1; UNC-45A"
+                     /note="isoform 2 is encoded by transcript variant 2;
+                     general cell UNC45; protein unc-45 homolog A; smooth
+                     muscle cell associated protein-1"
+                     /codon_start=1
+                     /product="protein unc-45 homolog A isoform 2"
+                     /protein_id="NP_061141.2"
+                     /db_xref="CCDS:CCDS10367.1"
+                     /db_xref="GeneID:55898"
+                     /db_xref="HGNC:HGNC:30594"
+                     /db_xref="MIM:611219"
+                     /translation="MTVSGPGTPEPRPATPGASSVEQLRKEGNELFKCGDYGGALAAY
+                     TQALGLDATPQDQAVLHRNRAACHLKLEDYDKAETEASKAIEKDGGDVKALYRRSQAL
+                     EKLGRLDQAVLDLQRCVSLEPKNKVFQEALRNIGGQIQEKVRYMSSTDAKVEQMFQIL
+                     LDPEEKGTEKKQKASQNLVVLAREDAGAEKIFRSNGVQLLQRLLDMGETDLMLAALRT
+                     LVGICSEHQSRTVATLSILGTRRVVSILGVESQAVSLAACHLLQVMFDALKEGVKKGF
+                     RGKEGAIIVDPARELKVLISNLLDLLTEVGVSGQGRDNALTLLIKAVPRKSLKDPNNS
+                     LTLWVIDQGLKKILEVGGSLQDPPGELAVTANSRMSASILLSKLFDDLKCDAERENFH
+                     RLCENYIKSWFEGQGLAGKLRAIQTVSCLLQGPCDAGNRALELSGVMESVIALCASEQ
+                     EEEQLVAVEALIHAAGKAKRASFITANGVSLLKDLYKCSEKDSIRIRALVGLCKLGSA
+                     GGTDFSMKQFAEGSTLKLAKQCRKWLCNDQIDAGTRRWAVEGLAYLTFDADVKEEFVE
+                     DAAALKALFQLSRLEERSVLFAVASALVNCTNSYDYEEPDPKMVELAKYAKQHVPEQH
+                     PKDKPSFVRARVKKLLAAGVVSAMVCMVKTESPVLTSSCRELLSRVFLALVEEVEDRG
+                     TVVAQGGGRALIPLALEGTDVGQTKAAQALAKLTITSNPEMTFPGERIYEVVRPLVSL
+                     LHLNCSGLQNFEALMALTNLAGISERLRQKILKEKAVPMIEGYMFEEHEMIRRAATEC
+                     MCNLAMSKEVQDLFEAQGNDRLKLLVLYSGEDDELLQRAAAGGLAMLTSMRPTLCSRI
+                     PQVTTHWLEILQALLLSSNQELQHRGAVVVLNMVEASREIASTLMESEMMEILSVLAK
+                     GDHSPVTRAAAACLDKAVEYGLIQPNQDGE"
+     misc_feature    482..484
+                     /gene="UNC45A"
+                     /gene_synonym="GC-UNC45; GCUNC-45; GCUNC45; IRO039700;
+                     SMAP-1; SMAP1; UNC-45A"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="Phosphothreonine. {ECO:0000244|PubMed:18691976,
+                     ECO:0000244|PubMed:20068231}; propagated from
+                     UniProtKB/Swiss-Prot (Q9H3U1.1); phosphorylation site"
+     misc_feature    500..601
+                     /gene="UNC45A"
+                     /gene_synonym="GC-UNC45; GCUNC-45; GCUNC45; IRO039700;
+                     SMAP-1; SMAP1; UNC-45A"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9H3U1.1);
+                     Region: TPR 1"
+     misc_feature    611..712
+                     /gene="UNC45A"
+                     /gene_synonym="GC-UNC45; GCUNC-45; GCUNC45; IRO039700;
+                     SMAP-1; SMAP1; UNC-45A"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9H3U1.1);
+                     Region: TPR 2"
+     misc_feature    647..649
+                     /gene="UNC45A"
+                     /gene_synonym="GC-UNC45; GCUNC-45; GCUNC45; IRO039700;
+                     SMAP-1; SMAP1; UNC-45A"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="N6-acetyllysine. {ECO:0000244|PubMed:19608861};
+                     propagated from UniProtKB/Swiss-Prot (Q9H3U1.1);
+                     acetylation site"
+     misc_feature    713..814
+                     /gene="UNC45A"
+                     /gene_synonym="GC-UNC45; GCUNC-45; GCUNC45; IRO039700;
+                     SMAP-1; SMAP1; UNC-45A"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9H3U1.1);
+                     Region: TPR 3"
+     misc_feature    1886..1888
+                     /gene="UNC45A"
+                     /gene_synonym="GC-UNC45; GCUNC-45; GCUNC45; IRO039700;
+                     SMAP-1; SMAP1; UNC-45A"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="N6-acetyllysine. {ECO:0000244|PubMed:19608861};
+                     propagated from UniProtKB/Swiss-Prot (Q9H3U1.1);
+                     acetylation site"
+     exon            491..652
+                     /gene="UNC45A"
+                     /gene_synonym="GC-UNC45; GCUNC-45; GCUNC45; IRO039700;
+                     SMAP-1; SMAP1; UNC-45A"
+                     /inference="alignment:Splign:2.1.0"
+     exon            653..689
+                     /gene="UNC45A"
+                     /gene_synonym="GC-UNC45; GCUNC-45; GCUNC45; IRO039700;
+                     SMAP-1; SMAP1; UNC-45A"
+                     /inference="alignment:Splign:2.1.0"
+     exon            690..865
+                     /gene="UNC45A"
+                     /gene_synonym="GC-UNC45; GCUNC-45; GCUNC45; IRO039700;
+                     SMAP-1; SMAP1; UNC-45A"
+                     /inference="alignment:Splign:2.1.0"
+     exon            866..958
+                     /gene="UNC45A"
+                     /gene_synonym="GC-UNC45; GCUNC-45; GCUNC45; IRO039700;
+                     SMAP-1; SMAP1; UNC-45A"
+                     /inference="alignment:Splign:2.1.0"
+     exon            959..1126
+                     /gene="UNC45A"
+                     /gene_synonym="GC-UNC45; GCUNC-45; GCUNC45; IRO039700;
+                     SMAP-1; SMAP1; UNC-45A"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1127..1295
+                     /gene="UNC45A"
+                     /gene_synonym="GC-UNC45; GCUNC-45; GCUNC45; IRO039700;
+                     SMAP-1; SMAP1; UNC-45A"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1296..1466
+                     /gene="UNC45A"
+                     /gene_synonym="GC-UNC45; GCUNC-45; GCUNC45; IRO039700;
+                     SMAP-1; SMAP1; UNC-45A"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1467..1638
+                     /gene="UNC45A"
+                     /gene_synonym="GC-UNC45; GCUNC-45; GCUNC45; IRO039700;
+                     SMAP-1; SMAP1; UNC-45A"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1639..1939
+                     /gene="UNC45A"
+                     /gene_synonym="GC-UNC45; GCUNC-45; GCUNC45; IRO039700;
+                     SMAP-1; SMAP1; UNC-45A"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1940..2034
+                     /gene="UNC45A"
+                     /gene_synonym="GC-UNC45; GCUNC-45; GCUNC45; IRO039700;
+                     SMAP-1; SMAP1; UNC-45A"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2035..2176
+                     /gene="UNC45A"
+                     /gene_synonym="GC-UNC45; GCUNC-45; GCUNC45; IRO039700;
+                     SMAP-1; SMAP1; UNC-45A"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2177..2317
+                     /gene="UNC45A"
+                     /gene_synonym="GC-UNC45; GCUNC-45; GCUNC45; IRO039700;
+                     SMAP-1; SMAP1; UNC-45A"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2318..2445
+                     /gene="UNC45A"
+                     /gene_synonym="GC-UNC45; GCUNC-45; GCUNC45; IRO039700;
+                     SMAP-1; SMAP1; UNC-45A"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2446..2512
+                     /gene="UNC45A"
+                     /gene_synonym="GC-UNC45; GCUNC-45; GCUNC45; IRO039700;
+                     SMAP-1; SMAP1; UNC-45A"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2513..2626
+                     /gene="UNC45A"
+                     /gene_synonym="GC-UNC45; GCUNC-45; GCUNC45; IRO039700;
+                     SMAP-1; SMAP1; UNC-45A"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2627..2742
+                     /gene="UNC45A"
+                     /gene_synonym="GC-UNC45; GCUNC-45; GCUNC45; IRO039700;
+                     SMAP-1; SMAP1; UNC-45A"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2743..2860
+                     /gene="UNC45A"
+                     /gene_synonym="GC-UNC45; GCUNC-45; GCUNC45; IRO039700;
+                     SMAP-1; SMAP1; UNC-45A"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2861..3016
+                     /gene="UNC45A"
+                     /gene_synonym="GC-UNC45; GCUNC-45; GCUNC45; IRO039700;
+                     SMAP-1; SMAP1; UNC-45A"
+                     /inference="alignment:Splign:2.1.0"
+     exon            3017..3651
+                     /gene="UNC45A"
+                     /gene_synonym="GC-UNC45; GCUNC-45; GCUNC45; IRO039700;
+                     SMAP-1; SMAP1; UNC-45A"
+                     /inference="alignment:Splign:2.1.0"
+ORIGIN
+        1 agcgcagcag cgagagcgcg gtcggggccg ggatccagat actttttctc tcccgcaggg
+       61 gcccaggccc gctcctagtg ctgggcctct acaacctact ggttgtgacc ctgatgaccg
+      121 tagacctcgt gcacttctgc tgcggtcggg gccggagtct gggctggagc caccgcaggc
+      181 ctccctctgg gtcctccgcc gcgagctccc tgcaggtctc tgcggggaca gcttaggtgc
+      241 gcccggagct tgcctgcacc tgcgatccag agccaagcgc cccgcccctg cccgggcgcg
+      301 ctccctcctt agccctgccc ctctctgacc ccacctccga cgcaagagtg gggcggggca
+      361 gctgccggtg gcgtcccgaa cccagactcg ccccgcccca gagactgcgc ctgcgcgggc
+      421 acgagacaac ctctccgcga tgactgtgag tggtccaggg acccccgagc cccggccggc
+      481 cacccccggg gccagctcag tggagcagct gcggaaggag ggcaatgagc tgttcaaatg
+      541 tggagactac gggggcgccc tggcggccta cactcaggcc ctgggtctgg acgcgacgcc
+      601 ccaggaccag gccgttctgc accggaaccg ggccgcctgc cacctcaagc tggaagatta
+      661 cgacaaagca gaaacagagg catccaaagc cattgaaaag gatggtgggg atgtcaaagc
+      721 actctaccgg cggagccaag ccctagagaa gctgggccgc ctggaccagg ctgtccttga
+      781 cctgcagaga tgtgtgagct tggagcccaa gaacaaagtt ttccaggagg ccttgcggaa
+      841 catcgggggc cagattcagg agaaggtgcg atacatgtcc tcgacggatg ccaaagtgga
+      901 acagatgttt cagatactgt tggacccaga agagaagggc actgagaaaa agcaaaaggc
+      961 ttctcagaac ctggtggtgc tggccaggga ggatgctgga gcggagaaga tcttccggag
+     1021 taatggggtt cagctcttgc aacgtttact ggacatggga gagactgacc tcatgctggc
+     1081 ggctctgcgt acgctggttg gcatttgctc tgagcatcag tcacggacag tggcaaccct
+     1141 gagcatactg ggaactcggc gagtagtctc catcctgggc gtggaaagcc aggctgtgtc
+     1201 cctggctgcc tgccacctgc tgcaggttat gtttgatgcc ctcaaggaag gtgtcaaaaa
+     1261 aggcttccga ggcaaagaag gtgccatcat tgtggatcct gcccgggagc tgaaggtcct
+     1321 catcagtaac ctcttagatc tgctgacaga ggtgggggtc tctggccaag gccgagacaa
+     1381 tgccctgacc ctcctgatta aagcggtgcc ccggaagtct ctcaaggacc ccaacaacag
+     1441 cctcaccctc tgggtcatcg accaaggtct gaaaaagatt ttggaagtgg ggggctctct
+     1501 acaggaccct cctggggagc tcgcagtgac cgcaaacagc cgcatgagcg cctctattct
+     1561 cctcagcaag ctctttgatg acctcaagtg tgatgcggag agggagaatt tccacagact
+     1621 ttgtgaaaac tacatcaaga gctggtttga gggccaaggg ctggccggga agctacgggc
+     1681 catccagacg gtgtcctgcc tcctgcaggg cccatgtgac gctggcaacc gggccttgga
+     1741 gctgagcggt gtcatggaga gtgtgattgc tctgtgtgcc tctgagcagg aggaggagca
+     1801 gctggtggcc gtggaggctc tgatccatgc agccggcaag gctaagcggg cctcattcat
+     1861 cactgccaat ggtgtctcgc tgctgaagga cctatataag tgcagcgaga aggacagcat
+     1921 ccgcatccgg gcgctagtgg gactctgtaa gctcggttcg gctggaggga ctgacttcag
+     1981 catgaagcag tttgctgaag gctccactct caaactggct aagcagtgtc gaaagtggct
+     2041 gtgcaatgac cagatcgacg caggcactcg gcgctgggca gtggagggcc tggcttacct
+     2101 gacctttgat gccgacgtga aggaagagtt tgtggaggat gcggctgctc tgaaagctct
+     2161 gttccagctc agcaggttgg aggagaggtc agtgctcttt gcggtggcct cagcgctggt
+     2221 gaactgcacc aacagctatg actacgagga gcccgacccc aagatggtgg agctggccaa
+     2281 gtatgccaag cagcatgtgc ccgagcagca ccccaaggac aagccaagct tcgtgcgggc
+     2341 tcgggtgaag aagctgctgg cagcgggtgt ggtgtcggcc atggtgtgca tggtgaagac
+     2401 ggagagccct gtgctgacca gttcctgcag agagctgctc tccagggtct tcttggcttt
+     2461 agtggaagag gtagaggacc gaggcactgt ggttgcccag ggaggcggca gggcgctgat
+     2521 cccgctggcc ctggaaggca cggacgtggg gcagacaaag gcagcccagg cccttgccaa
+     2581 gctcaccatc acctccaacc cggagatgac cttccctggc gagcggatct atgaggtggt
+     2641 ccggcccctc gtctccctgt tgcacctcaa ctgctcaggc ctgcagaact tcgaggcgct
+     2701 catggcccta acaaacctgg ctgggatcag cgagaggctc cggcagaaga tcctgaagga
+     2761 gaaggctgtg cccatgatag aaggctacat gtttgaggag catgagatga tccgccgggc
+     2821 agccacggag tgcatgtgta acttggccat gagcaaggag gtgcaggacc tcttcgaagc
+     2881 ccagggcaat gaccgactga agctgctggt gctgtacagt ggagaggatg atgagctgct
+     2941 acagcgggca gctgccgggg gcttggccat gcttacctcc atgcggccca cgctctgcag
+     3001 ccgcattccc caagtgacca cacactggct ggagatcctg caggccctgc ttctgagctc
+     3061 caaccaggag ctgcagcacc ggggtgctgt ggtggtgctg aacatggtgg aggcctcgag
+     3121 ggagattgcc agcaccctga tggagagtga gatgatggag atcttgtcag tgctagctaa
+     3181 gggtgaccac agccctgtca caagggctgc tgcagcctgc ctggacaaag cagtggaata
+     3241 tgggcttatc caacccaacc aagatggaga gtgagggggt tgtccctggg cccaaggctc
+     3301 atgcacacgc tacctattgt ggcacggaga gtaaggacgg aagcagcttt ggctggtggt
+     3361 ggctggcatg cccaatactc ttgcccatcc tcgcttgctg ccctaggatg tcctctgttc
+     3421 tgagtcagcg gccacgttca gtcacacagc cctgcttggc cagcactgcc tgcagcctca
+     3481 ctcagagggg ccctttttct gtactactgt agtcagctgg gaatggggaa ggtgcatccc
+     3541 aacacagcct gtggatcctg gggcatctgg aagggcgcac acatcagcag cctcaccagc
+     3601 tgtgagcctg ctatcaggcc tgcccctcca ataaaagtgt gtagaactcc a
+//

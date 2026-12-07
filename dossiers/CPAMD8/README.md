@@ -25,5 +25,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [955674d692](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/955674d6927484ffd3c9f0f65cf574ad7b535318) | Replayed eight sources and compared the archived 1,932-residue clinical translation and TCC codon with the current 1,885-residue chain. Checked the embryonic RNA, adult ocular immunodetection and F0 zebrafish findings in the original figures. |
 | | | | |

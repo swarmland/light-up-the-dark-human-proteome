@@ -25,4 +25,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [d7de91fc05](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/d7de91fc0537f5b9b57329812d7e9ce2a810f974) | Replayed fifteen source requests. Verified the complete 502- and 563-residue isoforms, the 61-residue insertion, the clinical TGG-to-TGA codon in both coordinate systems, and both 6TP5 chains plus calcium, Fe(II) and cosubstrate analog. Reviewed the original calorimetry, hydroxylation and variant solubility endpoints. |

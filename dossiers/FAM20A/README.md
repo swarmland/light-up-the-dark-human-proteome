@@ -24,5 +24,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [c28756d1bb](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/c28756d1bbe0f5ef328a3cdce37ccc37aedf27d2) | Replayed eleven exact source requests, verified the 541-residue human reference and reconstructed both deposited crystal chains with the N332K substitution. Checked the original alleles and the ATP-binding and FAM20C activity readouts. |
 | | | | |

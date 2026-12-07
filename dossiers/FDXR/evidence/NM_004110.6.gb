@@ -1,0 +1,271 @@
+LOCUS       NM_004110               1864 bp    mRNA    linear   PRI 27-MAR-2025
+DEFINITION  Homo sapiens ferredoxin reductase (FDXR), transcript variant 2,
+            mRNA; nuclear gene for mitochondrial product.
+ACCESSION   NM_004110
+VERSION     NM_004110.6
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (bases 1 to 1864)
+  AUTHORS   Pignatti,E., Slone,J., Gomez Cano,M.A., Campbell,T.M., Vu,J.,
+            Sauter,K.S., Pandey,A.V., Martinez-Azorin,F., Alonso-Riano,M.,
+            Neilson,D.E., Longo,N., du Toit,T., Voegel,C.D., Huang,T. and
+            Fluck,C.E.
+  TITLE     FDXR variants cause adrenal insufficiency and atypical sexual
+            development
+  JOURNAL   JCI Insight 9 (14), e179071 (2024)
+   PUBMED   38885337
+  REMARK    GeneRIF: FDXR variants cause adrenal insufficiency and atypical
+            sexual development.
+REFERENCE   2  (bases 1 to 1864)
+  AUTHORS   Nicoll,C.R., Alvigini,L., Gottinger,A., Cecchini,D., Mannucci,B.,
+            Corana,F., Mascotti,M.L. and Mattevi,A.
+  TITLE     In vitro construction of the COQ metabolon unveils the molecular
+            determinants of coenzyme Q biosynthesis
+  JOURNAL   Nat Catal 7 (2), 148-160 (2024)
+   PUBMED   38425362
+REFERENCE   3  (bases 1 to 1864)
+  AUTHORS   Wei,X., Li,H., Zhu,T., Yao,F. and Sui,R.
+  TITLE     FDXR-associated disease in a Chinese cohort: Unraveling expanded
+            ocular phenotypes and genetic spectrum
+  JOURNAL   Exp Eye Res 234, 109600 (2023)
+   PUBMED   37481223
+  REMARK    GeneRIF: FDXR-associated disease in a Chinese cohort: Unraveling
+            expanded ocular phenotypes and genetic spectrum.
+REFERENCE   4  (bases 1 to 1864)
+  AUTHORS   Yi,S., Zheng,Y., Yi,Z., Wang,Y., Jiang,Y., Ouyang,J., Li,S.,
+            Xiao,X., Sun,W., Wang,P. and Zhang,Q.
+  TITLE     FDXR-Associated Oculopathy: Congenital Amaurosis and Early-Onset
+            Severe Retinal Dystrophy as Common Presenting Features in a Chinese
+            Population
+  JOURNAL   Genes (Basel) 14 (4), 952 (2023)
+   PUBMED   37107710
+  REMARK    GeneRIF: FDXR-Associated Oculopathy: Congenital Amaurosis and
+            Early-Onset Severe Retinal Dystrophy as Common Presenting Features
+            in a Chinese Population.
+REFERENCE   5  (bases 1 to 1864)
+  AUTHORS   Coghlan,V.M. and Vickery,L.E.
+  TITLE     Site-specific mutations in human ferredoxin that affect binding to
+            ferredoxin reductase and cytochrome P450scc
+  JOURNAL   J Biol Chem 266 (28), 18606-18612 (1991)
+   PUBMED   1917982
+REFERENCE   6  (bases 1 to 1864)
+  AUTHORS   Sparkes,R.S., Klisak,I. and Miller,W.L.
+  TITLE     Regional mapping of genes encoding human steroidogenic enzymes:
+            P450scc to 15q23-q24, adrenodoxin to 11q22; adrenodoxin reductase
+            to 17q24-q25; and P450c17 to 10q24-q25
+  JOURNAL   DNA Cell Biol 10 (5), 359-365 (1991)
+   PUBMED   1863359
+REFERENCE   7  (bases 1 to 1864)
+  AUTHORS   Lin,D., Shi,Y.F. and Miller,W.L.
+  TITLE     Cloning and sequence of the human adrenodoxin reductase gene
+  JOURNAL   Proc Natl Acad Sci U S A 87 (21), 8516-8520 (1990)
+   PUBMED   2236061
+REFERENCE   8  (bases 1 to 1864)
+  AUTHORS   Sasano,H., Sasano,N., Okamoto,M. and Nonaka,Y.
+  TITLE     Immunohistochemical demonstration of adrenodoxin reductase in
+            bovine and human adrenals
+  JOURNAL   Pathol Res Pract 184 (5), 473-479 (1989)
+   PUBMED   2748461
+REFERENCE   9  (bases 1 to 1864)
+  AUTHORS   Solish,S.B., Picado-Leonard,J., Morel,Y., Kuhn,R.W., Mohandas,T.K.,
+            Hanukoglu,I. and Miller,W.L.
+  TITLE     Human adrenodoxin reductase: two mRNAs encoded by a single gene on
+            chromosome 17cen----q25 are expressed in steroidogenic tissues
+  JOURNAL   Proc Natl Acad Sci U S A 85 (19), 7104-7108 (1988)
+   PUBMED   2845396
+REFERENCE   10 (bases 1 to 1864)
+  AUTHORS   Mittal,S., Zhu,Y.Z. and Vickery,L.E.
+  TITLE     Molecular cloning and sequence analysis of human placental
+            ferredoxin
+  JOURNAL   Arch Biochem Biophys 264 (2), 383-391 (1988)
+   PUBMED   2969697
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from DA267443.1, J03826.1 and
+            AW590330.1.
+
+            On May 31, 2019 this sequence version replaced NM_004110.5.
+
+            Summary: This gene encodes a mitochondrial flavoprotein that
+            initiates electron transport for cytochromes P450 receiving
+            electrons from NADPH. Multiple alternatively spliced transcript
+            variants have been found for this gene. [provided by RefSeq, Apr
+            2012].
+
+            Transcript Variant: This variant (2) has an in-frame additional
+            segment in the coding region, compared to variant 1. The resulting
+            isoform (2) is longer than isoform 1.
+
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+
+            ##Evidence-Data-START##
+            Transcript exon combination :: J03826.1, SRR14038193.2007704.1
+                                           [ECO:0000332]
+            RNAseq introns              :: mixed sample support SAMEA1965299,
+                                           SAMEA1966682 [ECO:0006172]
+            ##Evidence-Data-END##
+
+            ##RefSeq-Attributes-START##
+            gene product(s) localized to mito. :: reported by MitoCarta
+            ##RefSeq-Attributes-END##
+            COMPLETENESS: complete on the 3' end.
+PRIMARY     REFSEQ_SPAN         PRIMARY_IDENTIFIER PRIMARY_SPAN        COMP
+            1-33                DA267443.1         38-70
+            34-1856             J03826.1           4-1826
+            1857-1864           AW590330.1         12-19               c
+FEATURES             Location/Qualifiers
+     source          1..1864
+                     /organism="Homo sapiens"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:9606"
+                     /chromosome="17"
+                     /map="17q25.1"
+     gene            1..1864
+                     /gene="FDXR"
+                     /gene_synonym="ADR; ADXR; ANOA; MMDS9B"
+                     /note="ferredoxin reductase"
+                     /db_xref="GeneID:2232"
+                     /db_xref="HGNC:HGNC:3642"
+                     /db_xref="MIM:103270"
+     exon            1..129
+                     /gene="FDXR"
+                     /gene_synonym="ADR; ADXR; ANOA; MMDS9B"
+                     /inference="alignment:Splign:2.1.0"
+     CDS             51..1544
+                     /gene="FDXR"
+                     /gene_synonym="ADR; ADXR; ANOA; MMDS9B"
+                     /EC_number="1.18.1.6"
+                     /note="isoform 2 precursor is encoded by transcript
+                     variant 2; adrenodoxin reductase; NADPH:adrenodoxin
+                     oxidoreductase, mitochondrial; AR; ferredoxin--NADP(+)
+                     reductase; adrenodoxin-NADP(+) reductase; epididymis
+                     secretory sperm binding protein"
+                     /codon_start=1
+                     /product="NADPH:adrenodoxin oxidoreductase, mitochondrial
+                     isoform 2 precursor"
+                     /protein_id="NP_004101.3"
+                     /db_xref="CCDS:CCDS11707.1"
+                     /db_xref="GeneID:2232"
+                     /db_xref="HGNC:HGNC:3642"
+                     /db_xref="MIM:103270"
+                     /translation="MASRCWRWWGWSAWPRTRLPPAGSTPSFCHHFSTQEKTPQICVV
+                     GSGPAGFYTAQHLLKHPQAHVDIYEKQPVPFGLVRFGVAPDHPEVKNVINTFTQTAHS
+                     GRCAFWGNVEVGRDVTVPELQEAYHAVVLSYGAEDHRALEIPGEELPGVCSARAFVGW
+                     YNGLPENQELEPDLSCDTAVILGQGNVALDVARILLTPPEHLEALLLCQRTDITKAAL
+                     GVLRQSRVKTVWLVGRRGPLQVAFTIKELREMIQLPGARPILDPVDFLGLQDKIKEVP
+                     RPRKRLTELLLRTATEKPGPAEAARQASASRAWGLRFFRSPQQVLPSPDGRRAAGVRL
+                     AVTRLEGVDEATRAVPTGDMEDLPCGLVLSSIGYKSRPVDPSVPFDSKLGVIPNVEGR
+                     VMDVPGLYCSGWVKRGPTGVIATTMTDSFLTGQMLLQDLKAGLLPSGPRPGYAAIQAL
+                     LSSRGVRPVSFSDWEKLDAEEVARGQGTGKPREKLVDPQEMLRLLGH"
+     transit_peptide 51..146
+                     /gene="FDXR"
+                     /gene_synonym="ADR; ADXR; ANOA; MMDS9B"
+     mat_peptide     147..1541
+                     /gene="FDXR"
+                     /gene_synonym="ADR; ADXR; ANOA; MMDS9B"
+                     /product="NADPH:adrenodoxin oxidoreductase, mitochondrial
+                     isoform 2"
+     misc_feature    996..998
+                     /gene="FDXR"
+                     /gene_synonym="ADR; ADXR; ANOA; MMDS9B"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:23186163; propagated from
+                     UniProtKB/Swiss-Prot (P22570.3); phosphorylation site"
+     misc_feature    1017..1019
+                     /gene="FDXR"
+                     /gene_synonym="ADR; ADXR; ANOA; MMDS9B"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:23186163; propagated from
+                     UniProtKB/Swiss-Prot (P22570.3); phosphorylation site"
+     exon            130..227
+                     /gene="FDXR"
+                     /gene_synonym="ADR; ADXR; ANOA; MMDS9B"
+                     /inference="alignment:Splign:2.1.0"
+     exon            228..320
+                     /gene="FDXR"
+                     /gene_synonym="ADR; ADXR; ANOA; MMDS9B"
+                     /inference="alignment:Splign:2.1.0"
+     exon            321..443
+                     /gene="FDXR"
+                     /gene_synonym="ADR; ADXR; ANOA; MMDS9B"
+                     /inference="alignment:Splign:2.1.0"
+     exon            444..557
+                     /gene="FDXR"
+                     /gene_synonym="ADR; ADXR; ANOA; MMDS9B"
+                     /inference="alignment:Splign:2.1.0"
+     exon            558..659
+                     /gene="FDXR"
+                     /gene_synonym="ADR; ADXR; ANOA; MMDS9B"
+                     /inference="alignment:Splign:2.1.0"
+     exon            660..785
+                     /gene="FDXR"
+                     /gene_synonym="ADR; ADXR; ANOA; MMDS9B"
+                     /inference="alignment:Splign:2.1.0"
+     exon            786..870
+                     /gene="FDXR"
+                     /gene_synonym="ADR; ADXR; ANOA; MMDS9B"
+                     /inference="alignment:Splign:2.1.0"
+     exon            871..1070
+                     /gene="FDXR"
+                     /gene_synonym="ADR; ADXR; ANOA; MMDS9B"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1071..1242
+                     /gene="FDXR"
+                     /gene_synonym="ADR; ADXR; ANOA; MMDS9B"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1243..1413
+                     /gene="FDXR"
+                     /gene_synonym="ADR; ADXR; ANOA; MMDS9B"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1414..1864
+                     /gene="FDXR"
+                     /gene_synonym="ADR; ADXR; ANOA; MMDS9B"
+                     /inference="alignment:Splign:2.1.0"
+     regulatory      1843..1848
+                     /regulatory_class="polyA_signal_sequence"
+                     /gene="FDXR"
+                     /gene_synonym="ADR; ADXR; ANOA; MMDS9B"
+                     /note="hexamer: AATAAA"
+     polyA_site      1864
+                     /gene="FDXR"
+                     /gene_synonym="ADR; ADXR; ANOA; MMDS9B"
+                     /note="major polyA site"
+ORIGIN
+        1 gcggagcagt agctaggaac agatccactt gcaggttgct gctcccagcc atggcttcgc
+       61 gctgctggcg ctggtggggc tggtcggcgt ggcctcggac ccggctgcct cccgccggga
+      121 gcaccccgag cttctgccac catttctcca cacaggagaa gaccccccag atctgtgtgg
+      181 tgggcagtgg cccagctggc ttctacacgg cccaacacct gctaaagcac ccccaggccc
+      241 acgtggacat ctacgagaaa cagcctgtgc cctttggcct ggtgcgcttt ggtgtggcgc
+      301 ctgatcaccc cgaggtgaag aatgtcatca acacatttac ccagacggcc cattctggcc
+      361 gctgtgcctt ctggggcaac gtggaggtgg gcagggacgt gacggtgccg gagctgcagg
+      421 aggcctacca cgctgtggtg ctgagctacg gggcagagga ccatcgggcc ctggaaattc
+      481 ctggtgagga gctgccaggt gtgtgctccg cccgggcctt cgtgggctgg tacaacgggc
+      541 ttcctgagaa ccaggagctg gagccagacc tgagctgtga cacagccgtg attctggggc
+      601 aggggaacgt ggctctggac gtggcccgca tcctactgac cccacctgag cacctggagg
+      661 ccctcctttt gtgccagaga acggacatca cgaaggcagc cctgggtgta ctgaggcaga
+      721 gtcgagtgaa gacagtgtgg ctagtgggcc ggcgtggacc cctgcaagtg gccttcacca
+      781 ttaaggagct tcgggagatg attcagttac cgggagcccg gcccattttg gatcctgtgg
+      841 atttcttggg tctccaggac aagatcaagg aggtcccccg cccgaggaag cggctgacgg
+      901 aactgctgct tcgaacggcc acagagaagc cagggccggc ggaagctgcc cgccaggcat
+      961 cggcctcccg tgcctggggc ctccgctttt tccgaagccc ccagcaggtg ctgccctcac
+     1021 cagatgggcg gcgggcagca ggtgtccgcc tagcagtcac tagactggag ggtgtcgatg
+     1081 aggccacccg tgcagtgccc acgggagaca tggaagacct cccttgtggg ctggtgctca
+     1141 gcagcattgg gtataagagc cgccctgtcg acccaagcgt gccctttgac tccaagcttg
+     1201 gggtcatccc caatgtggag ggccgggtta tggatgtgcc aggcctctac tgcagcggct
+     1261 gggtgaagag aggacctaca ggtgtcatag ccacaaccat gactgacagc ttcctcaccg
+     1321 gccagatgct gctgcaggac ctgaaggctg ggttgctccc ctctggcccc aggcctggct
+     1381 acgcagccat ccaggccctg ctcagcagcc gaggggtccg gccagtctct ttctcagact
+     1441 gggagaagct ggatgccgag gaggtggccc ggggccaggg cacggggaag cccagggaga
+     1501 agctggtgga tcctcaggag atgctgcgcc tcctgggcca ctgagcccag ccccagcccc
+     1561 ggcccccagc agggaaggga tgagtgttgg gaggggaagg gctgggtccg tctgagtggg
+     1621 actttgcacc tctgctgatc ccggccggcc ctggcttgga ggcttggctg ctcttccagc
+     1681 gtctctcctc cctcctgggg aaggtcgccc ttgcgcgcaa ggttttagct ttcagcaact
+     1741 gaggtaacct tagggacagg tggaggtgtg ggccgatcta accccttacc catctctcta
+     1801 ctgctggact gtggagggtc accaggttgg gaacatgctg gaaataaaac agctgcaacc
+     1861 aaga
+//

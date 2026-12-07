@@ -23,4 +23,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [3b1d2f310a](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/3b1d2f310af19224f39e21ee1c95f8fac6fb856b) | Replayed nine sources and confirmed all 582 residues, two truncating alleles on archived and current references, and the original founder-allele sample cilium length and IFT staining. |

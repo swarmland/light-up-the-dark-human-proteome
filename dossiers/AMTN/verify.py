@@ -24,6 +24,7 @@ assert len(sequence) == 209 and sequence == "".join(chain)
 model = next(m for m in record("model") if m["entryId"] == "AF-Q6UX39-F1")
 assert (model["entryId"], model["latestVersion"]) == ("AF-Q6UX39-F1", 6)
 assert (model["uniprotStart"], model["uniprotEnd"]) == (1, 209)
+assert model["sequence"] == sequence
 assert model["globalMetricValue"] == 48.41
 
 matches = {

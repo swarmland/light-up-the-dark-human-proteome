@@ -25,5 +25,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [aa170b0d17](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/aa170b0d1784d6a9ff2ed5ebe5f61cbc8567f6cf) | Replayed all eight requests, aligned both human RefSeq chains and matched each to its AlphaFold entry. Checked the patient blot, the tagged localization preparations and the single- and double-knockout recovery comparisons against the primary papers. |
 | | | | |

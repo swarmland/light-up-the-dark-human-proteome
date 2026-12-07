@@ -25,5 +25,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [6acbefe7aad0](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/6acbefe7aad0360b595d68880e0594f28f18040e) | The human exon 3–6 deletion predicts a loss of 92 of 209 residues. Calibrated micro-CT measured reduced enamel mineral density in primary teeth from the affected family member. [Human study](https://doi.org/10.1093/hmg/ddw203) |
 | | | | |

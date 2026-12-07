@@ -25,5 +25,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [4960efbc8800](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/4960efbc8800e223c346b6935ea159d366e341b0) | The human study reports 46 Finnish homozygotes with the founder missense allele. Mouse stroma measurements in Figs. 6–7 support the separate fibril diameter comparison. [Human study](https://pubmed.ncbi.nlm.nih.gov/10802664/) · [Mouse study](https://pubmed.ncbi.nlm.nih.gov/12665512/) |
 | | | | |

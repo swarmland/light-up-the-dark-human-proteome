@@ -1,0 +1,44 @@
+dossier	record	source_url	result
+AMTN	identity.json	https://rest.uniprot.org/uniprotkb/Q6UX39.json	identical
+AMTN	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q6UX39	identical
+AMTN	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q6UX39/?page_size=200	identical
+AMTN	atlas.json	https://www.proteinatlas.org/ENSG00000187689.json	identical
+AMTN	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000341013&species=9606&limit=10&required_score=400	identical
+AMTN	refseq.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_997722.1&rettype=fasta&retmode=text	outer whitespace only
+AMTN	verifier		saved and fresh passed
+BFSP1	identity.json	https://rest.uniprot.org/uniprotkb/Q12934.json	identical
+BFSP1	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q12934	identical
+BFSP1	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q12934/?page_size=200	identical
+BFSP1	atlas.json	https://www.proteinatlas.org/ENSG00000125864.json	identical
+BFSP1	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000367104&species=9606&limit=10&required_score=400	identical
+BFSP1	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001186.1&rettype=fasta&retmode=text	outer whitespace only
+BFSP1	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=17225135,24379646,37371051&retmode=json	identical
+BFSP1	verifier		saved and fresh passed
+KERA	identity.json	https://rest.uniprot.org/uniprotkb/O60938.json	identical
+KERA	model.json	https://alphafold.ebi.ac.uk/api/prediction/O60938	identical
+KERA	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/O60938/?page_size=200	identical
+KERA	atlas.json	https://www.proteinatlas.org/ENSG00000139330.json	identical
+KERA	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000266719&species=9606&limit=10&required_score=400	identical
+KERA	refseq.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_008966.1&rettype=fasta&retmode=text	outer whitespace only
+KERA	verifier		saved and fresh passed
+LIM2	identity.json	https://rest.uniprot.org/uniprotkb/P55344.json	identical
+LIM2	model.json	https://alphafold.ebi.ac.uk/api/prediction/P55344	identical
+LIM2	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/P55344/?page_size=200	identical
+LIM2	atlas.json	https://www.proteinatlas.org/ENSG00000105370.json	identical
+LIM2	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000221973&species=9606&limit=10&required_score=400	identical
+LIM2	longer.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_085915.2&rettype=fasta&retmode=text	outer whitespace only
+LIM2	entry.json	https://data.rcsb.org/rest/v1/core/entry/9CBV	identical
+LIM2	entity.json	https://data.rcsb.org/rest/v1/core/polymer_entity/9CBV/1	identical
+LIM2	chain.json	https://data.rcsb.org/rest/v1/core/polymer_entity_instance/9CBV/A	identical
+LIM2	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001155220.1&rettype=fasta&retmode=text	outer whitespace only
+LIM2	verifier		saved and fresh passed
+TOMT	identity.json	https://rest.uniprot.org/uniprotkb/Q8WZ04.json	identical
+TOMT	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q8WZ04	identical
+TOMT	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q8WZ04/	identical
+TOMT	atlas.json	https://www.proteinatlas.org/ENSG00000284922.json	identical
+TOMT	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000305742&species=9606&limit=10&required_score=400	identical
+TOMT	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001138780.1&rettype=fasta&retmode=text	outer whitespace only
+TOMT	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=18953341,28504928&retmode=json	identical
+TOMT	lrrc51.json	https://rest.uniprot.org/uniprotkb/Q96E66.json	identical
+TOMT	lrrc51.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_660352.1&rettype=fasta&retmode=text	outer whitespace only
+TOMT	verifier		saved and fresh passed

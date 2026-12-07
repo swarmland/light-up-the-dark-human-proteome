@@ -1,0 +1,11 @@
+identity.json	https://rest.uniprot.org/uniprotkb/Q5JRA6.json
+model.json	https://alphafold.ebi.ac.uk/api/prediction/Q5JRA6
+domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q5JRA6/
+atlas.json	https://www.proteinatlas.org/ENSG00000154305.json
+partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000340900&species=9606&limit=10&required_score=400
+canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_940953.2&rettype=fasta&retmode=text
+studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=32101163&retmode=json
+NM_001324062.1.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_001324062.1&db=nuccore&report=genbank&retmode=text
+NM_198551.4.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_198551.4&db=nuccore&report=genbank&retmode=text
+structure.json	https://data.rcsb.org/rest/v1/core/entry/7R3M
+chain.json	https://data.rcsb.org/rest/v1/core/polymer_entity/7R3M/1

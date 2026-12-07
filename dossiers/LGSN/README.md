@@ -1,6 +1,6 @@
 # LGSN · Human lengsin
 
-**Open question.** Does human lengsin help reorganize intermediate filaments as lens fibers mature? UniProt assigns the proposed chaperone and cytoskeletal roles by similarity (ECO:0000250). Human lens expression is directly documented. The physiological role remains an inference. [UniProt Q5TDP6](https://www.uniprot.org/uniprotkb/Q5TDP6/entry)
+**Open question.** Does human lengsin help reorganize intermediate filaments as lens fibers mature? Human lens expression is directly documented, and binding assays with animal proteins support a possible connection to the lens cytoskeleton. Whether human lengsin reorganizes those filaments in vivo remains open. UniProt assigns the proposed chaperone and cytoskeletal roles by similarity (ECO:0000250). [UniProt Q5TDP6](https://www.uniprot.org/uniprotkb/Q5TDP6/entry) · [Primary binding study](https://pubmed.ncbi.nlm.nih.gov/18178558/)
 
 **Identity.** Homo sapiens, NCBI taxon 9606, Ensembl ENSG00000146166. This dossier uses canonical Q5TDP6, sequence version 1, 509 residues, UniProt entry version 148. Coordinates below are one-based and inclusive. [Saved identity record](evidence/uniprot.json)
 
@@ -13,13 +13,14 @@ RefSeq NP_057655.2 matches the full canonical chain. NP_001137412.1 shares resid
 | Domain prediction | InterPro assigns a glutamine synthetase N-terminal domain (IPR008147, 83–177) and catalytic domain (IPR008146, 181–509). | The names describe sequence-profile matches. Catalysis requires experimental evidence. [InterPro record](https://www.ebi.ac.uk/interpro/protein/UniProt/Q5TDP6/) · [Saved boundaries](evidence/domains.json) |
 | Human expression | In cDNA libraries from two adult human lenses, lengsin was among the abundant transcripts. A second study reported a lengsin splice product in transparent human lenses. | The first assay measured RNA. The second study's splice-product findings should be attributed to the protein form the authors studied. [Adult lens EST study](https://pubmed.ncbi.nlm.nih.gov/12107413/) · [Splice-product study](https://pubmed.ncbi.nlm.nih.gov/17010935/) |
 | Reference expression atlas | The HPA record lists liver 3.5, kidney 1.8 and placenta 1.0 nTPM in its tissue-specific RNA summary. | These values describe the listed tissues. They do not quantify human lens expression. [HPA record](https://www.proteinatlas.org/ENSG00000146166-LGSN) · [Saved response](evidence/atlas.json) |
+| Experimental filament association | In the binding study, recombinant mouse lengsin co-immunoprecipitated with hamster vimentin. Affinity chromatography recovered mouse lengsin with the mouse CP49 (BFSP2) 2B fragment. Surface plasmon resonance recorded binding to vimentin and CP49 2B fragments. | The assays establish association in these preparations. The study separately reported colocalization in maturing mouse lens fibers. Whether endogenous human lengsin binds these partners and changes filament organization remains open. [Primary study, binding and localization results](https://pmc.ncbi.nlm.nih.gov/articles/PMC2911820/) · [Citation record](evidence/filament-study.xml) |
 | Functional association | For human STRING protein 9606.ENSP00000359691, GLUL (9606.ENSP00000307900) has the highest combined score, 0.932, among five returned partners. Its text-mining score is 0.932 and its experimental channel score is zero. | This edge supplies a literature association. Direct physical binding in human lens tissue remains unverified. [Query and channel scores](evidence/interactions.json) |
 
 The splice-product study reports an inactive dodecamer and tests chaperone-like activity in yeast. Those experiments connect a particular protein preparation to an assembly and a heterologous assay outcome. Whether endogenous human lengsin reorganizes lens fiber filaments remains open. [Primary study](https://pubmed.ncbi.nlm.nih.gov/17010935/)
 
 ## Reproduction and review
 
-The [source list](sources.tsv) gives the exact requests made on 2026-12-06 UTC. To repeat them, run the command below from this directory. The new directory keeps live responses separate from the original evidence.
+The [source list](sources.tsv) gives the exact requests made on 2026-12-06 UTC and the filament-study citation fetched on 2026-12-07 UTC. To repeat them, run the command below from this directory. The new directory keeps live responses separate from the original evidence.
 
 ```sh
 out=$(mktemp -d)

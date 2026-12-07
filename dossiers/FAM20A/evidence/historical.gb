@@ -1,0 +1,332 @@
+LOCUS       NM_017565               4285 bp    mRNA    linear   PRI 17-SEP-2018
+DEFINITION  Homo sapiens FAM20A, golgi associated secretory pathway
+            pseudokinase (FAM20A), transcript variant 1, mRNA.
+ACCESSION   NM_017565
+VERSION     NM_017565.3
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (bases 1 to 4285)
+  AUTHORS   Kantaputra PN, Bongkochwilawan C, Lubinsky M, Pata S, Kaewgahya M,
+            Tong HJ, Ketudat Cairns JR, Guven Y and Chaisrisookumporn N.
+  TITLE     Periodontal disease and FAM20A mutations
+  JOURNAL   J. Hum. Genet. 62 (7), 679-686 (2017)
+   PUBMED   28298625
+  REMARK    GeneRIF: three patients with homozygous or compound heterozygous
+            mutations in FAM20A and findings that extend the phenotypic
+            spectrum of this disorder, showing that protein truncation is
+            associated with greater clinical severity.
+REFERENCE   2  (bases 1 to 4285)
+  AUTHORS   Cui J, Xiao J, Tagliabracci VS, Wen J, Rahdar M and Dixon JE.
+  TITLE     A secretory kinase complex regulates extracellular protein
+            phosphorylation
+  JOURNAL   Elife 4, e06120 (2015)
+   PUBMED   25789606
+  REMARK    GeneRIF: Fam20A potentiates Fam20C kinase activity and promotes the
+            phosphorylation of enamel matrix proteins in vitro.
+REFERENCE   3  (bases 1 to 4285)
+  AUTHORS   Kantaputra PN, Kaewgahya M, Khemaleelakul U, Dejkhamron P,
+            Sutthimethakorn S, Thongboonkerd V and Iamaroon A.
+  TITLE     Enamel-renal-gingival syndrome and FAM20A mutations
+  JOURNAL   Am. J. Med. Genet. A 164A (1), 1-9 (2014)
+   PUBMED   24259279
+  REMARK    GeneRIF: our findings support the suggestion that enamel-renal and
+            AIGFSs are actually the same entity with different manifestations,
+            associated with FAM20A mutations.
+REFERENCE   4  (bases 1 to 4285)
+  AUTHORS   Wang SK, Reid BM, Dugan SL, Roggenbuck JA, Read L, Aref P, Taheri
+            AP, Yeganeh MZ, Simmer JP and Hu JC.
+  TITLE     FAM20A mutations associated with enamel renal syndrome
+  JOURNAL   J. Dent. Res. 93 (1), 42-48 (2014)
+   PUBMED   24196488
+  REMARK    GeneRIF: study identified 3 novel FAM20A mutations that caused
+            autosomal-recessive amelogenesis imperfecta with delayed and
+            arrested tooth eruption; conclude that FAM20A is likely a secretory
+            pathway kinase and that loss-of-function mutations cause pathology
+            where its phosphorylations are necessary for normal development or
+            homeostasis
+REFERENCE   5  (bases 1 to 4285)
+  AUTHORS   Cabral,R.M., Kurban,M., Rothman,L., Wajid,M., Shimomura,Y.,
+            Petukhova,L. and Christiano,A.M.
+  TITLE     Autosomal recessive gingival hyperplasia and dental anomalies
+            caused by a 29-base pair duplication in the FAM20A gene
+  JOURNAL   J. Hum. Genet. 58 (8), 566-567 (2013)
+   PUBMED   23697977
+  REMARK    GeneRIF: the first duplication in FAM20A and the fifth independent
+            mutation associated with gingival hyperplasia and dental anomalies,
+            is reported.
+REFERENCE   6  (bases 1 to 4285)
+  AUTHORS   Tagliabracci VS, Engel JL, Wen J, Wiley SE, Worby CA, Kinch LN,
+            Xiao J, Grishin NV and Dixon JE.
+  TITLE     Secreted kinase phosphorylates extracellular proteins that regulate
+            biomineralization
+  JOURNAL   Science 336 (6085), 1150-1153 (2012)
+   PUBMED   22582013
+REFERENCE   7  (bases 1 to 4285)
+  AUTHORS   Cho SH, Seymen F, Lee KE, Lee SK, Kweon YS, Kim KJ, Jung SE, Song
+            SJ, Yildirim M, Bayram M, Tuna EB, Gencay K and Kim JW.
+  TITLE     Novel FAM20A mutations in hypoplastic amelogenesis imperfecta
+  JOURNAL   Hum. Mutat. 33 (1), 91-94 (2012)
+   PUBMED   21990045
+  REMARK    GeneRIF: Three homozygous mutations in three families, and a
+            compound heterozygous mutation in one family with hypoplastic
+            amelogenesis imperfecta have been identified in FAM20A.
+REFERENCE   8  (bases 1 to 4285)
+  AUTHORS   O'Sullivan J, Bitu CC, Daly SB, Urquhart JE, Barron MJ, Bhaskar SS,
+            Martelli-Junior H, dos Santos Neto PE, Mansilla MA, Murray JC,
+            Coletta RD, Black GC and Dixon MJ.
+  TITLE     Whole-Exome sequencing identifies FAM20A mutations as a cause of
+            amelogenesis imperfecta and gingival hyperplasia syndrome
+  JOURNAL   Am. J. Hum. Genet. 88 (5), 616-620 (2011)
+   PUBMED   21549343
+  REMARK    GeneRIF: We identified a homozygous nonsense mutation in exon 2 of
+            FAM20A that was not present in the Single Nucleotide Polymorphism
+            database (dbSNP), the 1000 Genomes database, or the Centre d'Etude
+            du Polymorphisme Humain (CEPH) Diversity Panel.
+            GeneRIF: A homozygous nonsense mutation in exon 2 of FAM20A
+            underlies Amelogenesis imperfecta (AI) -- disorders of
+            biomineralization resulting from failure of normal enamel
+            formation.
+REFERENCE   9  (bases 1 to 4285)
+  AUTHORS   Gonzalez-Begne M, Lu B, Han X, Hagen FK, Hand AR, Melvin JE and
+            Yates JR.
+  TITLE     Proteomic analysis of human parotid gland exosomes by
+            multidimensional protein identification technology (MudPIT)
+  JOURNAL   J. Proteome Res. 8 (3), 1304-1314 (2009)
+   PUBMED   19199708
+REFERENCE   10 (bases 1 to 4285)
+  AUTHORS   Nalbant D, Youn H, Nalbant SI, Sharma S, Cobos E, Beale EG, Du Y
+            and Williams SC.
+  TITLE     FAM20: an evolutionarily conserved family of secreted proteins
+            expressed in hematopoietic cells
+  JOURNAL   BMC Genomics 6, 11 (2005)
+   PUBMED   15676076
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from AY358197.1, BC136686.1,
+            CB530015.1, AL133105.1, N64017.1, AC079210.12 and BC036222.1.
+            This sequence is a reference standard in the RefSeqGene project.
+
+            [WARNING] On Nov 23, 2018 this sequence was replaced by
+            NM_017565.4.
+
+            On Jun 24, 2009 this sequence version replaced NM_017565.2.
+
+            Summary: This locus encodes a protein that is likely secreted and
+            may function in hematopoiesis. A mutation at this locus has been
+            associated with amelogenesis imperfecta and gingival hyperplasia
+            syndrome. Alternatively spliced transcript variants have been
+            identified. [provided by RefSeq, Aug 2011].
+
+            Transcript Variant: This variant (1) encodes the longer isoform
+            (a).
+
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+
+            ##Evidence-Data-START##
+            Transcript exon combination :: AB545606.1, AK056789.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA2467147, SAMN04284274
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+            COMPLETENESS: complete on the 3' end.
+PRIMARY     REFSEQ_SPAN         PRIMARY_IDENTIFIER PRIMARY_SPAN        COMP
+            1-111               AY358197.1         1-111
+            112-1876            BC136686.1         1-1765
+            1877-1877           CB530015.1         416-416             c
+            1878-2268           AL133105.1         987-1377
+            2269-2643           N64017.1           1-375               c
+            2644-3634           AC079210.12        93321-94311
+            3635-4285           BC036222.1         3028-3678
+FEATURES             Location/Qualifiers
+     source          1..4285
+                     /organism="Homo sapiens"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:9606"
+                     /chromosome="17"
+                     /map="17q24.2"
+     gene            1..4285
+                     /gene="FAM20A"
+                     /gene_synonym="AI1G; AIGFS; FP2747"
+                     /note="FAM20A, golgi associated secretory pathway
+                     pseudokinase"
+                     /db_xref="GeneID:54757"
+                     /db_xref="HGNC:HGNC:23015"
+                     /db_xref="MIM:611062"
+     exon            1..692
+                     /gene="FAM20A"
+                     /gene_synonym="AI1G; AIGFS; FP2747"
+                     /inference="alignment:Splign:2.1.0"
+     misc_feature    73..75
+                     /gene="FAM20A"
+                     /gene_synonym="AI1G; AIGFS; FP2747"
+                     /note="upstream in-frame stop codon"
+     CDS             289..1914
+                     /gene="FAM20A"
+                     /gene_synonym="AI1G; AIGFS; FP2747"
+                     /note="isoform a precursor is encoded by transcript
+                     variant 1; protein FAM20A; pseudokinase FAM20A; family
+                     with sequence similarity 20, member A"
+                     /codon_start=1
+                     /product="pseudokinase FAM20A isoform a precursor"
+                     /protein_id="NP_060035.2"
+                     /db_xref="CCDS:CCDS11679.1"
+                     /db_xref="GeneID:54757"
+                     /db_xref="HGNC:HGNC:23015"
+                     /db_xref="MIM:611062"
+                     /translation="MPGLRRDRLLTLLLLGALLSADLYFHLWPQVQRQLRPRERPRGC
+                     PCTGRASSLARDSAAAASDPGTIVHNFSRTEPRTEPAGGSHSGSSSKLQALFAHPLYN
+                     VPEEPPLLGAEDSLLASQEALRYYRRKVARWNRRHKMYREQMNLTSLDPPLQLRLEAS
+                     WVQFHLGINRHGLYSRSSPVVSKLLQDMRHFPTISADYSQDEKALLGACDCTQIVKPS
+                     GVHLKLVLRFSDFGKAMFKPMRQQRDEETPVDFFYFIDFQRHNAEIAAFHLDRILDFR
+                     RVPPTVGRIVNVTKEILEVTKNEILQSVFFVSPASNVCFFAKCPYMCKTEYAVCGNPH
+                     LLEGSLSAFLPSLNLAPRLSVPNPWIRSYTLAGKEEWEVNPLYCDTVKQIYPYNNSQR
+                     LLNVIDMAIFDFLIGNMDRHHYEMFTKFGDDGFLIHLDNARGFGRHSHDEISILSPLS
+                     QCCMIKKKTLLHLQLLAQADYRLSDVMRESLLEDQLSPVLTEPHLLALDRRLQTILRT
+                     VEGCIVAHGQQSVIVDGPVEQLAPDSGQANLTS"
+     sig_peptide     289..387
+                     /gene="FAM20A"
+                     /gene_synonym="AI1G; AIGFS; FP2747"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="{ECO:0000255}; propagated from UniProtKB/Swiss-Prot
+                     (Q96MK3.4)"
+     mat_peptide     388..1911
+                     /gene="FAM20A"
+                     /gene_synonym="AI1G; AIGFS; FP2747"
+                     /product="Pseudokinase FAM20A"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q96MK3.4)"
+     exon            693..877
+                     /gene="FAM20A"
+                     /gene_synonym="AI1G; AIGFS; FP2747"
+                     /inference="alignment:Splign:2.1.0"
+     exon            878..928
+                     /gene="FAM20A"
+                     /gene_synonym="AI1G; AIGFS; FP2747"
+                     /inference="alignment:Splign:2.1.0"
+     exon            929..1007
+                     /gene="FAM20A"
+                     /gene_synonym="AI1G; AIGFS; FP2747"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1008..1100
+                     /gene="FAM20A"
+                     /gene_synonym="AI1G; AIGFS; FP2747"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1101..1216
+                     /gene="FAM20A"
+                     /gene_synonym="AI1G; AIGFS; FP2747"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1217..1397
+                     /gene="FAM20A"
+                     /gene_synonym="AI1G; AIGFS; FP2747"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1398..1507
+                     /gene="FAM20A"
+                     /gene_synonym="AI1G; AIGFS; FP2747"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1508..1589
+                     /gene="FAM20A"
+                     /gene_synonym="AI1G; AIGFS; FP2747"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1590..1649
+                     /gene="FAM20A"
+                     /gene_synonym="AI1G; AIGFS; FP2747"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1650..4275
+                     /gene="FAM20A"
+                     /gene_synonym="AI1G; AIGFS; FP2747"
+                     /inference="alignment:Splign:2.1.0"
+     regulatory      2248..2253
+                     /regulatory_class="polyA_signal_sequence"
+                     /gene="FAM20A"
+                     /gene_synonym="AI1G; AIGFS; FP2747"
+     polyA_site      2268
+                     /gene="FAM20A"
+                     /gene_synonym="AI1G; AIGFS; FP2747"
+     regulatory      4253..4258
+                     /regulatory_class="polyA_signal_sequence"
+                     /gene="FAM20A"
+                     /gene_synonym="AI1G; AIGFS; FP2747"
+     polyA_site      4275
+                     /gene="FAM20A"
+                     /gene_synonym="AI1G; AIGFS; FP2747"
+ORIGIN
+        1 aaaggcgcaa gaagcgggca ccccgggaac cccattccct cggctcactc ggcgcggaga
+       61 agcgacgccc gctgactccg agagccccgg tgctccgtgc acctggtccc caagttgagg
+      121 agcgacaccc ctccacaggg gactagcccg cgcggggagc attccggtct cactgacccc
+      181 ggcccacccg cgggactcca ggcacctctt ctgcccgcac cccgcgaccc ctcccgggac
+      241 cccggagaca gccggcctgc ccccggcgtc ccccttggcc agcacgccat gccggggctg
+      301 cgccgggacc gcctactgac tctgctgctg ctgggcgcgc tgctctccgc cgacctctac
+      361 ttccacctct ggccccaagt acagcgccag ctgcggcctc gggagcgccc gcgggggtgc
+      421 ccgtgcaccg gccgcgcctc ctccctggcg cgggactcgg ccgcagctgc ctcggacccc
+      481 ggcacgatcg tgcacaactt ttcccgaacc gagccccgga ctgaaccggc tggcggcagc
+      541 cacagcgggt cgagctccaa gttgcaggcc ctcttcgccc acccgctgta caacgtcccg
+      601 gaggagccgc ctctcctggg agccgaggac tcgctcctgg ccagccagga ggcgctgcgg
+      661 tattaccgga ggaaggtggc ccgctggaac aggcgacaca agatgtacag agagcagatg
+      721 aaccttacct ccctggaccc cccactgcag ctccgactcg aggccagctg ggtccagttc
+      781 cacctgggta ttaaccgcca tgggctctac tcccggtcca gccctgttgt cagcaaactt
+      841 ctgcaagaca tgaggcactt tcccaccatc agtgctgatt acagtcaaga tgagaaagcc
+      901 ttgctggggg catgtgactg cacccagatt gtgaaaccca gtggggtcca cctcaagctg
+      961 gtgctgaggt tctcggattt cgggaaggcc atgttcaaac ccatgagaca gcagcgagat
+     1021 gaggagacac cagtggactt cttctacttc attgactttc agagacacaa tgctgagatc
+     1081 gcagctttcc atctggacag gattctggac ttccgacggg tgccgccaac agtggggagg
+     1141 atagtaaatg tcaccaagga aatcctagag gtcaccaaga atgaaatcct gcagagtgtt
+     1201 ttctttgtct ctccagcgag caacgtgtgc ttcttcgcca agtgtccata catgtgcaag
+     1261 acggagtatg ctgtctgtgg caacccacac ctgctggagg gttccctctc tgccttcctg
+     1321 ccgtccctca acctggcccc caggctgtct gtgcccaacc cctggatccg ctcctacaca
+     1381 ctggcaggaa aagaggagtg ggaggtcaat cccctttact gtgacacagt gaaacagatc
+     1441 tacccgtaca acaacagcca gcggctcctc aatgtcatcg acatggccat cttcgacttc
+     1501 ttgataggga atatggaccg gcaccattat gagatgttca ccaagttcgg ggatgatggg
+     1561 ttccttattc accttgacaa cgccagaggg ttcggacgac actcccatga tgaaatctcc
+     1621 atcctctcgc ctctctccca gtgctgcatg ataaaaaaga aaacactttt gcacctgcag
+     1681 ctgctggccc aagctgacta cagactcagc gatgtgatgc gagaatcact gctggaagac
+     1741 cagctcagcc ctgtcctcac tgaaccccac ctccttgccc tggatcgaag gctccaaacc
+     1801 atcctaagga cagtggaggg gtgcatagtg gcccatggac agcagagtgt catagtcgac
+     1861 ggcccagtgg aacagttggc cccagactct ggccaggcta acttgacaag ctaagggctg
+     1921 gcagagtcca gtttcagaaa atacgcctgg agccagagca gtcgactcga gtgccgaccc
+     1981 tgcgtcctca ctcccacctg ttactgctgg gagtcaagtc agctaggaag gaagcaggac
+     2041 attttctcaa acagcaagtg gggcccatgg aactgaatct ttactccttg gtgcaccgct
+     2101 tctgtcgtgc gttgccttgc tccgtttttc ccaaaaagca ctggcttcat caaggccacc
+     2161 gacgatctcc tgagtgcact gggaaatctg ggtataggtc aggcttggca gccttgatcc
+     2221 caggagagta ctaatggtaa caagtcaaat aaaaggacat caagtggata cctgacttct
+     2281 caggatcctt attctagcta caagtcaaag ataactcctg gtccagacaa aacacctggc
+     2341 ctatcacaag ctgactaaaa atctgcactt tgggccagcg caggcaacag taactctgac
+     2401 aggttcaaat tagacctcac actttctact catattctag tcactggacc catctgaatc
+     2461 agtaatccct actgcccggt cctggagtaa cttcttagag atattataac aagtggcaaa
+     2521 aataaaagag ggatttgcta agaatatcag aaaaggagtg ttccaatttg aagagtatta
+     2581 caattgaaat aacatcaaat atgtcacact aagcagccag taacagaata aataattaca
+     2641 acgaaggaaa aaaaaaggaa agtcctccaa ggtcaggatg gcatgggaac aggcctagca
+     2701 gggacacaag cctggagtaa ggcaggaaaa gagccaaggc tgactacagc ccaccaacca
+     2761 caatcttctt ccctaagacc ccaggattgt ccccggccca tccccaaaag aagaaagggg
+     2821 ctatgtggaa aggtgaggcc ctctagatgc ccctccctgt gacggctggc tcaaaaaaga
+     2881 ctaagtcagg ttttttattg aagcctccct tagaagaaag tgtagtaggg attccttgtc
+     2941 tcctctacct tctccctgac ttgttgatat ctgaaactcc ttttaatagg aggctttgtt
+     3001 tcttattcca taattaatga ccgaaaacac aaaggacagt aaggtcttca ttccatggag
+     3061 tgactagtca gtcaacaaaa gtaaaaatgc ctcatttcat caaatcaact tttccagtaa
+     3121 aggccagagt tcaaatactg taagcatgag aatagaatgg agctgtcact aaagagagta
+     3181 caaggtcaag aaccagaaat gtctccaagc tttctgcagt gtgagcaaag atagcctcga
+     3241 ctggacaaat aacacttctg accccgtggt acccccacat gactggtatg ctgcccctgg
+     3301 actttgtgtc tctctaaaat cactaccatt cactgagatc tgaccaggtg aggcactcac
+     3361 caacgctaca gaagcaacac acaggtttcc aatcctctca aacacagata caacccccat
+     3421 cctccaatgt gcatggaaga actttaaatc tcagagagag taagcaaaat cacacaattt
+     3481 agtggtttag acctattcca aagtcttctt ttcactgtaa cacaaaaccc aacagtatcc
+     3541 cacccaattt atgaagtcaa atttgtttgc ttaaaaaaaa aatcagctgg gcatgggctc
+     3601 acacctgtaa tcccagcact ttgggcctaa acaggcagat cgcttggtct caggagctcg
+     3661 agaccagcct gggtaacatg acaaaaccct gtctctacaa aaaaatacaa aaaaaaaaaa
+     3721 attttttttt aaatcaactc tttaacagag aaaccttaat cccaaagatt tccttaactg
+     3781 ttgtggccct actgcagcat agggctcccc acttcattca ctgtctctcc tgcttcaaga
+     3841 tgtttcttcc ctgtggatga agaaccagga gatcacacac agaaatggga aaatatctgg
+     3901 gtaaaaacat tcaaagaata gcacaaaatg gtttgggact tccaaataag actctcagga
+     3961 aagcaggcta cagctctacc tcaaaacccg ccacctccta taacgaagga ctggttttcc
+     4021 aatggcctat atacacattt tgctgcactc tacaaacaga aagcaatagg cttgaatttc
+     4081 accatgatat gtggtacacc taccttatta ttcacttatc tttcaacctt ccattacttt
+     4141 ttgattagta acaaaattaa gactcatttc tcaaaaatat cagaaaacca accgtttcat
+     4201 tcttactcga gttcttccag catgttcatt ttgaactgtt tacctcccat gaaataaaaa
+     4261 gtctcttgac tctgaaaaaa aaaaa
+//

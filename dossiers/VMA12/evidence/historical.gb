@@ -1,0 +1,225 @@
+LOCUS       NM_152464               3191 bp    mRNA    linear   PRI 30-JUN-2018
+DEFINITION  Homo sapiens transmembrane protein 199 (TMEM199), mRNA.
+ACCESSION   NM_152464
+VERSION     NM_152464.2
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (bases 1 to 3191)
+  AUTHORS   Miles AL, Burr SP, Grice GL and Nathan JA.
+  TITLE     The vacuolar-ATPase complex and assembly factors, TMEM199 and
+            CCDC115, control HIF1alpha prolyl hydroxylation by regulating
+            cellular iron levels
+  JOURNAL   Elife 6, e22693 (2017)
+   PUBMED   28296633
+  REMARK    GeneRIF: Vacuolar H+ ATPase (V-ATPase), the key proton pump for
+            endo-lysosomal acidification, and two previously uncharacterised
+            V-ATPase assembly factors, TMEM199 and CCDC115, stabilise HIF1alpha
+            in aerobic conditions.
+REFERENCE   2  (bases 1 to 3191)
+  AUTHORS   Jansen JC, Timal S, van Scherpenzeel M, Michelakakis H, Vicogne D,
+            Ashikov A, Moraitou M, Hoischen A, Huijben K, Steenbergen G, van
+            den Boogert MA, Porta F, Calvo PL, Mavrikou M, Cenacchi G, van den
+            Bogaart G, Salomon J, Holleboom AG, Rodenburg RJ, Drenth JP, Huynen
+            MA, Wevers RA, Morava E, Foulquier F, Veltman JA and Lefeber DJ.
+  TITLE     TMEM199 Deficiency Is a Disorder of Golgi Homeostasis Characterized
+            by Elevated Aminotransferases, Alkaline Phosphatase, and
+            Cholesterol and Abnormal Glycosylation
+  JOURNAL   Am. J. Hum. Genet. 98 (2), 322-330 (2016)
+   PUBMED   26833330
+  REMARK    GeneRIF: We have identified TMEM199 as a protein involved in Golgi
+            homeostasis and show that TMEM199 deficiency results in a hepatic
+            phenotype with abnormal glycosylation.
+REFERENCE   3  (bases 1 to 3191)
+  AUTHORS   Kwan JS, Hsu YH, Cheung CL, Dupuis J, Saint-Pierre A, Eriksson J,
+            Handelman SK, Aragaki A, Karasik D, Pramstaller PP, Kooperberg C,
+            Lacroix AZ, Larson MG, Lau KS, Lorentzon M, Pichler I, Sham PC,
+            Taliun D, Vandenput L, Kiel DP, Hicks AA, Jackson RD, Ohlsson C,
+            Benjamin EJ and Kung AW.
+  TITLE     Meta-analysis of genome-wide association studies identifies two
+            loci associated with circulating osteoprotegerin levels
+  JOURNAL   Hum. Mol. Genet. 23 (24), 6684-6693 (2014)
+   PUBMED   25080503
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from DC327155.1, BC033113.1,
+            AC002094.1, BQ891740.1 and AA279827.1.
+            This sequence is a reference standard in the RefSeqGene project.
+
+            [WARNING] On Nov 23, 2018 this sequence was replaced by
+            NM_152464.3.
+
+            On Jan 13, 2015 this sequence version replaced NM_152464.1.
+
+            Summary: The protein encoded by this gene has been observed to
+            localize to the endoplasmic reticulum (ER)-Golgi intermediate
+            compartment (ERGIC) and coat protein complex I (COPI) in some human
+            cells. The encoded protein shares some homology with the yeast
+            protein Vma12. Defects in this gene are a cause of congenital
+            disorder of glycosylation, type IIp. [provided by RefSeq, Mar
+            2016].
+
+            Sequence Note: This RefSeq record was created from transcript and
+            genomic sequence data to make the sequence consistent with the
+            reference genome assembly. The genomic coordinates used for the
+            transcript record were based on transcript alignments.
+
+            ##Evidence-Data-START##
+            Transcript exon combination :: SRR1803614.228339.1,
+                                           SRR1803612.284294.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA1965299, SAMEA1966682
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+            COMPLETENESS: complete on the 3' end.
+PRIMARY     REFSEQ_SPAN         PRIMARY_IDENTIFIER PRIMARY_SPAN        COMP
+            1-83                DC327155.1         1-83
+            84-1105             BC033113.1         1-1022
+            1106-1106           AC002094.1         39430-39430         c
+            1107-1532           BC033113.1         1024-1449
+            1533-2004           BQ891740.1         278-749
+            2005-2838           AC002094.1         37698-38531         c
+            2839-3191           AA279827.1         1-353               c
+FEATURES             Location/Qualifiers
+     source          1..3191
+                     /organism="Homo sapiens"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:9606"
+                     /chromosome="17"
+                     /map="17q11.2"
+     gene            1..3191
+                     /gene="TMEM199"
+                     /gene_synonym="C17orf32; CDG2P; VMA12; VPH2"
+                     /note="transmembrane protein 199"
+                     /db_xref="GeneID:147007"
+                     /db_xref="HGNC:HGNC:18085"
+                     /db_xref="MIM:616815"
+     exon            1..301
+                     /gene="TMEM199"
+                     /gene_synonym="C17orf32; CDG2P; VMA12; VPH2"
+                     /inference="alignment:Splign:2.1.0"
+     misc_feature    70..72
+                     /gene="TMEM199"
+                     /gene_synonym="C17orf32; CDG2P; VMA12; VPH2"
+                     /note="upstream in-frame stop codon"
+     CDS             91..717
+                     /gene="TMEM199"
+                     /gene_synonym="C17orf32; CDG2P; VMA12; VPH2"
+                     /codon_start=1
+                     /product="transmembrane protein 199"
+                     /protein_id="NP_689677.1"
+                     /db_xref="CCDS:CCDS11228.1"
+                     /db_xref="GeneID:147007"
+                     /db_xref="HGNC:HGNC:18085"
+                     /db_xref="MIM:616815"
+                     /translation="MASSLLAGERLVRALGPGGELEPERLPRKLRAELEAALGKKHKG
+                     GDSSSGPQRLVSFRLIRDLHQHLRERDSKLYLHELLEGSEIYLPEVVKPPRNPELVAR
+                     LEKIKIQLANEEYKRITRNVTCQDTRHGGTLSDLGKQVRSLKALVITIFNFIVTVVAA
+                     FVCTYLGSQYIFTEMASRVLAALIVASVVGLAELYVMVRAMEGELGEL"
+     misc_feature    94..96
+                     /gene="TMEM199"
+                     /gene_synonym="C17orf32; CDG2P; VMA12; VPH2"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="N-acetylalanine. {ECO:0000244|PubMed:22223895,
+                     ECO:0000244|PubMed:22814378}; propagated from
+                     UniProtKB/Swiss-Prot (Q8N511.1); acetylation site"
+     misc_feature    526..588
+                     /gene="TMEM199"
+                     /gene_synonym="C17orf32; CDG2P; VMA12; VPH2"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q8N511.1);
+                     transmembrane region"
+     misc_feature    625..687
+                     /gene="TMEM199"
+                     /gene_synonym="C17orf32; CDG2P; VMA12; VPH2"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q8N511.1);
+                     transmembrane region"
+     exon            302..375
+                     /gene="TMEM199"
+                     /gene_synonym="C17orf32; CDG2P; VMA12; VPH2"
+                     /inference="alignment:Splign:2.1.0"
+     exon            376..465
+                     /gene="TMEM199"
+                     /gene_synonym="C17orf32; CDG2P; VMA12; VPH2"
+                     /inference="alignment:Splign:2.1.0"
+     exon            466..508
+                     /gene="TMEM199"
+                     /gene_synonym="C17orf32; CDG2P; VMA12; VPH2"
+                     /inference="alignment:Splign:2.1.0"
+     exon            509..621
+                     /gene="TMEM199"
+                     /gene_synonym="C17orf32; CDG2P; VMA12; VPH2"
+                     /inference="alignment:Splign:2.1.0"
+     exon            622..3148
+                     /gene="TMEM199"
+                     /gene_synonym="C17orf32; CDG2P; VMA12; VPH2"
+                     /inference="alignment:Splign:2.1.0"
+     regulatory      3128..3133
+                     /regulatory_class="polyA_signal_sequence"
+                     /gene="TMEM199"
+                     /gene_synonym="C17orf32; CDG2P; VMA12; VPH2"
+     polyA_site      3148
+                     /gene="TMEM199"
+                     /gene_synonym="C17orf32; CDG2P; VMA12; VPH2"
+ORIGIN
+        1 agagcaactt ccggtgcgct tagcgttact tccggcgcgc ggcgggcgga agtccgggtt
+       61 ggggtcacct gaccggagag ccggctagat atggcgtcct ctttgcttgc gggcgagcga
+      121 ttggtgcgtg ctttgggccc cggcggggag ctggagccag agcggctacc ccgaaagctg
+      181 cgggccgagc ttgaggccgc gctggggaag aagcacaagg gcggtgatag ctccagtggc
+      241 ccccaacgct tggtttcttt ccgtctcatc cgggatctgc accagcatct gagagaaagg
+      301 gattccaaac tatacctcca tgagctccta gaaggcagtg aaatctatct cccagaggtt
+      361 gtgaagcctc cacggaaccc agaactagtt gcccggctgg agaagattaa gatacagctg
+      421 gccaatgagg aatataaacg gatcacccgc aacgtcactt gtcaggatac aagacatggt
+      481 gggactctca gcgacctggg aaagcaagtg agatcattga aggctctggt catcaccatc
+      541 ttcaatttca ttgtcacggt ggttgctgcc ttcgtctgca cttaccttgg aagccaatat
+      601 atcttcacag aaatggcctc gcgggtgcta gctgcattga tcgtcgcctc tgtggtgggt
+      661 ctggccgagc tgtatgtcat ggtgcgggca atggaaggcg agctgggaga actgtaactg
+      721 gtgcttcatc atcaagtcta gagaagactt tgggggcttc aggctccaat tggcagtcac
+      781 cgactcagtc aacccatcag actttttgta ttcagctcca gttagtcaga agaccagccc
+      841 aggccagctg ctgtttctgt ggggagccct aatcttctgt gaatttccaa agggagcatt
+      901 ggaggagatt gagataacac atctttaaaa cagaaagaac tggtcttggt ctatcagtac
+      961 ctcttcctga atctggtacc catctgcctt ctccagttca ttctaaacac tgctgggact
+     1021 agggtttttc catcaggagc aaatggaatc caggccttcc cagaagtaga ccatactgcc
+     1081 ttgaacttgt ccatatgtac aaactgatca ccagctttct ccatacattt ttaatgcaga
+     1141 cctgtaattg agttcagaag cctccaagaa aacagaaagg atcccctttc tccagtttgt
+     1201 gctggaagag gagctgatca gagacatcaa ataagagaaa gatgggttgc tagaggatgg
+     1261 tagaactgga agcaaggcag ctaccttttt gcaaaaggaa atggtgttag gccccttttc
+     1321 cagaagataa gacagactca tagagattaa atgatcacta tggtccttct tctgttaaat
+     1381 ggagccaaag acgcctatgt tgttctgaag tcttgtaatg tttaacttct gagaacttag
+     1441 attagtggtg tgatgataga gtctgtataa cgcattgaaa agggtatcag gcttagttat
+     1501 ttatccaata aatatttatt gtatgcaggg tattcctatt ttaactcctg tgacaacaca
+     1561 aagcatagcg atttccatag ttctaactgt tcagggtctg ctcctcctgg tacactcttt
+     1621 ttggttcact gtatgtactc ctgttgtctt tttttttttt tccaaagcac ttttctgttt
+     1681 tcataaatta tatactcatt cactcagtgg acacttcctc tacaatgttt gccagtttct
+     1741 gttagttggg agaagtgtca gctgtgaaaa gaaaaagtag gtggcatttt acagtgtttc
+     1801 cagtaacctg agctatataa aatttgtgtt aaaaagctac actgggccag gtgaggtggc
+     1861 tcacacctgt aatcgtagca ttttgggagg ctgaggcagg cggatcactt gaggttggga
+     1921 gtttaagacc agcatggcca atatagcgaa accccatctt tactaaaaat acaaaaaaat
+     1981 tagccaggcg tggtggtaca tgcctgtaat cccagcactt tgggagacca aggtgggagg
+     2041 atgcttgagt tcaggagttt gagaccagcc tgggcaacat ggcaaaagcc catctctaca
+     2101 aaaaaacgca gaaattagct gacatggtag cgcacgcctg tagtcccagc tactcaggag
+     2161 gctaaggtgg gaggatcact tgagcctggg aggcagaggt tgcagtaagc tgagtaagcc
+     2221 aagatcatgc tattgcactc tagcctggat gacagagtga gaccttgtct caatgaaaaa
+     2281 gcagggggca ctgggagggg agaaccaaat gccctatcct ccagttctca gcatatagaa
+     2341 gggagctctc tcatctgcta gccactcctg cctcactgtg ccatgctttc tgtaatgcac
+     2401 tctgggtcca gggactgctt ggcaggaggt gggaagaaca agaagtttag ggccttccca
+     2461 gtttcttagg gcctgtctgg agagggaact agcgtttact gagtttttac gatgtgttac
+     2521 acaccatgta aagcccttta cctacattat ttcttatacc ccaaacagag agcaaataag
+     2581 tatccccatt ttttagtcac atagagttcc agagttgcca cagttacatc gcaaagtcag
+     2641 gatttgaatc cagtgcagac cgcaaacacc atggttttct ctccaaagca gagcagctcc
+     2701 agaggtggag gtgactggaa tgtcctagat tcagtgggac caggagctgg gggtgctagc
+     2761 agaggctctc atctccccag ggtcttgtca gtcagagtcc taaacccttc aattaactat
+     2821 ccctctaatc ccagctgaag cctgggtaat acctcccacc aagaggtatc tgtgtggaac
+     2881 ctggccctat ttagggatta ggtgatggag ataaatttcc atggcaaacg gccctcgtcc
+     2941 ccgttcgttt gcagagcaca acaatccaga ttaaggtaca gagtttgggt tttatttgga
+     3001 gattagttgg tattacaggt gatggtgata ccaaaaccca atgctgctat acctgcctcc
+     3061 atcccagatc tgtcaggttg tctccacagc cccacatcag agggcatcca atctgatctt
+     3121 tgtgaaaatt aaatcaacat aagccccaaa aaaaaaaaaa aaaaaaaaaa aaaaaaaaaa
+     3181 aaaaaaaaaa a
+//

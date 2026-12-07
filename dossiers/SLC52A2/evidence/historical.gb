@@ -1,0 +1,338 @@
+LOCUS       NM_024531               1900 bp    mRNA    linear   PRI 23-FEB-2019
+DEFINITION  Homo sapiens solute carrier family 52 member 2 (SLC52A2),
+            transcript variant 1, mRNA.
+ACCESSION   NM_024531
+VERSION     NM_024531.4
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (bases 1 to 1900)
+  AUTHORS   Tutino V, Defrancesco ML, Tolomeo M, DE Nunzio V, Lorusso D, Paleni
+            D, Caruso MG, Notarnicola M and Barile M.
+  TITLE     The Expression of Riboflavin Transporters in Human Colorectal
+            Cancer
+  JOURNAL   Anticancer Res. 38 (5), 2659-2667 (2018)
+   PUBMED   29715086
+  REMARK    GeneRIF: RFVT2 gene and protein expression levels were higher in
+            DLD-1 and HT-29 compared to Caco2 cells. In tumor tissues of
+            patients with CRC, RFVT2 gene expression levels were increased,
+            while protein expression was reduced, with a small reduction in
+            riboflavin amount.
+REFERENCE   2  (bases 1 to 1900)
+  AUTHORS   Nimmo GAM, Ejaz R, Cordeiro D, Kannu P and Mercimek-Andrews S.
+  TITLE     Riboflavin transporter deficiency mimicking mitochondrial myopathy
+            caused by complex II deficiency
+  JOURNAL   Am. J. Med. Genet. A 176 (2), 399-403 (2018)
+   PUBMED   29193829
+  REMARK    GeneRIF: Whole exome sequencing identified a homozygous likely
+            pathogenic variant in SCL52A3 (c.1223G>A; p.Gly408Asp). We report
+            two new patients with riboflavin transporter deficiency, caused by
+            mutations in two different riboflavin transporter genes.
+REFERENCE   3  (bases 1 to 1900)
+  AUTHORS   Babanejad M, Adeli OA, Nikzat N, Beheshtian M, Azarafra H,
+            Sadeghnia F, Mohseni M, Najmabadi H and Kahrizi K.
+  TITLE     SLC52A2 mutations cause SCABD2 phenotype: A second report
+  JOURNAL   Int. J. Pediatr. Otorhinolaryngol. 104, 195-199 (2018)
+   PUBMED   29287867
+  REMARK    GeneRIF: This is the second report of the genotype-phenotype
+            correlation between this syndrome named spinocerebellar ataxia with
+            blindness and deafness type 2 (SCABD2) and SLC52A2 gene.
+REFERENCE   4  (bases 1 to 1900)
+  AUTHORS   Manole A, Jaunmuktane Z, Hargreaves I, Ludtmann MHR, Salpietro V,
+            Bello OD, Pope S, Pandraud A, Horga A, Scalco RS, Li A, Ashokkumar
+            B, Lourenco CM, Heales S, Horvath R, Chinnery PF, Toro C, Singleton
+            AB, Jacques TS, Abramov AY, Muntoni F, Hanna MG, Reilly MM, Revesz
+            T, Kullmann DM, Jepson JEC and Houlden H.
+  TITLE     Clinical, pathological and functional characterization of
+            riboflavin-responsive neuropathy
+  JOURNAL   Brain 140 (11), 2820-2837 (2017)
+   PUBMED   29053833
+  REMARK    GeneRIF: Eight mutations in SLC52a2 were associated with
+            Brown-Vialetto-Van Laere syndrome.
+REFERENCE   5  (bases 1 to 1900)
+  AUTHORS   Yonezawa A and Inui K.
+  TITLE     Novel riboflavin transporter family RFVT/SLC52: identification,
+            nomenclature, functional characterization and genetic diseases of
+            RFVT/SLC52
+  JOURNAL   Mol. Aspects Med. 34 (2-3), 693-701 (2013)
+   PUBMED   23506902
+  REMARK    GeneRIF: summary of recent findings on the cloning, nomenclature,
+            functional characterization and genetic diseases of RFVT1/SLC52A1,
+            RFVT2/SLC52A2 and RFVT3/SLC52A3 [review]
+            Review article
+REFERENCE   6  (bases 1 to 1900)
+  AUTHORS   Yao Y, Yonezawa A, Yoshimatsu H, Masuda S, Katsura T and Inui K.
+  TITLE     Identification and comparative functional characterization of a new
+            human riboflavin transporter hRFT3 expressed in the brain
+  JOURNAL   J. Nutr. 140 (7), 1220-1226 (2010)
+   PUBMED   20463145
+REFERENCE   7  (bases 1 to 1900)
+  AUTHORS   Ericsson TA, Takeuchi Y, Templin C, Quinn G, Farhadian SF, Wood JC,
+            Oldmixon BA, Suling KM, Ishii JK, Kitagawa Y, Miyazawa T, Salomon
+            DR, Weiss RA and Patience C.
+  TITLE     Identification of receptors for pig endogenous retrovirus
+  JOURNAL   Proc. Natl. Acad. Sci. U.S.A. 100 (11), 6759-6764 (2003)
+   PUBMED   12740431
+REFERENCE   8  (bases 1 to 1900)
+  AUTHORS   Takeda S, Kadowaki S, Haga T, Takaesu H and Mitaku S.
+  TITLE     Identification of G protein-coupled receptor genes from the human
+            genome sequence
+  JOURNAL   FEBS Lett. 520 (1-3), 97-101 (2002)
+   PUBMED   12044878
+  REMARK    Erratum:[FEBS Lett 2002 Jul 17;523(1-3):257]
+REFERENCE   9  (bases 1 to 1900)
+  AUTHORS   Manole,A. and Houlden,H.
+  TITLE     Riboflavin Transporter Deficiency Neuronopathy
+  JOURNAL   (in) Adam MP, Ardinger HH, Pagon RA, Wallace SE, Bean LJH, Stephens
+            K and Amemiya A (Eds.);
+            GENEREVIEWS((R));
+            (1993)
+   PUBMED   26072523
+REFERENCE   10 (bases 1 to 1900)
+  AUTHORS   Bird,T.D.
+  TITLE     Hereditary Ataxia Overview
+  JOURNAL   (in) Adam MP, Ardinger HH, Pagon RA, Wallace SE, Bean LJH, Stephens
+            K and Amemiya A (Eds.);
+            GENEREVIEWS((R));
+            (1993)
+   PUBMED   20301317
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from AL560856.3, BC002917.2 and
+            BQ772207.1.
+
+            [WARNING] On Jun 2, 2019 this sequence was replaced by NM_024531.5.
+
+            On Dec 7, 2011 this sequence version replaced NM_024531.3.
+
+            Summary: This gene encodes a membrane protein which belongs to the
+            riboflavin transporter family. In humans, riboflavin must be
+            obtained by intestinal absorption because it cannot be synthesized
+            by the body. The water-soluble vitamin riboflavin is processed to
+            the coenzymes flavin mononucleotide (FMN) and flavin adenine
+            dinucleotide (FAD) which then act as intermediaries in many
+            cellular metabolic reactions. Paralogous members of the riboflavin
+            transporter gene family are located on chromosomes 17 and 20.
+            Unlike other members of this family, this gene has higher
+            expression in brain tissue than small intestine. Alternative
+            splicing of this gene results in multiple transcript variants
+            encoding the same protein. Mutations in this gene have been
+            associated with Brown-Vialetto-Van Laere syndrome 2 - an autosomal
+            recessive progressive neurologic disorder characterized by
+            deafness, bulbar dysfunction, and axial and limb hypotonia.
+            [provided by RefSeq, Jul 2012].
+
+            Transcript Variant: This variant (1) encodes isoform 1. Variants 1,
+            2, 3, 5, 6 and 7 encode the same isoform (1).
+
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+
+            ##Evidence-Data-START##
+            Transcript exon combination :: BC002917.2 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA1968189, SAMEA1968540
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+            COMPLETENESS: complete on the 3' end.
+PRIMARY     REFSEQ_SPAN         PRIMARY_IDENTIFIER PRIMARY_SPAN        COMP
+            1-48                AL560856.3         21-68
+            49-1873             BC002917.2         1-1825
+            1874-1900           BQ772207.1         1-27                c
+FEATURES             Location/Qualifiers
+     source          1..1900
+                     /organism="Homo sapiens"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:9606"
+                     /chromosome="8"
+                     /map="8q24.3"
+     gene            1..1900
+                     /gene="SLC52A2"
+                     /gene_synonym="BVVLS2; D15Ertd747e; GPCR41; GPR172A;
+                     hRFT3; PAR1; RFT3; RFVT2"
+                     /note="solute carrier family 52 member 2"
+                     /db_xref="GeneID:79581"
+                     /db_xref="HGNC:HGNC:30224"
+                     /db_xref="MIM:607882"
+     exon            1..168
+                     /gene="SLC52A2"
+                     /gene_synonym="BVVLS2; D15Ertd747e; GPCR41; GPR172A;
+                     hRFT3; PAR1; RFT3; RFVT2"
+                     /inference="alignment:Splign:2.1.0"
+     exon            169..408
+                     /gene="SLC52A2"
+                     /gene_synonym="BVVLS2; D15Ertd747e; GPCR41; GPR172A;
+                     hRFT3; PAR1; RFT3; RFVT2"
+                     /inference="alignment:Splign:2.1.0"
+     misc_feature    276..278
+                     /gene="SLC52A2"
+                     /gene_synonym="BVVLS2; D15Ertd747e; GPCR41; GPR172A;
+                     hRFT3; PAR1; RFT3; RFVT2"
+                     /note="upstream in-frame stop codon"
+     CDS             279..1616
+                     /gene="SLC52A2"
+                     /gene_synonym="BVVLS2; D15Ertd747e; GPCR41; GPR172A;
+                     hRFT3; PAR1; RFT3; RFVT2"
+                     /note="isoform 1 is encoded by transcript variant 1;
+                     putative G-protein coupled receptor GPCR41; porcine
+                     endogenous retrovirus A receptor 1; solute carrier family
+                     52 (riboflavin transporter), member 2; riboflavin
+                     transporter 3; PERV-A receptor 1; G protein-coupled
+                     receptor 172A; solute carrier family 52, riboflavin
+                     transporter, member 2"
+                     /codon_start=1
+                     /product="solute carrier family 52, riboflavin
+                     transporter, member 2 isoform 1"
+                     /protein_id="NP_078807.1"
+                     /db_xref="CCDS:CCDS6423.1"
+                     /db_xref="GeneID:79581"
+                     /db_xref="HGNC:HGNC:30224"
+                     /db_xref="MIM:607882"
+                     /translation="MAAPTPARPVLTHLLVALFGMGSWAAVNGIWVELPVVVKELPEG
+                     WSLPSYVSVLVALGNLGLLVVTLWRRLAPGKDEQVPIRVVQVLGMVGTALLASLWHHV
+                     APVAGQLHSVAFLALAFVLALACCASNVTFLPFLSHLPPRFLRSFFLGQGLSALLPCV
+                     LALVQGVGRLECPPAPINGTPGPPLDFLERFPASTFFWALTALLVASAAAFQGLLLLL
+                     PPPPSVPTGELGSGLQVGAPGAEEEVEESSPLQEPPSQAAGTTPGPDPKAYQLLSARS
+                     ACLLGLLAATNALTNGVLPAVQSFSCLPYGRLAYHLAVVLGSAANPLACFLAMGVLCR
+                     SLAGLGGLSLLGVFCGGYLMALAVLSPCPPLVGTSAGVVLVVLSWVLCLGVFSYVKVA
+                     ASSLLHGGGRPALLAAGVAIQVGSLLGAVAMFPPTSIYHVFHSRKDCADPCDS"
+     misc_feature    318..380
+                     /gene="SLC52A2"
+                     /gene_synonym="BVVLS2; D15Ertd747e; GPCR41; GPR172A;
+                     hRFT3; PAR1; RFT3; RFVT2"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9HAB3.1);
+                     transmembrane region"
+     misc_feature    417..479
+                     /gene="SLC52A2"
+                     /gene_synonym="BVVLS2; D15Ertd747e; GPCR41; GPR172A;
+                     hRFT3; PAR1; RFT3; RFVT2"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9HAB3.1);
+                     transmembrane region"
+     misc_feature    534..596
+                     /gene="SLC52A2"
+                     /gene_synonym="BVVLS2; D15Ertd747e; GPCR41; GPR172A;
+                     hRFT3; PAR1; RFT3; RFVT2"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9HAB3.1);
+                     transmembrane region"
+     misc_feature    612..674
+                     /gene="SLC52A2"
+                     /gene_synonym="BVVLS2; D15Ertd747e; GPCR41; GPR172A;
+                     hRFT3; PAR1; RFT3; RFVT2"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9HAB3.1);
+                     transmembrane region"
+     misc_feature    717..779
+                     /gene="SLC52A2"
+                     /gene_synonym="BVVLS2; D15Ertd747e; GPCR41; GPR172A;
+                     hRFT3; PAR1; RFT3; RFVT2"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9HAB3.1);
+                     transmembrane region"
+     misc_feature    864..926
+                     /gene="SLC52A2"
+                     /gene_synonym="BVVLS2; D15Ertd747e; GPCR41; GPR172A;
+                     hRFT3; PAR1; RFT3; RFVT2"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9HAB3.1);
+                     transmembrane region"
+     misc_feature    1107..1169
+                     /gene="SLC52A2"
+                     /gene_synonym="BVVLS2; D15Ertd747e; GPCR41; GPR172A;
+                     hRFT3; PAR1; RFT3; RFVT2"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9HAB3.1);
+                     transmembrane region"
+     misc_feature    1212..1274
+                     /gene="SLC52A2"
+                     /gene_synonym="BVVLS2; D15Ertd747e; GPCR41; GPR172A;
+                     hRFT3; PAR1; RFT3; RFVT2"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9HAB3.1);
+                     transmembrane region"
+     misc_feature    1293..1355
+                     /gene="SLC52A2"
+                     /gene_synonym="BVVLS2; D15Ertd747e; GPCR41; GPR172A;
+                     hRFT3; PAR1; RFT3; RFVT2"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9HAB3.1);
+                     transmembrane region"
+     misc_feature    1374..1436
+                     /gene="SLC52A2"
+                     /gene_synonym="BVVLS2; D15Ertd747e; GPCR41; GPR172A;
+                     hRFT3; PAR1; RFT3; RFVT2"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9HAB3.1);
+                     transmembrane region"
+     misc_feature    1488..1550
+                     /gene="SLC52A2"
+                     /gene_synonym="BVVLS2; D15Ertd747e; GPCR41; GPR172A;
+                     hRFT3; PAR1; RFT3; RFVT2"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9HAB3.1);
+                     transmembrane region"
+     exon            409..1279
+                     /gene="SLC52A2"
+                     /gene_synonym="BVVLS2; D15Ertd747e; GPCR41; GPR172A;
+                     hRFT3; PAR1; RFT3; RFVT2"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1280..1403
+                     /gene="SLC52A2"
+                     /gene_synonym="BVVLS2; D15Ertd747e; GPCR41; GPR172A;
+                     hRFT3; PAR1; RFT3; RFVT2"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1404..1887
+                     /gene="SLC52A2"
+                     /gene_synonym="BVVLS2; D15Ertd747e; GPCR41; GPR172A;
+                     hRFT3; PAR1; RFT3; RFVT2"
+                     /inference="alignment:Splign:2.1.0"
+ORIGIN
+        1 tcgggtcgtg gctgctgccg ggtcctgcgc gctccggact gaggtggcgt ccctgggccg
+       61 gacggcggtg tcccggcgtg gcgggaagcc ggcactggag cgggagcgca ctgggcgcgg
+      121 gaccgggagg cgcagggacc ggacggctcc cgagtcgccc acctgacgct agaagaagtc
+      181 ttcacttccc aggagagcca aagcgtgtct ggccctaggt gggaaaagaa ctggctgtga
+      241 cctttgccct gacctggaag ggcccagcct tgggctgaat ggcagcaccc acgcccgccc
+      301 gtccggtgct gacccacctg ctggtggctc tcttcggcat gggctcctgg gctgcggtca
+      361 atgggatctg ggtggagcta cctgtggtgg tcaaagagct tccagagggt tggagcctcc
+      421 cctcttacgt ctctgtgctt gtggctctgg ggaacctggg tctgctggtg gtgaccctct
+      481 ggaggaggct ggccccagga aaggacgagc aggtccccat ccgggtggtg caggtgctgg
+      541 gcatggtggg cacagccctg ctggcctctc tgtggcacca tgtggcccca gtggcaggac
+      601 agttgcattc tgtggccttc ttagcactgg cctttgtgct ggcactggca tgctgtgcct
+      661 cgaatgtcac tttcctgccc ttcttgagcc acctgccacc tcgcttctta cggtcattct
+      721 tcctgggtca aggcctgagt gccctgctgc cctgcgtgct ggccctagtg cagggtgtgg
+      781 gccgcctcga gtgcccgcca gcccccatca acggcacccc tggccccccg ctcgacttcc
+      841 ttgagcgttt tcccgccagc accttcttct gggcactgac tgcccttctg gtcgcttcag
+      901 ctgctgcctt ccagggtctt ctgctgctgt tgccgccacc accatctgta cccacagggg
+      961 agttaggatc aggcctccag gtgggagccc caggagcaga ggaagaggtg gaagagtcct
+     1021 caccactgca agagccacca agccaggcag caggcaccac ccctggtcca gaccctaagg
+     1081 cctatcagct tctatcagcc cgcagtgcct gcctgctggg cctgttggcc gccaccaacg
+     1141 cgctgaccaa tggcgtgctg cctgccgtgc agagcttttc ctgcttaccc tacgggcgtc
+     1201 tggcctacca cctggctgtg gtgctgggca gtgctgccaa tcccctggcc tgcttcctgg
+     1261 ccatgggtgt gctgtgcagg tccttggcag ggctgggcgg cctctctctg ctgggcgtgt
+     1321 tctgtggggg ctacctgatg gcgctggcag tcctgagccc ctgcccgccc ctggtgggca
+     1381 cctcggcggg ggtggtcctc gtggtgctgt cgtgggtgct gtgtcttggc gtgttctcct
+     1441 acgtgaaggt ggcagccagc tccctgctgc atggcggggg ccggccggca ttgctggcag
+     1501 ccggcgtggc catccaggtg ggctctctgc tcggcgctgt tgctatgttc cccccgacca
+     1561 gcatctatca cgtgttccac agcagaaagg actgtgcaga cccctgtgac tcctgagcct
+     1621 gggcaggtgg ggaccccgct ccccaacacc tgtctttccc tcaatgctgc caccatgcct
+     1681 gagtgcctgc agcccaggag gcccgcacac cggtacactc gtggacacct acacactcca
+     1741 taggagatcc tggctttcca gggtgggcaa gggcaaggag caggcttgga gccagggacc
+     1801 agtgggggct gtagggtaag cccctgagcc tgggacctac atgtggtttg cgtaataaaa
+     1861 catttgtatt taatgagttg gcattaaaaa aaaaaaaaaa
+//

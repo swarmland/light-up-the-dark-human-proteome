@@ -32,3 +32,15 @@ python3 scripts/check_dossiers.py
 ```
 
 Record independent findings in the relevant dossier’s review table.
+
+## Check recorded review coverage
+
+From the default branch, fetch the current hundred-dossier review checkout and audit its recorded review rows.
+
+```sh
+git fetch origin review/first-hundred-current
+python3 scripts/report_dossier_reviews.py --revision FETCH_HEAD --index FIRST-TEN-REVIEW.md
+python3 scripts/report_dossier_reviews.py --revision FETCH_HEAD
+```
+
+The report counts reviewer names whose linked commit matches the dossier outside its review table. It reports earlier scope, invalid rows, unavailable commit objects and missing tables. Confirm distinct scientific reviewers in Swarmland before granting milestone credit.

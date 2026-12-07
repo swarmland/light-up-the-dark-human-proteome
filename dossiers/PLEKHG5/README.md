@@ -27,5 +27,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [6c9c886129](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/6c9c886129d296cb34912e48f999b839f37c5a99) | Replayed seven exact requests and verified all 1,006 residues. Checked Phe647Ser, the purified-protein exchange assays and the distinct mouse and human motor neuron readouts. |
 | | | | |

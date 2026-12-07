@@ -25,5 +25,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [74b43aa062](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/74b43aa062f9d6ac4f8317cd4c1ad7755339f8d7) | Replayed seven exact requests and verified all 983 reference residues. Checked the patient marker panels and the distinct CD59 and CD73 linkage preparations against the primary papers. |
 | | | | |

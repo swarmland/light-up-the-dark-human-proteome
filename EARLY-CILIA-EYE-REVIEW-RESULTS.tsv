@@ -1,0 +1,52 @@
+dossier	record	source_url	result
+CYS1	identity.json	https://rest.uniprot.org/uniprotkb/Q717R9.json	identical
+CYS1	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q717R9	identical
+CYS1	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q717R9/	identical
+CYS1	atlas.json	https://www.proteinatlas.org/ENSG00000205795.json	identical
+CYS1	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000371234&species=9606&limit=10&required_score=400	identical
+CYS1	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001032237.1&rettype=fasta&retmode=text	outer whitespace only
+CYS1	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=34521872,41720266&retmode=json	identical
+CYS1	verifier		saved and fresh passed
+EYS	identity.json	https://rest.uniprot.org/uniprotkb/Q5T1H1.json	identical
+EYS	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q5T1H1	identical
+EYS	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q5T1H1/?page_size=200	identical
+EYS	atlas.json	https://www.proteinatlas.org/ENSG00000188107.json	identical
+EYS	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000359655&species=9606&limit=10&required_score=400	identical
+EYS	refseq.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001136272.1&rettype=fasta&retmode=text	outer whitespace only
+EYS	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001278938.1&rettype=fasta&retmode=text	outer whitespace only
+EYS	archive-coverage.json	https://ftp.ebi.ac.uk/pub/databases/alphafold/v6/UP000005640_9606_HUMAN_v6.tar	identical
+EYS	verifier		saved and fresh passed
+FAM161A	identity.json	https://rest.uniprot.org/uniprotkb/Q3B820.json	identical
+FAM161A	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q3B820	identical
+FAM161A	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q3B820/	identical
+FAM161A	atlas.json	https://www.proteinatlas.org/ENSG00000170264.json	identical
+FAM161A	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000385158&species=9606&limit=10&required_score=400	identical
+FAM161A	refseq.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_115556.2&rettype=fasta&retmode=text	outer whitespace only
+FAM161A	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=22791751,22940612,35709082&retmode=json	identical
+FAM161A	verifier		saved and fresh passed
+GRIFIN	identity.json	https://rest.uniprot.org/uniprotkb/A4D1Z8.json	identical
+GRIFIN	model.json	https://alphafold.ebi.ac.uk/api/prediction/A4D1Z8	identical
+GRIFIN	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/A4D1Z8/	identical
+GRIFIN	atlas.json	https://www.proteinatlas.org/ENSG00000275572.json	identical
+GRIFIN	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000481185&species=9606&limit=10&required_score=400	identical
+GRIFIN	refseq.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001381716.1&rettype=fasta&retmode=text	outer whitespace only
+GRIFIN	pdb-entry.json	https://data.rcsb.org/rest/v1/core/entry/5NMJ	identical
+GRIFIN	pdb-entity.json	https://data.rcsb.org/rest/v1/core/polymer_entity/5NMJ/1	identical
+GRIFIN	pdb-lactose.json	https://data.rcsb.org/rest/v1/core/branched_entity/5NMJ/2	identical
+GRIFIN	verifier		saved and fresh passed
+IMPG2	identity.json	https://rest.uniprot.org/uniprotkb/Q9BZV3.json	identical
+IMPG2	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q9BZV3	identical
+IMPG2	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q9BZV3/	identical
+IMPG2	atlas.json	https://www.proteinatlas.org/ENSG00000081148.json	identical
+IMPG2	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000193391&species=9606&limit=10&required_score=400	identical
+IMPG2	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_057331.2&rettype=fasta&retmode=text	outer whitespace only
+IMPG2	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=36109576,36206764&retmode=json	identical
+IMPG2	verifier		saved and fresh passed
+LCA5	identity.json	https://rest.uniprot.org/uniprotkb/Q86VQ0.json	identical
+LCA5	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q86VQ0	identical
+LCA5	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q86VQ0/	identical
+LCA5	atlas.json	https://www.proteinatlas.org/ENSG00000135338.json	identical
+LCA5	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000376686&species=9606&limit=10&required_score=400	identical
+LCA5	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_859065.2&rettype=fasta&retmode=text	outer whitespace only
+LCA5	studies.xml	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=17546029,21606596&retmode=xml	identical
+LCA5	verifier		saved and fresh passed

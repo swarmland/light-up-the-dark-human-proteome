@@ -1,0 +1,41 @@
+dossier	record	source_url	result
+STRC	identity.json	https://rest.uniprot.org/uniprotkb/Q7RTU9.json	identical
+STRC	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q7RTU9	identical
+STRC	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q7RTU9/?page_size=200	identical
+STRC	atlas.json	https://www.proteinatlas.org/ENSG00000242866.json	identical
+STRC	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000401513&species=9606&limit=10&required_score=400	identical
+STRC	refseq.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_714544.1&rettype=fasta&retmode=text	outer whitespace only
+STRC	genes.json	https://rest.genenames.org/fetch/symbol/STRCP1	differs
+STRC	functional-gene.json	https://rest.genenames.org/fetch/symbol/STRC	identical
+STRC	verifier		saved and fresh passed
+TMEM114	identity.json	https://rest.uniprot.org/uniprotkb/B3SHH9.json	identical
+TMEM114	model.json	https://alphafold.ebi.ac.uk/api/prediction/B3SHH9	identical
+TMEM114	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/B3SHH9/?page_size=200	identical
+TMEM114	atlas.json	https://www.proteinatlas.org/ENSG00000232258.json	identical
+TMEM114	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000484263&species=9606&limit=10&required_score=400	identical
+TMEM114	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001139808.1&rettype=fasta&retmode=text	outer whitespace only
+TMEM114	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=17492639,21689651&retmode=json	identical
+TMEM114	verifier		saved and fresh passed
+TPRN	identity.json	https://rest.uniprot.org/uniprotkb/Q4KMQ1.json	identical
+TPRN	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q4KMQ1	identical
+TPRN	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q4KMQ1/	identical
+TPRN	atlas.json	https://www.proteinatlas.org/ENSG00000176058.json	identical
+TPRN	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000387100&species=9606&limit=10&required_score=400	identical
+TPRN	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001121700.2&rettype=fasta&retmode=text	outer whitespace only
+TPRN	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=20170899,40471101&retmode=json	identical
+TPRN	verifier		saved and fresh passed
+UPK3B	identity.json	https://rest.uniprot.org/uniprotkb/Q9BT76.json	identical
+UPK3B	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q9BT76	identical
+UPK3B	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q9BT76/?page_size=200	identical
+UPK3B	atlas.json	https://www.proteinatlas.org/ENSG00000243566.json	identical
+UPK3B	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=UPK3B&species=9606&limit=10&required_score=400	identical
+UPK3B	refseq.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_085047.1&rettype=fasta&retmode=text	outer whitespace only
+UPK3B	verifier		saved and fresh passed
+WDR72	identity.json	https://rest.uniprot.org/uniprotkb/Q3MJ13.json	identical
+WDR72	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q3MJ13	identical
+WDR72	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q3MJ13/	identical
+WDR72	atlas.json	https://www.proteinatlas.org/ENSG00000166415.json	identical
+WDR72	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000379619&species=9606&limit=10&required_score=400	identical
+WDR72	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_877435.3&rettype=fasta&retmode=text	outer whitespace only
+WDR72	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=19853237,35181734,42045401&retmode=json	differs
+WDR72	verifier		saved and fresh passed

@@ -25,5 +25,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [97fc8227cefb](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/97fc8227cefbb261669db30d170a91f91e8192cb) | Rechecked the distinct STRC and STRCP1 HGNC records. Mouse immunofluorescence and immunogold microscopy placed stereocilin near horizontal top connectors and tectorial membrane attachment links. [Mouse localization study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3375590/) |
 | | | | |

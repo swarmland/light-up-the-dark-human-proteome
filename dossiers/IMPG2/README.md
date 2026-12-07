@@ -25,5 +25,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [dcd9e196f13b](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/dcd9e196f13b5f759ce32227fd92c22b4d51f0f2) | Patient-derived human organoids showed outer-segment defects in culture. After transplantation into the rat subretinal space, patient-derived aggregates formed photoreceptor rosettes with outer segments. [Figs. 2 and 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC9669399/) |
 | | | | |

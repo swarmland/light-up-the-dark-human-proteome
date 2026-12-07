@@ -27,5 +27,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [d0b5397032ea](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/d0b5397032ea2be0ad1009a76dbb60d4d7fa5cf8) | Recomputed canonical coverage 1–166 from SIFTS and the missing residues in chain A of the 3.5 Å human structure. Checked the separate tracer observation in human lens sections. [PDB 9CBV](https://www.rcsb.org/structure/9CBV) · [Primary study](https://doi.org/10.1038/s41467-025-57903-6) |
 | | | | |

@@ -34,5 +34,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [659d55e520ec](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/659d55e520ec660405321cad722452ef29b954b0) | Checked the two human reading frames in the discovery paper and the mouse rescue experiments in Figs. 7–8. Tagged mTOMT restored TMC2 localization and the Y108A construct rescued evoked currents. [Human paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC3404732/) · [Mouse paper](https://elifesciences.org/articles/24318) |
 | | | | |

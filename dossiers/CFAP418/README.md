@@ -30,5 +30,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [cef647c62e54](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/cef647c62e54d19c7eca8217abd6125072e6a49d) | Control and knockout mouse photoreceptors showed similar staining with the antibody used in the earlier study. Fig. 9 reports the separate tagged-protein imaging in mice and endogenous immunoblotting in rat retinal sections. [Mouse and rat study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5884456/) |
 | | | | |

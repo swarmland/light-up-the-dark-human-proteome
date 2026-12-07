@@ -27,5 +27,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [b9a1015498f7](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/b9a1015498f726a748268b33cfe2d850d47e3626) | The c.318+5G>A human splice-donor variant lacked the normal splice product in the collecting-duct cell minigene assay. [Fig. 6](https://pmc.ncbi.nlm.nih.gov/articles/PMC8440558/) |
 | | | | |

@@ -25,5 +25,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [f3908cc09b28](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/f3908cc09b2808d45cccba8bb93bf9157c3aa358) | The canonical sequence places the cleavage boundary at Asp433–Gly434. Fig. 4 and Table 1 measure binding of two human tail fragments to bovine lens lipids by surface plasmon resonance. [Primary study](https://pmc.ncbi.nlm.nih.gov/articles/PMC10297038/) |
 | | | | |

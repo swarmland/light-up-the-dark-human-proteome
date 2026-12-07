@@ -27,5 +27,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [d5db5eb0416a](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/d5db5eb0416a64da7ed8d496631af9d45efcc418) | The mouse tracer study found similar initial apical HRP staining and delayed clearance with little LAMP1 overlap in knockout ameloblasts. [Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC8857301/) |
 | | | | |

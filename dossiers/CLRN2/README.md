@@ -26,5 +26,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [c458fc90c904](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/c458fc90c904ad7638f5d2879c30166822f85d43) | The human c.494C>A reporter yielded 23 normally spliced and three intron-retaining clones in the reported series. These counts come from cloned amplicons in an exon-trap assay. [Fig. 3 and Supplementary Fig. S3](https://pmc.ncbi.nlm.nih.gov/articles/PMC8099798/) |
 | | | | |

@@ -26,5 +26,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [4492904b6047](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/4492904b6047665a246d19c247e0f2a2feb11155) | SILAC affinity purification in HEK293T cells compared reference lebercilin with p.Gln279Ter and p.Pro493ThrfsTer1. The mutant isolates lost the IFT associations recovered with the reference bait. [Fig. 1](https://doi.org/10.1172/JCI45627) |
 | | | | |

@@ -1,8 +1,10 @@
 """Check dossier values against a directory of downloaded source responses."""
 
 import json
+import re
 import sys
 from pathlib import Path
+from xml.etree import ElementTree
 
 root = Path(sys.argv[1])
 
@@ -39,4 +41,16 @@ partners = record("partners")
 assert len(partners) == 10 and all(row["escore"] == 0 for row in partners)
 top = max(partners, key=lambda row: row["score"])
 assert (top["preferredName_B"], top["score"]) == ("KRTAP7-1", 0.958)
-print("Verified sequence identity, model confidence, family boundaries, skin RNA and association scores.")
+
+hair_root = (root / "hair-root-cdna.gb").read_text()
+assert re.search(r"^VERSION\s+AB096957\.1\s*$", hair_root, re.MULTILINE)
+assert '/db_xref="taxon:9606"' in hair_root
+assert '/tissue_type="hair roots"' in hair_root and '/gene="KRTAP20-2"' in hair_root
+assert '/protein_id="BAE46372.1"' in hair_root
+translation = re.search(r'/translation="([^"]+)"', hair_root)
+assert translation and "".join(translation.group(1).split()) == sequence, "Hair-root cDNA translation"
+
+follicle_study, = ElementTree.parse(root / "follicle-study.xml").findall("./PubmedArticle")
+assert follicle_study.findtext("./MedlineCitation/PMID") == "12359730"
+assert follicle_study.findtext("./PubmedData/ArticleIdList/ArticleId[@IdType='doi']") == "10.1074/jbc.M206422200"
+print("Verified canonical sequence, hair-root cDNA, model confidence, family boundaries, expression and associations.")

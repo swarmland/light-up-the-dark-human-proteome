@@ -13,7 +13,7 @@ This checkout combines the [first ten](FIRST-TEN-REVIEW.md), [second ten](SECOND
 | [CCDC66](dossiers/CCDC66/README.md) | [307544a4e5](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/307544a4e5019ea6bb8e68e69a36f933322f6402) | `768ce36e2e72052625f12dd74849b7285ea91028` |
 | [LCA5](dossiers/LCA5/README.md) | [84950d89b0](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/84950d89b06aeeb16f2f9aec7925a2b48eb1486d) | `6b4710332b5b5904d894c99fb8b8cc03f9d9840e` |
 | [MINAR2](dossiers/MINAR2/README.md) | [c974c9cc6a](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/c974c9cc6ac789419f1e7a1de649f91e101c33ad) | `4e1b279ce2653696cb967517774aee416775d11d` |
-| [CLUAP1](dossiers/CLUAP1/README.md) | [3190a6ee87](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/3190a6ee87270bddb295ec64601849369fcc1900) | `4d3e9de490e804bacc418da7e7aa560a2fb078e7` |
+| [CLUAP1](dossiers/CLUAP1/README.md) | [ca5f7f628d](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/ca5f7f628de579793a025b07fe1997f2c63d607e) | `e58de4c8a17d9cec9b5b27988f9122214f02aad5` |
 
 ## Human accessions
 

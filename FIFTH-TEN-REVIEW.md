@@ -5,7 +5,7 @@ This checkout combines the [first ten](FIRST-TEN-REVIEW.md), [second ten](SECOND
 | Dossier | Source revision | Dossier tree |
 | --- | --- | --- |
 | [FAM151B](dossiers/FAM151B/README.md) | [81916b05e6](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/81916b05e69526633a24954aa4bef9c8c60d308d) | `5c4895ee631d03627ab21184943ae1c22d02bbd6` |
-| [RAX2](dossiers/RAX2/README.md) | [9c86be254b](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/9c86be254bbbf3afe5fd2454e4f7eecd3bac3f2e) | `d2b955adb96318cfc9d1505950263b9a5ed14f09` |
+| [RAX2](dossiers/RAX2/README.md) | [ca5f7f628d](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/ca5f7f628de579793a025b07fe1997f2c63d607e) | `207d6d685fc848e894c7afde824d986a1896b30d` |
 | [ELMOD3](dossiers/ELMOD3/README.md) | [429f8586cc](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/429f8586cc5d427cfdf6542a91ad827c2bdc3697) | `f814e86080448608c2b8a50dad8898e7dea68d84` |
 | [ACP4](dossiers/ACP4/README.md) | [433835ed17](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/433835ed173cc68d92e085f32ed0cad6234b758f) | `9f1547998d170abf2e89eaceb1425e37f19deb8a` |
 | [CSGALNACT1](dossiers/CSGALNACT1/README.md) | [b1cd0a7378](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/b1cd0a737808051991ce099b105217a753e38f2f) | `7f52c68e46788724077aa9d27278adc0f56cc01b` |

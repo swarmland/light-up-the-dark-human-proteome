@@ -1,0 +1,431 @@
+LOCUS       NM_015072               4773 bp    mRNA    linear   PRI 18-AUG-2018
+DEFINITION  Homo sapiens tubulin tyrosine ligase like 5 (TTLL5), mRNA.
+ACCESSION   NM_015072 XM_495998
+VERSION     NM_015072.4
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (bases 1 to 4773)
+  AUTHORS   Dias MS, Hamel CP, Meunier I, Varin J, Blanchard S, Boyard F, Sahel
+            JA and Zeitz C.
+  TITLE     Novel splice-site mutation in TTLL5 causes cone dystrophy in a
+            consanguineous family
+  JOURNAL   Mol. Vis. 23, 131-139 (2017)
+   PUBMED   28356705
+  REMARK    GeneRIF: in a study of 3 family members from 2 generations,
+            identified in a previously misdiagnosed incomplete congenital
+            stationary night blindness (icCSNB) case a splice-site mutation in
+            intron 3 of TTLL5 (c.182-3_182-1delinsAA); reinvestigation of the
+            clinical data corrected the diagnosis to cone dystrophy
+REFERENCE   2  (bases 1 to 4773)
+  AUTHORS   Bedoni N, Haer-Wigman L, Vaclavik V, Tran VH, Farinelli P, Balzano
+            S, Royer-Bertrand B, El-Asrag ME, Bonny O, Ikonomidis C, Litzistorf
+            Y, Nikopoulos K, Yioti GG, Stefaniotou MI, McKibbin M, Booth AP,
+            Ellingford JM, Black GC, Toomes C, Inglehearn CF, Hoyng CB, Bax N,
+            Klaver CC, Thiadens AA, Murisier F, Schorderet DF, Ali M, Cremers
+            FP, Andreasson S, Munier FL and Rivolta C.
+  TITLE     Mutations in the polyglutamylase gene TTLL5, expressed in
+            photoreceptor cells and spermatozoa, are associated with cone-rod
+            degeneration and reduced male fertility
+  JOURNAL   Hum. Mol. Genet. 25 (20), 4546-4555 (2016)
+   PUBMED   28173158
+  REMARK    GeneRIF: 5 homozygous variants [p.(Asp594fs), p.(Gln117*),
+            p.(Met712fs), p.(Ile756Phe) and p.(Glu543Lys)] in TTLL5, in 8
+            patients from 6 families were identified. 2 male patients carrying
+            truncating TTLL5 variants also displayed a reduction in sperm
+            motility and infertility, whereas those carrying missense changes
+            were fertile. TTLL has multiple viable isoforms, being highly
+            expressed in retina, testis and spermatozoon flagellum.
+REFERENCE   3  (bases 1 to 4773)
+  AUTHORS   Sun X, Park JH, Gumerson J, Wu Z, Swaroop A, Qian H, Roll-Mecak A
+            and Li T.
+  TITLE     Loss of RPGR glutamylation underlies the pathogenic mechanism of
+            retinal dystrophy caused by TTLL5 mutations
+  JOURNAL   Proc. Natl. Acad. Sci. U.S.A. 113 (21), E2925-E2934 (2016)
+   PUBMED   27162334
+REFERENCE   4  (bases 1 to 4773)
+  AUTHORS   Sergouniotis PI, Chakarova C, Murphy C, Becker M, Lenassi E, Arno
+            G, Lek M, MacArthur DG, Bhattacharya SS, Moore AT, Holder GE,
+            Robson AG, Wolfrum U, Webster AR and Plagnol V.
+  CONSRTM   UCL-Exomes Consortium
+  TITLE     Biallelic variants in TTLL5, encoding a tubulin glutamylase, cause
+            retinal dystrophy
+  JOURNAL   Am. J. Hum. Genet. 94 (5), 760-769 (2014)
+   PUBMED   24791901
+  REMARK    GeneRIF: this study has performed exome sequencing in 28
+            individuals with a similar disease phenotype and subsequently used
+            a casecontrol approach to identify mutations in TTLL5 as a cause of
+            recessive retinal dystrophy.
+REFERENCE   5  (bases 1 to 4773)
+  AUTHORS   Dichgans M, Malik R, Konig IR, Rosand J, Clarke R, Gretarsdottir S,
+            Thorleifsson G, Mitchell BD, Assimes TL, Levi C, O'Donnell CJ,
+            Fornage M, Thorsteinsdottir U, Psaty BM, Hengstenberg C, Seshadri
+            S, Erdmann J, Bis JC, Peters A, Boncoraglio GB, Marz W, Meschia JF,
+            Kathiresan S, Ikram MA, McPherson R, Stefansson K, Sudlow C, Reilly
+            MP, Thompson JR, Sharma P, Hopewell JC, Chambers JC, Watkins H,
+            Rothwell PM, Roberts R, Markus HS, Samani NJ, Farrall M and
+            Schunkert H.
+  CONSRTM   METASTROKE Consortium; CARDIoGRAM Consortium; C4D Consortium;
+            International Stroke Genetics Consortium
+  TITLE     Shared genetic susceptibility to ischemic stroke and coronary
+            artery disease: a genome-wide analysis of common variants
+  JOURNAL   Stroke 45 (1), 24-36 (2014)
+   PUBMED   24262325
+  REMARK    Review article
+REFERENCE   6  (bases 1 to 4773)
+  AUTHORS   Prakash T, Sharma VK, Adati N, Ozawa R, Kumar N, Nishida Y,
+            Fujikake T, Takeda T and Taylor TD.
+  TITLE     Expression of conjoined genes: another mechanism for gene
+            regulation in eukaryotes
+  JOURNAL   PLoS ONE 5 (10), e13284 (2010)
+   PUBMED   20967262
+REFERENCE   7  (bases 1 to 4773)
+  AUTHORS   He Y, Blackford JA Jr, Kohn EC and Simons SS Jr.
+  TITLE     STAMP alters the growth of transformed and ovarian cancer cells
+  JOURNAL   BMC Cancer 10, 128 (2010)
+   PUBMED   20374646
+  REMARK    GeneRIF: This study indicates that a physiological function of
+            STAMP in several settings is to modify cell growth rates in a
+            manner that can be independent of steroid hormones.
+REFERENCE   8  (bases 1 to 4773)
+  AUTHORS   van Dijk J, Miro J, Strub JM, Lacroix B, van Dorsselaer A, Edde B
+            and Janke C.
+  TITLE     Polyglutamylation is a post-translational modification with a broad
+            range of substrates
+  JOURNAL   J. Biol. Chem. 283 (7), 3915-3922 (2008)
+   PUBMED   18045879
+REFERENCE   9  (bases 1 to 4773)
+  AUTHORS   He Y and Simons SS Jr.
+  TITLE     STAMP, a novel predicted factor assisting TIF2 actions in
+            glucocorticoid receptor-mediated induction and repression
+  JOURNAL   Mol. Cell. Biol. 27 (4), 1467-1485 (2007)
+   PUBMED   17116691
+  REMARK    GeneRIF: STAMP is an important new, downstream component of GR
+            action in both gene activation and gene repression.
+REFERENCE   10 (bases 1 to 4773)
+  AUTHORS   Janke C, Rogowski K, Wloga D, Regnard C, Kajava AV, Strub JM,
+            Temurak N, van Dijk J, Boucher D, van Dorsselaer A, Suryavanshi S,
+            Gaertig J and Edde B.
+  TITLE     Tubulin polyglutamylase enzymes are members of the TTL domain
+            protein family
+  JOURNAL   Science 308 (5729), 1758-1762 (2005)
+   PUBMED   15890843
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from DA195275.1, BC136472.1,
+            AY237126.1 and GD137472.1.
+            This sequence is a reference standard in the RefSeqGene project.
+
+            [WARNING] On Nov 23, 2018 this sequence was replaced by
+            NM_015072.5.
+
+            On Mar 5, 2010 this sequence version replaced NM_015072.3.
+
+            Summary: This gene encodes a member of the tubulin tyrosine ligase
+            like protein family. This protein interacts with two glucocorticoid
+            receptor coactivators, transcriptional intermediary factor 2 and
+            steroid receptor coactivator 1. This protein may function as a
+            coregulator of glucocorticoid receptor mediated gene induction and
+            repression. This protein may also function as an alpha tubulin
+            polyglutamylase.[provided by RefSeq, Feb 2010].
+
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+
+            ##Evidence-Data-START##
+            Transcript exon combination :: SRR1803615.61814.1, AY237126.1
+                                           [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA1965299, SAMEA1966682
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+            COMPLETENESS: complete on the 3' end.
+PRIMARY     REFSEQ_SPAN         PRIMARY_IDENTIFIER PRIMARY_SPAN        COMP
+            1-110               DA195275.1         1-110
+            111-4223            BC136472.1         1-4113
+            4224-4753           AY237126.1         4154-4683
+            4754-4773           GD137472.1         70-89
+FEATURES             Location/Qualifiers
+     source          1..4773
+                     /organism="Homo sapiens"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:9606"
+                     /chromosome="14"
+                     /map="14q24.3"
+     gene            1..4773
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /note="tubulin tyrosine ligase like 5"
+                     /db_xref="GeneID:23093"
+                     /db_xref="HGNC:HGNC:19963"
+                     /db_xref="MIM:612268"
+     exon            1..180
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     exon            181..349
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     misc_feature    258..260
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /note="upstream in-frame stop codon"
+     CDS             276..4121
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /note="SRC1 and TIF2 associated binding protein; SRC1 and
+                     TIF2-associated modulatory protein; tubulin tyrosine
+                     ligase-like family, member 5"
+                     /codon_start=1
+                     /product="tubulin polyglutamylase TTLL5"
+                     /protein_id="NP_055887.3"
+                     /db_xref="CCDS:CCDS32124.1"
+                     /db_xref="GeneID:23093"
+                     /db_xref="HGNC:HGNC:19963"
+                     /db_xref="MIM:612268"
+                     /translation="MPIVMARDLEETASSSEDEEVISQEDHPCIMWTGGCRRIPVLVF
+                     HADAILTKDNNIRVIGERYHLSYKIVRTDSRLVRSILTAHGFHEVHPSSTDYNLMWTG
+                     SHLKPFLLRTLSEAQKVNHFPRSYELTRKDRLYKNIIRMQHTHGFKAFHILPQTFLLP
+                     AEYAEFCNSYSKDRGPWIVKPVASSRGRGVYLINNPNQISLEENILVSRYINNPLLID
+                     DFKFDVRLYVLVTSYDPLVIYLYEEGLARFATVRYDQGAKNIRNQFMHLTNYSVNKKS
+                     GDYVSCDDPEVEDYGNKWSMSAMLRYLKQEGRDTTALMAHVEDLIIKTIISAELAIAT
+                     ACKTFVPHRSSCFELYGFDVLIDSTLKPWLLEVNLSPSLACDAPLDLKIKASMISDMF
+                     TVVGFVCQDPAQRASTRPIYPTFESSRRNPFQKPQRCRPLSASDAEMKNLVGSAREKG
+                     PGKLGGSVLGLSMEEIKVLRRVKEENDRRGGFIRIFPTSETWEIYGSYLEHKTSMNYM
+                     LATRLFQDRMTADGAPELKIESLNSKAKLHAALYERKLLSLEVRKRRRRSSRLRAMRP
+                     KYPVITQPAEMNVKTETESEEEEEVALDNEDEEQEASQEESAGFLRENQAKYTPSLTA
+                     LVENTPKENSMKVREWNNKGGHCCKLETQELEPKFNLMQILQDNGNLSKMQARIAFSA
+                     YLQHVQIRLMKDSGGQTFSASWAAKEDEQMELVVRFLKRASNNLQHSLRMVLPSRRLA
+                     LLERRRILAHQLGDFIIVYNKETEQMAEKKSKKKVEEEEEDGVNMENFQEFIRQASEA
+                     ELEEVLTFYTQKNKSASVFLGTHSKISKNNNNYSDSGAKGDHPETIMEEVKIKPPKQQ
+                     QTTEIHSDKLSRFTTSAEKEAKLVYSNSSSGPTATLQKIPNTHLSSVTTSDLSPGPCH
+                     HSSLSQIPSAIPSMPHQPTILLNTVSASASPCLHPGAQNIPSPTGLPRCRSGSHTIGP
+                     FSSFQSAAHIYSQKLSRPSSAKAGSCYLNKHHSGIAKTQKEGEDASLYSKRYNQSMVT
+                     AELQRLAEKQAARQYSPSSHINLLTQQVTNLNLATGIINRSSASAPPTLRPIISPSGP
+                     TWSTQSDPQAPENHSSSPGSRSLQTGGFAWEGEVENNVYSQATGVVPQHKYHPTAGSY
+                     QLQFALQQLEQQKLQSRQLLDQSRARHQAIFGSQTLPNSNLWTMNNGAGCRISSATAS
+                     GQKPTTLPQKVVPPPSSCASLVPKPPPNHEQVLRRATSQKASKGSSAEGQLNGLQSSL
+                     NPAAFVPITSSTDPAHTKI"
+     misc_feature    1407..1739
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q6EMB2.3);
+                     Region: c-MTBD region. {ECO:0000269|PubMed:25959773}"
+     exon            350..456
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     exon            457..539
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     exon            540..646
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     exon            647..777
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     exon            778..860
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     exon            861..930
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     exon            931..1015
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1016..1117
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1118..1209
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1210..1317
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1318..1399
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1400..1461
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1462..1556
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1557..1670
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1671..1762
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1763..1825
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1826..1983
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1984..2290
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2291..2411
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2412..2558
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2559..2662
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2663..2790
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2791..2877
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2878..3261
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     exon            3262..3446
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     exon            3447..3601
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     exon            3602..3797
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     exon            3798..4015
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     exon            4016..4098
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     exon            4099..4757
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+                     /inference="alignment:Splign:2.1.0"
+     polyA_site      4504
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+     regulatory      4734..4739
+                     /regulatory_class="polyA_signal_sequence"
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+     polyA_site      4757
+                     /gene="TTLL5"
+                     /gene_synonym="CORD19; KIAA0998; STAMP"
+ORIGIN
+        1 agctgagcgt tatgagcgcc tgcgcagtgg ctccgagcgg gcggttgctt gttggttgtt
+       61 gtagtaaccg gggaagcagc cgtcggcggc tgccctgagc cttcctgggg aaggaggagg
+      121 gaggtaggcg cagagcgcgg tccacgcctg ctcgccccga accatgggaa gatgagacag
+      181 gaatctgtgc catccaaatt gcttgatcca gtgaatctgc taggaaaggt ctctgaggcc
+      241 cccgtctgct gactgcatga caaaccctaa aggaaatgcc aatcgtgatg gcccgggacc
+      301 tggaggaaac agcatcatcc tcagaggatg aggaggtcat aagtcaagag gatcatccat
+      361 gcatcatgtg gactggaggc tgcaggagaa ttccagtttt ggtattccat gccgacgcta
+      421 ttcttacaaa ggacaacaat attagagtaa ttggagaacg ttatcatttg tcttataaga
+      481 ttgtacgaac ggacagtcgc ctagtacgca gcattctgac agcccatgga tttcatgaag
+      541 ttcacccaag cagcactgac tataacctaa tgtggacagg atcccacctg aagcccttct
+      601 tactgcgcac cctctctgaa gcacaaaaag ttaatcactt tcccaggtct tatgaactta
+      661 cccggaagga ccgactgtac aaaaacatta ttcgaatgca gcatacacat ggattcaagg
+      721 cttttcacat cctcccccag accttcctcc tgccagctga gtacgcggaa ttttgtaatt
+      781 catattcgaa ggaccgggga ccttggatag taaaaccagt ggcatcttca agggggcggg
+      841 gcgtctacct gatcaacaat ccaaaccaga tctccctgga agagaacatt ttggtctccc
+      901 gttacattaa caaccccctg ctcatagatg atttcaagtt tgacgtgcgc ctctatgtgc
+      961 tcgtgacttc ctatgatcct cttgtcatct atctctatga agaaggattg gctaggtttg
+     1021 caactgtgcg atatgatcaa ggagccaaga acattcggaa ccagttcatg catctgacaa
+     1081 actacagtgt caacaagaaa agtggagatt acgtcagttg tgacgatcca gaagtggagg
+     1141 attatggaaa caaatggagc atgagtgcta tgcttaggta cctgaaacaa gaaggcagag
+     1201 atacaaccgc attgatggcc catgtagaag acctgatcat taagactata atctctgctg
+     1261 aactagctat tgctactgcc tgtaaaacct ttgttcctca tcgcagcagt tgttttgaac
+     1321 tctatggctt tgacgtgctc atagattcta ctctgaagcc atggttgttg gaagtgaatc
+     1381 tctctccttc tttggcctgt gatgcgcctc tggacctaaa gattaaagcc agtatgattt
+     1441 cagatatgtt cactgttgta ggatttgtgt gccaagatcc tgcccagcgg gcatcaactc
+     1501 ggccaattta tcccaccttt gagtcttcca ggcgaaaccc tttccagaaa cctcagcgtt
+     1561 gccgtccact ctctgccagt gatgcggaaa tgaaaaacct cgtgggctca gcccgggaga
+     1621 aagggccagg gaagttgggt ggttctgtgc ttggtctgtc aatggaggag atcaaagttt
+     1681 tacgaagggt gaaggaggag aatgatcggc gaggtggatt tattcgcata tttcctacat
+     1741 ctgagacatg ggaaatatat gggtcctacc tcgagcataa gacctcaatg aactatatgc
+     1801 tggcaacacg cctcttccag gacagaatga ctgctgatgg agcgccagaa ttgaagatag
+     1861 agagtctgaa ttcaaaggcc aagctgcatg ctgcacttta cgagaggaag ctcctgtctc
+     1921 tggaggtgcg aaaacgtaga cgacggagta gcagattgag ggcaatgagg ccaaaatacc
+     1981 cagtgattac ccaaccagct gaaatgaatg ttaaaactga gacagagagt gaagaggagg
+     2041 aagaagtcgc attagataat gaagatgaag aacaggaggc ttcccaggag gagtctgcag
+     2101 gatttcttag agaaaatcaa gccaaatata caccctcatt gacagctttg gtagaaaata
+     2161 cacccaaaga aaattccatg aaagttcgtg aatggaataa taaaggtgga cactgctgca
+     2221 aacttgagac tcaggagcta gagcctaaat ttaacctgat gcagattctt caagataatg
+     2281 gcaatcttag caaaatgcag gcccgaatag cattctctgc ctatctccag catgttcaaa
+     2341 ttcgcctgat gaaagacagt ggcggtcaga cgttcagtgc cagttgggct gccaaagagg
+     2401 atgaacagat ggagctggtt gttcgtttcc tcaagcgagc atcaaataac ctccagcatt
+     2461 cactgaggat ggtattaccc agtcgacgat tggcacttct ggaacgcaga agaatcctgg
+     2521 cccaccagct gggtgacttt atcattgtat acaacaagga aacagaacaa atggctgaaa
+     2581 agaaatcaaa gaagaaagtt gaggaagaag aggaagatgg ggtgaatatg gaaaactttc
+     2641 aggagttcat cagacaagca agtgaggctg aactggagga ggtgttgact ttttataccc
+     2701 aaaagaacaa gtctgctagt gtcttcctgg ggactcactc taaaatttct aagaacaaca
+     2761 acaattattc tgatagtggg gcaaaaggtg atcaccctga gactataatg gaagaagtga
+     2821 aaataaagcc acctaaacag caacagacga cagaaattca ttctgataaa ttatctcgat
+     2881 ttaccacttc agcagaaaaa gaggcaaaat tagtttatag caattcctcc tctggtccta
+     2941 ctgctactct gcagaaaatt cccaacaccc atttgtcatc tgttacaacc tctgacctct
+     3001 ctccagggcc ttgccaccat tcttctttat ctcaaattcc ttcagctatc cccagcatgc
+     3061 ctcaccagcc aacaatttta ctgaacacag tctctgccag tgcttctccc tgcctacatc
+     3121 ccggggcaca gaacatccca agccctactg gcctgccacg ctgtcgatca ggaagtcaca
+     3181 ccattggtcc cttttcttcc ttccaaagtg ctgcacacat ctatagccag aaactgtctc
+     3241 gtccctcttc agcaaaggca ggatcgtgct atctaaacaa gcatcattca ggaatagcca
+     3301 aaacacaaaa agagggagaa gatgcttctt tatatagcaa acggtacaac caaagtatgg
+     3361 ttacagctga acttcagcgg ctagctgaga agcaggcagc gagacagtat tctccatcca
+     3421 gccacatcaa cctcctcacc caacaggtaa caaacctgaa tttggcaact ggcatcataa
+     3481 acagaagcag tgcttcagct cccccaaccc tccgacccat catcagtcct agtggcccga
+     3541 catggtctac acagtcagac ccccaagctc ccgagaatca ctccagctct cctggaagca
+     3601 ggagcctgca gacaggggga tttgcctggg aaggagaagt agaaaacaac gtgtacagcc
+     3661 aggctacagg ggtggtcccc cagcacaagt atcaccccac agcaggcagc tatcagcttc
+     3721 aatttgccct gcagcaactt gaacaacaaa aacttcagtc ccggcagctc ctggaccaga
+     3781 gtcgagcccg gcaccaggca atctttggca gccagacact acctaactcc aatttatgga
+     3841 caatgaataa tggtgcaggt tgtagaattt ccagtgccac agctagtggc cagaagccaa
+     3901 ccactctgcc acaaaaagtg gtaccacctc caagttcttg cgcctccctg gttcccaaac
+     3961 ccccacccaa ccacgaacaa gtgctcagaa gggcaacatc ccagaaagct tccaaagggt
+     4021 cctccgcgga agggcagctg aatggactcc agagcagcct taaccctgca gcctttgtgc
+     4081 ccatcaccag ctctacagat cctgctcaca ctaaaatatg aaccacaaac acacagagaa
+     4141 acaacctgtt caccactcct gggtgcatga ttgagggtga agcatccacc agcacttcaa
+     4201 ggggtccata gtattttttt ttttgctgcc tcaaagtccc caaagccttc gagcagaagt
+     4261 ggcagtagat ggttgccaat cagccaatgc agactttcac tgggacaaca agaaagcaga
+     4321 tcttctgggt tttgatggaa cttggcagtg gggacattca gctgatgcat tatatacccc
+     4381 gtcagagcac acttgtatct tttaccttcc ctttgcccca tgcccccaaa ctgcttaggt
+     4441 cttctctgtc cctttactgc tgctgcacag agatgatata aaagaggctc tttggctatt
+     4501 tgcattttgc ttcctcttct tttccagatt acagtatgaa gctttatttt ctttgtacaa
+     4561 gcttaaaatt tcaacatcat catccgccaa agttgttcct cccttttcgg aggatctagg
+     4621 gggaaagagg agcattcatc acaagtttcc tagagagagg agacaaatcg gtgtgccatt
+     4681 gacaacatga gccagggtaa aggcaccctt tggaattact gatttcaaag attaataaag
+     4741 taattctatt tttatttaaa aaaaaaaaaa aaa
+//

@@ -23,4 +23,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [7d2c8c8935](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/7d2c8c8935bae30783c96b8a4c154222e461dac3) | Replayed eleven sources and matched all 472 canonical residues. The same 20-base deletion produces distinct frameshift coordinates on the two transcripts. Verified 8ERC and the separate formation of PI in purified-enzyme assays. |

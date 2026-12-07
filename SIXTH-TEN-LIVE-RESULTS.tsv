@@ -1,0 +1,101 @@
+attempt	dossier	record	source_url	result
+initial	CFAP300	identity.json	https://rest.uniprot.org/uniprotkb/Q9BRQ4.json	identical
+initial	CFAP300	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q9BRQ4	identical
+initial	CFAP300	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q9BRQ4/	identical
+initial	CFAP300	atlas.json	https://www.proteinatlas.org/ENSG00000137691.json	identical
+initial	CFAP300	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000414390&species=9606&limit=10&required_score=400	identical
+initial	CFAP300	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_116319.2&rettype=fasta&retmode=text	outer whitespace only
+initial	CFAP300	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=29727692,29727693,30916986,40806783&retmode=json	identical
+initial	CFAP300	verifier		passed
+initial	SLC39A13	identity.json	https://rest.uniprot.org/uniprotkb/Q96H72.json	identical
+initial	SLC39A13	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q96H72	identical
+initial	SLC39A13	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q96H72/	identical
+initial	SLC39A13	atlas.json	https://www.proteinatlas.org/ENSG00000165915.json	identical
+initial	SLC39A13	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000354689&species=9606&limit=10&required_score=400	identical
+initial	SLC39A13	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001121697.2&rettype=fasta&retmode=text	outer whitespace only
+initial	SLC39A13	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=18513683,18985159,23213233,25007800,21917916&retmode=json	identical
+initial	SLC39A13	verifier		passed
+initial	MYO18B	identity.json	https://rest.uniprot.org/uniprotkb/Q8IUG5.json	identical
+initial	MYO18B	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q8IUG5	identical
+initial	MYO18B	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q8IUG5/	identical
+initial	MYO18B	atlas.json	https://www.proteinatlas.org/ENSG00000133454.json	identical
+initial	MYO18B	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000386096&species=9606&limit=10&required_score=400	identical
+initial	MYO18B	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_115997.5&rettype=fasta&retmode=text	outer whitespace only
+initial	MYO18B	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=27858739,27879346,28104788,42766947,32877672&retmode=json	identical
+initial	MYO18B	verifier		passed
+initial	ABHD12	identity.json	https://rest.uniprot.org/uniprotkb/Q8N2K0.json	identical
+initial	ABHD12	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q8N2K0	identical
+initial	ABHD12	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q8N2K0/	identical
+initial	ABHD12	atlas.json	https://www.proteinatlas.org/ENSG00000100997.json	identical
+initial	ABHD12	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000365725&species=9606&limit=10&required_score=400	identical
+initial	ABHD12	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001035937.1&rettype=fasta&retmode=text	outer whitespace only
+initial	ABHD12	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=20797687,23297193,30237167&retmode=json	identical
+initial	ABHD12	verifier		passed
+initial	PIGG	identity.json	https://rest.uniprot.org/uniprotkb/Q5H8A4.json	identical
+initial	PIGG	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q5H8A4	identical
+initial	PIGG	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q5H8A4/	identical
+initial	PIGG	atlas.json	https://www.proteinatlas.org/ENSG00000174227.json	identical
+initial	PIGG	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000415203&species=9606&limit=10&required_score=400	identical
+initial	PIGG	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001120650.1&rettype=fasta&retmode=text	outer whitespace only
+initial	PIGG	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=26996948,28581210,34113002,35603428&retmode=json	identical
+initial	PIGG	verifier		passed
+initial	CSPP1	identity.json	https://rest.uniprot.org/uniprotkb/Q1MSJ5.json	identical
+initial	CSPP1	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q1MSJ5	identical
+initial	CSPP1	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q1MSJ5/	identical
+initial	CSPP1	atlas.json	https://www.proteinatlas.org/ENSG00000104218.json	identical
+initial	CSPP1	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000262210&species=9606&limit=10&required_score=400	identical
+initial	CSPP1	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=XP_005251362.3&rettype=fasta&retmode=text	outer whitespace only
+initial	CSPP1	long.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_079066.5&rettype=fasta&retmode=text	outer whitespace only
+initial	CSPP1	historical.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_024790.6&rettype=gb&retmode=text	content differs
+initial	CSPP1	short.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001278268.1&rettype=fasta&retmode=text	outer whitespace only
+initial	CSPP1	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=24360803,24360807,24360808&retmode=json	identical
+initial	CSPP1	verifier		passed
+initial	C1QTNF5	identity.json	https://rest.uniprot.org/uniprotkb/Q9BXJ0.json	identical
+initial	C1QTNF5	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q9BXJ0	identical
+initial	C1QTNF5	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q9BXJ0/	identical
+initial	C1QTNF5	atlas.json	https://www.proteinatlas.org/ENSG00000223953.json	identical
+initial	C1QTNF5	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000431140&species=9606&limit=10&required_score=400	identical
+initial	C1QTNF5	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001265360.1&rettype=fasta&retmode=text	outer whitespace only
+initial	C1QTNF5	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=12944416,22892318,28939808&retmode=json	identical
+initial	C1QTNF5	pdb-entry.json	https://data.rcsb.org/rest/v1/core/entry/4F3J	identical
+initial	C1QTNF5	pdb-polymer.json	https://data.rcsb.org/rest/v1/core/polymer_entity/4F3J/1	identical
+initial	C1QTNF5	pdb-coverage.json	https://www.ebi.ac.uk/pdbe/api/pdb/entry/polymer_coverage/4f3j	identical
+initial	C1QTNF5	verifier		passed
+initial	FAM177A1	identity.json	https://rest.uniprot.org/uniprotkb/Q8N128.json	identical
+initial	FAM177A1	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q8N128	identical
+initial	FAM177A1	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q8N128/	identical
+initial	FAM177A1	atlas.json	https://www.proteinatlas.org/ENSG00000151327.json	identical
+initial	FAM177A1	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000280987&species=9606&limit=10&required_score=400	identical
+initial	FAM177A1	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001275951.1&rettype=fasta&retmode=text	outer whitespace only
+initial	FAM177A1	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=38767059,39331042&retmode=json	identical
+initial	FAM177A1	clinical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_775878.2&rettype=fasta&retmode=text	outer whitespace only
+initial	FAM177A1	verifier		passed
+initial	NAXD	identity.json	https://rest.uniprot.org/uniprotkb/Q8IW45.json	identical
+initial	NAXD	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q8IW45	identical
+initial	NAXD	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q8IW45/	identical
+initial	NAXD	atlas.json	https://www.proteinatlas.org/ENSG00000213995.json	identical
+initial	NAXD	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000311984&species=9606&limit=10&required_score=400	identical
+initial	NAXD	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001229810.1&rettype=fasta&retmode=text	outer whitespace only
+initial	NAXD	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=30576410,39789421&retmode=json	identical
+initial	NAXD	clinical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001229811.1&rettype=fasta&retmode=text	request or extraction failed: curl: (56) The requested URL returned error: 429
+initial	NAXD	verifier		failed or incomplete
+initial	AGBL5	identity.json	https://rest.uniprot.org/uniprotkb/Q8NDL9.json	identical
+initial	AGBL5	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q8NDL9	identical
+initial	AGBL5	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q8NDL9/	identical
+initial	AGBL5	atlas.json	https://www.proteinatlas.org/ENSG00000084693.json	identical
+initial	AGBL5	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000353249&species=9606&limit=10&required_score=400	identical
+initial	AGBL5	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_068603.4&rettype=fasta&retmode=text	outer whitespace only
+initial	AGBL5	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=26720455,27842159,39020174,39528655,39672920&retmode=json	identical
+initial	AGBL5	structure.json	https://data.rcsb.org/rest/v1/core/entry/8V3N	identical
+initial	AGBL5	chain.json	https://data.rcsb.org/rest/v1/core/polymer_entity/8V3N/1	identical
+initial	AGBL5	verifier		passed
+sequential retry	NAXD	identity.json	https://rest.uniprot.org/uniprotkb/Q8IW45.json	identical
+sequential retry	NAXD	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q8IW45	identical
+sequential retry	NAXD	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q8IW45/	identical
+sequential retry	NAXD	atlas.json	https://www.proteinatlas.org/ENSG00000213995.json	identical
+sequential retry	NAXD	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000311984&species=9606&limit=10&required_score=400	identical
+sequential retry	NAXD	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001229810.1&rettype=fasta&retmode=text	outer whitespace only
+sequential retry	NAXD	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=30576410,39789421&retmode=json	identical
+sequential retry	NAXD	clinical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001229811.1&rettype=fasta&retmode=text	outer whitespace only
+sequential retry	NAXD	verifier		passed
+whitespace comparison	CSPP1	historical.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_024790.6&rettype=gb&retmode=text	line trailing whitespace only

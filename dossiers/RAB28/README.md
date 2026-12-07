@@ -24,4 +24,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [ab77261e52](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/ab77261e52913d8a9c20bed3282f925a3d6e3e84) | Replayed thirteen sources and matched all 221 residues. All four transcript records verify CAG to TAG, resolving the original paper label as p.Gln189Ter. Checked the 2HXS SIFTS fragment and mouse RPE phagosome measurements. |

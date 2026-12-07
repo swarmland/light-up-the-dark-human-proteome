@@ -26,5 +26,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [0f4084099c](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/0f4084099c535351350372b9ecd47f83e75ffb1c) | Replayed seven source requests and compared the 373 reference residues. Checked the human genetics and separated the fish length phenotype from mouse length, motility and connexin measurements. |
 | | | | |

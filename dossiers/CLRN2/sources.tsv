@@ -1,0 +1,7 @@
+identity.json	https://rest.uniprot.org/uniprotkb/A0PK11.json
+model.json	https://alphafold.ebi.ac.uk/api/prediction/A0PK11
+domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/A0PK11/?page_size=200
+atlas.json	https://www.proteinatlas.org/ENSG00000249581.json
+partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000424711&species=9606&limit=10&required_score=400
+canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001073296.1&rettype=fasta&retmode=text
+studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=33496845,31448880&retmode=json

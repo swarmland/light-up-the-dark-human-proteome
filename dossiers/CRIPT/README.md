@@ -24,4 +24,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [5cea3c4196](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/5cea3c4196e656a2c7763793bada287ea49401c2) | Replayed twelve public requests after a transient NCBI limit. Verified the 101-residue canonical sequence and both clinical coordinates and mapped the exact short 1BE9 ligand. Checked the directly genotyped compound-heterozygous case, the earlier inferred case, and the separate crystal and localization studies. |

@@ -1,0 +1,431 @@
+LOCUS       NM_001282356            5335 bp    mRNA    linear   PRI 24-FEB-2019
+DEFINITION  Homo sapiens solute carrier family 26 member 7 (SLC26A7),
+            transcript variant 3, mRNA.
+ACCESSION   NM_001282356
+VERSION     NM_001282356.1
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (bases 1 to 5335)
+  AUTHORS   Zou M, Alzahrani AS, Al-Odaib A, Alqahtani MA, Babiker O, Al-Rijjal
+            RA, BinEssa HA, Kattan WE, Al-Enezi AF, Al Qarni A, Al-Faham MSA,
+            Baitei EY, Alsagheir A, Meyer BF and Shi Y.
+  TITLE     Molecular Analysis of Congenital Hypothyroidism in Saudi Arabia:
+            SLC26A7 Mutation Is a Novel Defect in Thyroid Dyshormonogenesis
+  JOURNAL   J. Clin. Endocrinol. Metab. 103 (5), 1889-1898 (2018)
+   PUBMED   29546359
+  REMARK    GeneRIF: SLC26A7 mutations appear to be associated with thyroid
+            dyshormonogenesis.
+REFERENCE   2  (bases 1 to 5335)
+  AUTHORS   Li J, Xia F and Reithmeier RA.
+  TITLE     N-glycosylation and topology of the human SLC26 family of anion
+            transport membrane proteins
+  JOURNAL   Am. J. Physiol., Cell Physiol. 306 (10), C943-C960 (2014)
+   PUBMED   24647542
+REFERENCE   3  (bases 1 to 5335)
+  AUTHORS   Irvin MR, Shrestha S, Chen YD, Wiener HW, Haritunians T, Vaughan
+            LK, Tiwari HK, Taylor KD, Scherzer R, Saag MS, Grunfeld C, Rotter
+            JI and Arnett DK.
+  TITLE     Genes linked to energy metabolism and immunoregulatory mechanisms
+            are associated with subcutaneous adipose tissue distribution in
+            HIV-infected men
+  JOURNAL   Pharmacogenet. Genomics 21 (12), 798-807 (2011)
+   PUBMED   21897333
+REFERENCE   4  (bases 1 to 5335)
+  AUTHORS   Xu B, Roos JL, Dexheimer P, Boone B, Plummer B, Levy S, Gogos JA
+            and Karayiorgou M.
+  TITLE     Exome sequencing supports a de novo mutational paradigm for
+            schizophrenia
+  JOURNAL   Nat. Genet. 43 (9), 864-868 (2011)
+   PUBMED   21822266
+REFERENCE   5  (bases 1 to 5335)
+  AUTHORS   Xu J, Worrell RT, Li HC, Barone SL, Petrovic S, Amlal H and
+            Soleimani M.
+  TITLE     Chloride/bicarbonate exchanger SLC26A7 is localized in endosomes in
+            medullary collecting duct cells and is targeted to the basolateral
+            membrane in hypertonicity and potassium depletion
+  JOURNAL   J. Am. Soc. Nephrol. 17 (4), 956-967 (2006)
+   PUBMED   16524946
+  REMARK    GeneRIF: The trafficking to the cell surface suggests novel
+            functional upregulation of SLC26A7 in states that are associated
+            with hypokalemia or increased medullary tonicity.
+REFERENCE   6  (bases 1 to 5335)
+  AUTHORS   Petrovic S, Ju X, Barone S, Seidler U, Alper SL, Lohi H, Kere J and
+            Soleimani M.
+  TITLE     Identification of a basolateral Cl-/HCO3- exchanger specific to
+            gastric parietal cells
+  JOURNAL   Am. J. Physiol. Gastrointest. Liver Physiol. 284 (6), G1093-G1103
+            (2003)
+   PUBMED   12736153
+REFERENCE   7  (bases 1 to 5335)
+  AUTHORS   Lohi H, Kujala M, Makela S, Lehtonen E, Kestila M, Saarialho-Kere
+            U, Markovich D and Kere J.
+  TITLE     Functional characterization of three novel tissue-specific anion
+            exchangers SLC26A7, -A8, and -A9
+  JOURNAL   J. Biol. Chem. 277 (16), 14246-14254 (2002)
+   PUBMED   11834742
+REFERENCE   8  (bases 1 to 5335)
+  AUTHORS   Vincourt JB, Jullien D, Kossida S, Amalric F and Girard JP.
+  TITLE     Molecular cloning of SLC26A7, a novel member of the SLC26
+            sulfate/anion transporter family, from high endothelial venules and
+            kidney
+  JOURNAL   Genomics 79 (2), 249-256 (2002)
+   PUBMED   11829495
+  REMARK    GeneRIF: the molecular cloning from human HEVEC of a 2.9-kb cDNA
+            encoding SLC26A7, a novel member of the SLC26 (solute carrier 26)
+            sulfate/anion exchanger family
+REFERENCE   9  (bases 1 to 5335)
+  AUTHORS   Markovich D.
+  TITLE     Physiological roles and regulation of mammalian sulfate
+            transporters
+  JOURNAL   Physiol. Rev. 81 (4), 1499-1533 (2001)
+   PUBMED   11581495
+  REMARK    Review article
+REFERENCE   10 (bases 1 to 5335)
+  AUTHORS   Mocellin,R. and Buhlmeyer,K.
+  TITLE     Late banding operation in children with ventricular septal defect
+            and pulmonary arterial hypertension
+  JOURNAL   Eur J Cardiol 3 (3), 205-211 (1975)
+   PUBMED   1183472
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from AC104966.4, BC094730.1,
+            AF331521.1 and AI758950.1.
+
+            [WARNING] On May 31, 2019 this sequence was replaced by
+            NM_001282356.2.
+
+            Summary: This gene is one member of a family of sulfate/anion
+            transporter genes. Family members are well conserved in gene
+            structure and protein length yet have markedly different tissue
+            expression patterns. This gene has abundant and specific expression
+            in the kidney. Alternatively spliced transcript variants that
+            encode different isoforms have been described. [provided by RefSeq,
+            Aug 2013].
+
+            Transcript Variant: This variant (3) represents the longest
+            transcript. Variants 1 and 3 encode the same protein (isoform a).
+
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+
+            ##Evidence-Data-START##
+            Transcript exon combination :: BC094730.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA2159080, SAMEA2162328
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+            COMPLETENESS: complete on the 3' end.
+PRIMARY     REFSEQ_SPAN         PRIMARY_IDENTIFIER PRIMARY_SPAN        COMP
+            1-2                 AC104966.4         101905-101906
+            3-2908              BC094730.1         1-2906
+            2909-5302           AF331521.1         2840-5233
+            5303-5335           AI758950.1         1-33                c
+FEATURES             Location/Qualifiers
+     source          1..5335
+                     /organism="Homo sapiens"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:9606"
+                     /chromosome="8"
+                     /map="8q21.3"
+     gene            1..5335
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /note="solute carrier family 26 member 7"
+                     /db_xref="GeneID:115111"
+                     /db_xref="HGNC:HGNC:14467"
+                     /db_xref="MIM:608479"
+     exon            1..49
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /inference="alignment:Splign:2.1.0"
+     exon            50..165
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /inference="alignment:Splign:2.1.0"
+     exon            166..471
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /inference="alignment:Splign:2.1.0"
+     misc_feature    273..275
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /note="upstream in-frame stop codon"
+     CDS             279..2249
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /note="isoform a is encoded by transcript variant 3;
+                     sulfate anion transporter; anion exchange transporter;
+                     solute carrier family 26 (anion exchanger), member 7"
+                     /codon_start=1
+                     /product="anion exchange transporter isoform a"
+                     /protein_id="NP_001269285.1"
+                     /db_xref="CCDS:CCDS6254.1"
+                     /db_xref="GeneID:115111"
+                     /db_xref="HGNC:HGNC:14467"
+                     /db_xref="MIM:608479"
+                     /translation="MTGAKRKKKSMLWSKMHTPQCEDIIQWCRRRLPILDWAPHYNLK
+                     ENLLPDTVSGIMLAVQQVTQGLAFAVLSSVHPVFGLYGSLFPAIIYAIFGMGHHVATG
+                     TFALTSLISANAVERIVPQNMQNLTTQSNTSVLGLSDFEMQRIHVAAAVSFLGGVIQV
+                     AMFVLQLGSATFVVTEPVISAMTTGAATHVVTSQVKYLLGMKMPYISGPLGFFYIYAY
+                     VFENIKSVRLEALLLSLLSIVVLVLVKELNEQFKRKIKVVLPVDLVLIIAASFACYCT
+                     NMENTYGLEVVGHIPQGIPSPRAPPMNILSAVITEAFGVALVGYVASLALAQGSAKKF
+                     KYSIDDNQEFLAHGLSNIVSSFFFCIPSAAAMGRTAGLYSTGAKTQVACLISCIFVLI
+                     VIYAIGPLLYWLPMCVLASIIVVGLKGMLIQFRDLKKYWNVDKIDWGIWVSTYVFTIC
+                     FAANVGLLFGVVCTIAIVIGRFPRAMTVSIKNMKEMEFKVKTEMDSETLQQVKIISIN
+                     NPLVFLNAKKFYTDLMNMIQKENACNQPLDDISKCEQNTLLNSLSNGNCNEEASQSCP
+                     NEKCYLILDCSGFTFFDYSGVSMLVEVYMDCKGRSVDVLLAHCTASLIKAMTYYGNLD
+                     SEKPIFFESVSAAISHIHSNKNLSKLSDHSEV"
+     misc_feature    504..566
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q8TE54.2);
+                     transmembrane region"
+     misc_feature    711..773
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q8TE54.2);
+                     transmembrane region"
+     misc_feature    777..839
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q8TE54.2);
+                     transmembrane region"
+     misc_feature    885..947
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q8TE54.2);
+                     transmembrane region"
+     misc_feature    960..1022
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q8TE54.2);
+                     transmembrane region"
+     misc_feature    1041..1103
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q8TE54.2);
+                     transmembrane region"
+     misc_feature    1197..1259
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q8TE54.2);
+                     transmembrane region"
+     misc_feature    1308..1370
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q8TE54.2);
+                     transmembrane region"
+     misc_feature    1428..1490
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q8TE54.2);
+                     transmembrane region"
+     misc_feature    1491..1553
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q8TE54.2);
+                     transmembrane region"
+     misc_feature    1623..1685
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q8TE54.2);
+                     transmembrane region"
+     misc_feature    2199..2246
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q8TE54.2);
+                     Region: Membrane targeting. {ECO:0000269|PubMed:16524946}"
+     exon            472..582
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /inference="alignment:Splign:2.1.0"
+     exon            583..755
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /inference="alignment:Splign:2.1.0"
+     exon            756..920
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /inference="alignment:Splign:2.1.0"
+     exon            921..1073
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1074..1156
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1157..1304
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1305..1418
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1419..1496
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1497..1592
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1593..1699
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1700..1766
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1767..1904
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1905..1953
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1954..2054
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2055..2109
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2110..2213
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2214..5307
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+                     /inference="alignment:Splign:2.1.0"
+     regulatory      5274..5279
+                     /regulatory_class="polyA_signal_sequence"
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+     polyA_site      5307
+                     /gene="SLC26A7"
+                     /gene_synonym="SUT2"
+ORIGIN
+        1 gtgaagccag caagtcttga ctaatctcca agcaatgtag ctgtaaaagg actggaagat
+       61 aagcaagaat ctgaagctgg tgcctctcca agtattaatt tgttcttaca aatgttttac
+      121 tcaacgtgac cctaacctct ttggaattgc tcaggtgtag aacagctttg acattgtaaa
+      181 ccacagacga attggagctt ggcattgaaa ggaggtgttc tgcaatgatt ttttttcttg
+      241 tttagagaag tttacttcta caagaagaaa tctgaaaaat gacaggagca aagaggaaaa
+      301 agaaaagcat gctttggagc aagatgcata ccccccagtg tgaagacatt atacagtggt
+      361 gtagaaggcg actgcccatt ttggattggg caccacatta caatctgaaa gaaaacttgc
+      421 ttccagacac tgtgtctggg ataatgttgg cagttcaaca ggtgacccaa ggattggcct
+      481 ttgctgttct ctcatctgtg cacccagtgt ttggtttata tgggtctctg tttcctgcca
+      541 taatttatgc catatttgga atgggacatc atgttgccac aggcaccttt gccttgacat
+      601 ccttaatatc agccaacgcc gtggaacgga ttgtccctca gaacatgcag aatctcacca
+      661 cacagagtaa cacaagcgtg ctgggcttat ccgactttga aatgcaaagg atccacgttg
+      721 ctgcagcagt ttccttcttg ggaggtgtga ttcaggtggc catgtttgtg ctgcaactgg
+      781 gcagtgccac atttgtggtc acagagcctg tgatcagcgc aatgacaact ggggctgcca
+      841 cccatgtggt gacttcacaa gtcaaatatc tcttgggaat gaaaatgcca tatatatccg
+      901 gaccacttgg attcttttat atttatgcat atgtttttga aaacatcaag tctgtgcgac
+      961 tggaagcatt gcttttatcc ttgctgagca ttgtggtcct tgttcttgtt aaagagctga
+     1021 atgaacagtt taaaaggaaa attaaagttg ttcttcctgt agatttagtt ttgattattg
+     1081 ctgcatcatt tgcttgttat tgcaccaata tggaaaacac atatggatta gaagtagttg
+     1141 gtcatattcc acaaggaatt ccctcaccta gagctccccc gatgaacatc ctctctgcgg
+     1201 tgatcactga agctttcgga gtggcacttg taggctatgt ggcctcactg gctcttgctc
+     1261 aaggatctgc caaaaaattc aaatattcaa ttgatgacaa ccaggaattt ttggcccatg
+     1321 gcctcagcaa tatagtttct tcatttttct tctgcatacc aagtgctgct gccatgggaa
+     1381 ggacggctgg cctgtacagc acaggagcga agacacaggt ggcttgtcta atatcttgca
+     1441 ttttcgtcct tatagtcatc tatgcaatag gacctttgct ttactggctg cccatgtgtg
+     1501 tccttgcaag cattattgtt gtgggactga agggaatgct aatacagttc cgagatttaa
+     1561 aaaaatattg gaatgtggat aaaatcgatt ggggaatatg ggtcagtaca tatgtattta
+     1621 caatatgctt tgctgccaat gtgggactgc tgtttggtgt tgtttgtacc atagctatag
+     1681 tgataggacg cttcccaaga gcaatgactg taagtataaa aaatatgaaa gaaatggaat
+     1741 ttaaagtgaa gacagaaatg gacagtgaaa ccctgcagca ggtgaaaatt atctcaataa
+     1801 acaacccgct tgttttcctg aatgcaaaaa aattttatac tgatttaatg aacatgatcc
+     1861 aaaaggaaaa tgcctgtaat cagccacttg atgatatcag caagtgtgaa caaaacacat
+     1921 tgcttaattc cctatccaat ggcaactgca atgaagaagc ttcacagtcc tgccctaatg
+     1981 agaagtgtta tttaatcctg gattgcagtg gatttacctt ttttgactat tctggagtct
+     2041 ccatgcttgt tgaggtttac atggactgta aaggcaggag tgtggatgta ttgttagccc
+     2101 attgtacagc ttccttgata aaagcaatga cgtattatgg aaacctagac tcagagaaac
+     2161 caattttttt tgaatcggta tctgctgcaa taagtcatat ccattcaaat aagaatttga
+     2221 gcaaactcag tgaccacagt gaagtctgag acccttttgt cacagtacag ctcttgtctt
+     2281 taccaactgc ctgaagaggc catatgctgg cattttgcac aactttttgg ttgtttagat
+     2341 cctacagatg acctctgcta caataagtac gatgtgactt agtaactgca tagcagttgg
+     2401 aaagaactgc caactttttt ttctcatttt tgttagtaag aagattcgct tagttatttt
+     2461 atgtaaaaat cagtatgtgt ttagttttag tgtactgaag ggtaaacatg gttttatttt
+     2521 attttaccat attattttgt gttgttttat ttctattgtg ctgtaagttg atgtttaaaa
+     2581 ttgagaaata cttttgtcat aggtaatttg gaacatttac aagccatttg taaaatttta
+     2641 agataatctg taactaatac ataaaaacaa cttagcaaat gtgccatttt cacacaactt
+     2701 ctctctgtat aggcctctga aatatcaata aggctaaata ttactttaca cagtaagatg
+     2761 tgaaattcac aaaaagtaaa ccaaacaaaa cgaatgaaaa actggaaata attcgtttcc
+     2821 atatctttcc atacatccat ttctgaagta ttcaggaatg ttttcataat cgaaagaaac
+     2881 gggtatccaa ataaaaccaa gttcttgaca ttggtctgtt ttgctgtgaa tattggaaat
+     2941 gcttaggatc ttcagaccca atagctctaa ttttaacatt tctacccaat aagaggctct
+     3001 gttttccact gaagctttgt tggagaaaga gaatatgaaa attacacatt ttataatttt
+     3061 tagatgagaa aataccacta gcagaatagc tttgtgctat tccagtataa gatgaactgt
+     3121 aataattttt gacttcccta tttcagagat agtcaatata atatgtttat ctatatccat
+     3181 atggatggat aggtaggtag atcttcatag attttttttt cttttgttag aggagagctt
+     3241 gatgtgatta tcttcaaacc caccaaacca acaggataat tgacaaataa acgccatagg
+     3301 ctaggctgaa ctgtatgtta ctgttttcat gcttatacat atattttcaa tcacatacaa
+     3361 gtacatagaa tttcacattt taatttagca aattgattta cctaggaaaa aattatcacc
+     3421 ttcaaagata ggcatagaca cataattatg cttaagcttt taacagcatt ttaaccgctc
+     3481 taaaaattac cagagtaaga aaaagctagg tactttaaag tgagtttgag aaacaagttg
+     3541 aaactaaaat taaaatacca gccatttagg tgctttctct ggcatctata aaagtaaatt
+     3601 ctagtgcctg ccaagtgatg gattataatg gtctctagca aatgtgtggt aaacattcat
+     3661 atggccatta attttaacat taaatcgtag gtagggcaat gtagtaaaat gaaagagaat
+     3721 taagaaaggt tttgaattct tataacatat ccagccattt caattttgat tgaaatgaac
+     3781 tacaaagaat agtgtttgtc cctatggtag cctcagtctc tttatcacta acttggattg
+     3841 aaatgagtga ggccaactca cattcccatc aaacactctt ccaaggaaaa gcagaagtaa
+     3901 taattggagg taaagtttcc ttagagaaaa taattttatt ctgctttgtc caattaaatt
+     3961 attccaatgg cggatggtaa tattcaccat ctctaattca ttggtcactg gtaggtaagc
+     4021 atgagttaag gaaagtcaaa aatgaaaata tattttgctg tgtataaatt gatattttgc
+     4081 tatgcaactc ctgtaattga atttgtataa tgcaggcact ttctaattta ttagagatta
+     4141 tggatcagtt ctgacattaa aatcatagtt aattgatgga tggtttttat agtttgttga
+     4201 taaagtggac acagtattgt ctgagcagtt atattttaat gcatttcagt gtttatagta
+     4261 gaagtttagt ggataaaact ttaagtccaa taacttgggg gtcaaatgct aatgttttat
+     4321 tcaatgtaaa ggaagaccaa accatgtacc ttatgaagac ctttgtttta agacttccac
+     4381 acaccaaggc tacaatgact gttaacctgg aggaagtctc tggtatggag ttctgagagc
+     4441 ttaagagcta aacatgagtt tagacacaca agattctaaa atgcaaatgt ttattttgaa
+     4501 gcaggcattg acaacacaaa aactgtgtag tggtcttgat gctggattgt ttctagagtc
+     4561 acaatgaatt atttttatga gattacctta tttttatata tgacaaacta cttctataat
+     4621 gcttattatg gtaaaataaa attggaaaaa attaaaactg acctataaga gtgttaagga
+     4681 cctaatagag tgacatatat aaattaagca taaaatatgt aaccaggaaa agactgttaa
+     4741 cattacattt atgcaaatta aatgccctta aatttcacca tttgtctttc attttaaagg
+     4801 ttatttgctc ccgattatat gattcaagtg ttataagttt tagcttgaac tactttgcag
+     4861 taatttattt gacagatctc tattctataa atgtgtaatg tgatgaagaa agagatcttt
+     4921 cttttttaat gaaaacatta atgtgttaat accctgtatg gataatgctt gacatttagt
+     4981 ggtttccaaa atatattagt atattgttga acatacatta tgccttagaa atgcacattc
+     5041 tgtattttgt gggatgataa tctaattcag tatagaatat gctgtttggc aatgagtttg
+     5101 tggccagatt tcaaataggg agttaagtgg tactttcaca atccaaagat ttttagttaa
+     5161 aaatcatgta gtctaatatg ctgcagttat ttttttatat ttttcaatgc atttaattat
+     5221 cttttttata attctttgta ctaactcagc atgtaacaac caatttacat ggaaataaat
+     5281 cgaaatatga taactattat gcttaaaaaa aaaaaaaaaa aaaaaaaaaa aaaaa
+//

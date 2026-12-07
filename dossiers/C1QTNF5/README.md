@@ -25,5 +25,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [cc63180464](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/cc6318046498a8494dd1ecb006ef76700a01ccdf) | Replayed ten exact requests, mapped the native and tag residues in chain A, and checked variant segregation and RPE measurements against the primary papers. |
 | | | | |

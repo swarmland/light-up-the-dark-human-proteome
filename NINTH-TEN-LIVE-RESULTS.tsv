@@ -1,0 +1,147 @@
+attempt	dossier	record	source_url	result
+initial	MSMO1	identity.json	https://rest.uniprot.org/uniprotkb/Q15800.json	identical
+initial	MSMO1	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q15800	identical
+initial	MSMO1	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q15800/	identical
+initial	MSMO1	atlas.json	https://www.proteinatlas.org/ENSG00000052802.json	identical
+initial	MSMO1	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000261507&species=9606&limit=10&required_score=400	identical
+initial	MSMO1	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_006736.1&rettype=fasta&retmode=text	outer whitespace only
+initial	MSMO1	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=21285510,28673550,33161406&retmode=json	request or extraction failed: curl: (56) The requested URL returned error: 429
+initial	MSMO1	NM_006745.3.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_006745.3&rettype=gb&retmode=text	content differs
+initial	MSMO1	NM_006745.5.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_006745.5&db=nuccore&report=genbank&retmode=text	content differs
+initial	MSMO1	verifier		failed or incomplete
+initial	RAB28	identity.json	https://rest.uniprot.org/uniprotkb/P51157.json	identical
+initial	RAB28	model.json	https://alphafold.ebi.ac.uk/api/prediction/P51157	identical
+initial	RAB28	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/P51157/	identical
+initial	RAB28	atlas.json	https://www.proteinatlas.org/ENSG00000157869.json	identical
+initial	RAB28	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000328551&species=9606&limit=10&required_score=400	identical
+initial	RAB28	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001017979.1&rettype=fasta&retmode=text	outer whitespace only
+initial	RAB28	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=23746546,30228185&retmode=json	identical
+initial	RAB28	NM_001017979.2.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_001017979.2&rettype=gb&retmode=text	content differs
+initial	RAB28	NM_001017979.3.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_001017979.3&rettype=gb&retmode=text	content differs
+initial	RAB28	NM_004249.4.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_004249.4&rettype=gb&retmode=text	content differs
+initial	RAB28	NM_001159601.2.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_001159601.2&rettype=gb&retmode=text	content differs
+initial	RAB28	structure.json	https://data.rcsb.org/rest/v1/core/entry/2HXS	identical
+initial	RAB28	chain.json	https://data.rcsb.org/rest/v1/core/polymer_entity/2HXS/1	identical
+initial	RAB28	verifier		passed
+initial	COA7	identity.json	https://rest.uniprot.org/uniprotkb/Q96BR5.json	identical
+initial	COA7	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q96BR5	identical
+initial	COA7	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q96BR5/	identical
+initial	COA7	atlas.json	https://www.proteinatlas.org/ENSG00000162377.json	identical
+initial	COA7	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000360593&species=9606&limit=10&required_score=400	identical
+initial	COA7	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_075565.2&rettype=fasta&retmode=text	outer whitespace only
+initial	COA7	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=27683825,35210360&retmode=json	identical
+initial	COA7	structure.json	https://data.rcsb.org/rest/v1/core/entry/7MQZ	identical
+initial	COA7	chain.json	https://data.rcsb.org/rest/v1/core/polymer_entity/7MQZ/1	identical
+initial	COA7	NM_023077.2.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_023077.2&db=nuccore&report=genbank&retmode=text	content differs
+initial	COA7	NM_023077.3.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_023077.3&db=nuccore&report=genbank&retmode=text	content differs
+initial	COA7	verifier		passed
+initial	ACBD5	identity.json	https://rest.uniprot.org/uniprotkb/Q5T8D3.json	identical
+initial	ACBD5	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q5T8D3	identical
+initial	ACBD5	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q5T8D3/	identical
+initial	ACBD5	atlas.json	https://www.proteinatlas.org/ENSG00000107897.json	identical
+initial	ACBD5	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000365049&species=9606&limit=10&required_score=400	identical
+initial	ACBD5	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001339500.1&rettype=fasta&retmode=text	outer whitespace only
+initial	ACBD5	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=27799409,27899449,33427402&retmode=json	identical
+initial	ACBD5	NM_145698.5.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_145698.5&db=nuccore&report=genbank&retmode=text	content differs
+initial	ACBD5	NM_001352571.1.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_001352571.1&db=nuccore&report=genbank&retmode=text	content differs
+initial	ACBD5	structure.json	https://data.rcsb.org/rest/v1/core/entry/3FLV	identical
+initial	ACBD5	chain.json	https://data.rcsb.org/rest/v1/core/polymer_entity/3FLV/1	identical
+initial	ACBD5	verifier		passed
+initial	C19orf12	identity.json	https://rest.uniprot.org/uniprotkb/Q9NSK7.json	identical
+initial	C19orf12	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q9NSK7	identical
+initial	C19orf12	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q9NSK7/	identical
+initial	C19orf12	atlas.json	https://www.proteinatlas.org/ENSG00000131943.json	identical
+initial	C19orf12	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000376103&species=9606&limit=10&required_score=400	identical
+initial	C19orf12	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_113636.2&rettype=fasta&retmode=text	outer whitespace only
+initial	C19orf12	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=21981780,23269600&retmode=json	identical
+initial	C19orf12	NM_001031726.3.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_001031726.3&db=nuccore&report=genbank&retmode=text	content differs
+initial	C19orf12	NM_031448.6.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_031448.6&db=nuccore&report=genbank&retmode=text	content differs
+initial	C19orf12	verifier		passed
+initial	MBOAT7	identity.json	https://rest.uniprot.org/uniprotkb/Q96N66.json	identical
+initial	MBOAT7	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q96N66	identical
+initial	MBOAT7	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q96N66/	identical
+initial	MBOAT7	atlas.json	https://www.proteinatlas.org/ENSG00000125505.json	identical
+initial	MBOAT7	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000245615&species=9606&limit=10&required_score=400	identical
+initial	MBOAT7	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_077274.3&rettype=fasta&retmode=text	outer whitespace only
+initial	MBOAT7	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=27616480,37316513&retmode=json	identical
+initial	MBOAT7	NM_024298.5.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_024298.5&db=nuccore&report=genbank&retmode=text	content differs
+initial	MBOAT7	NM_001146056.3.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_001146056.3&db=nuccore&report=genbank&retmode=text	content differs
+initial	MBOAT7	structure.json	https://data.rcsb.org/rest/v1/core/entry/8ERC	identical
+initial	MBOAT7	chain.json	https://data.rcsb.org/rest/v1/core/polymer_entity/8ERC/1	identical
+initial	MBOAT7	verifier		passed
+initial	FDXR	identity.json	https://rest.uniprot.org/uniprotkb/P22570.json	identical
+initial	FDXR	model.json	https://alphafold.ebi.ac.uk/api/prediction/P22570	identical
+initial	FDXR	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/P22570/	identical
+initial	FDXR	atlas.json	https://www.proteinatlas.org/ENSG00000161513.json	identical
+initial	FDXR	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000416515&species=9606&limit=10&required_score=400	identical
+initial	FDXR	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_077728.2&rettype=fasta&retmode=text	outer whitespace only
+initial	FDXR	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=28965846,29040572&retmode=json	identical
+initial	FDXR	NM_004110.5.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_004110.5&db=nuccore&report=genbank&retmode=text	content differs
+initial	FDXR	NM_004110.6.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_004110.6&db=nuccore&report=genbank&retmode=text	content differs
+initial	FDXR	NM_024417.5.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_024417.5&db=nuccore&report=genbank&retmode=text	content differs
+initial	FDXR	NM_024417.3.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_024417.3&db=nuccore&report=genbank&retmode=text	content differs
+initial	FDXR	bovine.json	https://data.rcsb.org/rest/v1/core/entry/1CJC	identical
+initial	FDXR	bovine-chain.json	https://data.rcsb.org/rest/v1/core/polymer_entity/1CJC/1	identical
+initial	FDXR	verifier		passed
+initial	RFT1	identity.json	https://rest.uniprot.org/uniprotkb/Q96AA3.json	identical
+initial	RFT1	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q96AA3	identical
+initial	RFT1	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q96AA3/	identical
+initial	RFT1	atlas.json	https://www.proteinatlas.org/ENSG00000163933.json	identical
+initial	RFT1	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000296292&species=9606&limit=10&required_score=400	identical
+initial	RFT1	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_443091.1&rettype=fasta&retmode=text	outer whitespace only
+initial	RFT1	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=18313027,19267216,38886340&retmode=json	identical
+initial	RFT1	NM_052859.2.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_052859.2&db=nuccore&report=genbank&retmode=text	content differs
+initial	RFT1	NM_052859.4.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_052859.4&db=nuccore&report=genbank&retmode=text	content differs
+initial	RFT1	verifier		passed
+initial	DOHH	identity.json	https://rest.uniprot.org/uniprotkb/Q9BU89.json	identical
+initial	DOHH	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q9BU89	identical
+initial	DOHH	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q9BU89/	identical
+initial	DOHH	atlas.json	https://www.proteinatlas.org/ENSG00000129932.json	identical
+initial	DOHH	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000398882&species=9606&limit=10&required_score=400	identical
+initial	DOHH	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_112594.1&rettype=fasta&retmode=text	outer whitespace only
+initial	DOHH	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=35858628,25865244&retmode=json	identical
+initial	DOHH	NM_031304.5.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_031304.5&db=nuccore&report=genbank&retmode=text	content differs
+initial	DOHH	structure.json	https://data.rcsb.org/rest/v1/core/entry/4D4Z	identical
+initial	DOHH	chain.json	https://data.rcsb.org/rest/v1/core/polymer_entity/4D4Z/1	identical
+initial	DOHH	verifier		passed
+initial	CCDC88C	identity.json	https://rest.uniprot.org/uniprotkb/Q9P219.json	identical
+initial	CCDC88C	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q9P219	identical
+initial	CCDC88C	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q9P219/	identical
+initial	CCDC88C	atlas.json	https://www.proteinatlas.org/ENSG00000015133.json	identical
+initial	CCDC88C	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000374507&species=9606&limit=10&required_score=400	identical
+initial	CCDC88C	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001073883.2&rettype=fasta&retmode=text	outer whitespace only
+initial	CCDC88C	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=23042809,26126266,32058970&retmode=json	identical
+initial	CCDC88C	NM_001080414.2.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_001080414.2&db=nuccore&report=genbank&retmode=text	content differs
+initial	CCDC88C	NM_001080414.4.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_001080414.4&db=nuccore&report=genbank&retmode=text	content differs
+initial	CCDC88C	verifier		passed
+serial full retry	MSMO1	identity.json	https://rest.uniprot.org/uniprotkb/Q15800.json	identical
+serial full retry	MSMO1	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q15800	identical
+serial full retry	MSMO1	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q15800/	identical
+serial full retry	MSMO1	atlas.json	https://www.proteinatlas.org/ENSG00000052802.json	identical
+serial full retry	MSMO1	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000261507&species=9606&limit=10&required_score=400	identical
+serial full retry	MSMO1	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_006736.1&rettype=fasta&retmode=text	outer whitespace only
+serial full retry	MSMO1	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=21285510,28673550,33161406&retmode=json	identical
+serial full retry	MSMO1	NM_006745.3.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_006745.3&rettype=gb&retmode=text	line trailing whitespace only
+serial full retry	MSMO1	NM_006745.5.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_006745.5&db=nuccore&report=genbank&retmode=text	line trailing whitespace only
+serial full retry	MSMO1	verifier		passed
+serial whitespace follow-up	RAB28	NM_001017979.2.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_001017979.2&rettype=gb&retmode=text	line trailing whitespace only
+serial whitespace follow-up	RAB28	NM_001017979.3.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_001017979.3&rettype=gb&retmode=text	line trailing whitespace only
+serial whitespace follow-up	RAB28	NM_004249.4.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_004249.4&rettype=gb&retmode=text	line trailing whitespace only
+serial whitespace follow-up	RAB28	NM_001159601.2.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_001159601.2&rettype=gb&retmode=text	line trailing whitespace only
+serial whitespace follow-up	COA7	NM_023077.2.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_023077.2&db=nuccore&report=genbank&retmode=text	line trailing whitespace only
+serial whitespace follow-up	COA7	NM_023077.3.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_023077.3&db=nuccore&report=genbank&retmode=text	line trailing whitespace only
+serial whitespace follow-up	ACBD5	NM_145698.5.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_145698.5&db=nuccore&report=genbank&retmode=text	line trailing whitespace only
+serial whitespace follow-up	ACBD5	NM_001352571.1.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_001352571.1&db=nuccore&report=genbank&retmode=text	line trailing whitespace only
+serial whitespace follow-up	C19orf12	NM_001031726.3.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_001031726.3&db=nuccore&report=genbank&retmode=text	line trailing whitespace only
+serial whitespace follow-up	C19orf12	NM_031448.6.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_031448.6&db=nuccore&report=genbank&retmode=text	line trailing whitespace only
+serial whitespace follow-up	MBOAT7	NM_024298.5.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_024298.5&db=nuccore&report=genbank&retmode=text	line trailing whitespace only
+serial whitespace follow-up	MBOAT7	NM_001146056.3.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_001146056.3&db=nuccore&report=genbank&retmode=text	line trailing whitespace only
+serial whitespace follow-up	FDXR	NM_004110.5.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_004110.5&db=nuccore&report=genbank&retmode=text	line trailing whitespace only
+serial whitespace follow-up	FDXR	NM_004110.6.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_004110.6&db=nuccore&report=genbank&retmode=text	line trailing whitespace only
+serial whitespace follow-up	FDXR	NM_024417.5.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_024417.5&db=nuccore&report=genbank&retmode=text	line trailing whitespace only
+serial whitespace follow-up	FDXR	NM_024417.3.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_024417.3&db=nuccore&report=genbank&retmode=text	line trailing whitespace only
+serial whitespace follow-up	RFT1	NM_052859.2.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_052859.2&db=nuccore&report=genbank&retmode=text	line trailing whitespace only
+serial whitespace follow-up	RFT1	NM_052859.4.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_052859.4&db=nuccore&report=genbank&retmode=text	line trailing whitespace only
+serial whitespace follow-up	DOHH	NM_031304.5.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_031304.5&db=nuccore&report=genbank&retmode=text	line trailing whitespace only
+serial whitespace follow-up	CCDC88C	NM_001080414.2.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_001080414.2&db=nuccore&report=genbank&retmode=text	line trailing whitespace only
+serial whitespace follow-up	CCDC88C	NM_001080414.4.gb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NM_001080414.4&db=nuccore&report=genbank&retmode=text	line trailing whitespace only

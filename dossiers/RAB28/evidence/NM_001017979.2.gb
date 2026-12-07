@@ -1,0 +1,251 @@
+LOCUS       NM_001017979            1732 bp    mRNA    linear   PRI 11-NOV-2018
+DEFINITION  Homo sapiens RAB28, member RAS oncogene family (RAB28), transcript
+            variant 1, mRNA.
+ACCESSION   NM_001017979
+VERSION     NM_001017979.2
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (bases 1 to 1732)
+  AUTHORS   Lee GI, Lee C, Subramanian S, Kim NKD, Ki CS, Park WY, Kim BJ and
+            Kim SJ.
+  TITLE     A novel likely pathogenic variant in the RAB28 gene in a Korean
+            patient with cone-rod dystrophy
+  JOURNAL   Ophthalmic Genet. 38 (6), 587-589 (2017)
+   PUBMED   28388261
+  REMARK    GeneRIF: In summary, we identified a novel rare 'likely pathogenic'
+            variant--RAB28 c.68C>T--in a Korean patient with cone-rod
+            dystrophy.
+REFERENCE   2  (bases 1 to 1732)
+  AUTHORS   Riveiro-Alvarez R, Xie YA, Lopez-Martinez MA, Gambin T, Perez-Carro
+            R, Avila-Fernandez A, Lopez-Molina MI, Zernant J, Jhangiani S,
+            Muzny D, Yuan B, Boerwinkle E, Gibbs R, Lupski JR, Ayuso C and
+            Allikmets R.
+  TITLE     New mutations in the RAB28 gene in 2 Spanish families with cone-rod
+            dystrophy
+  JOURNAL   JAMA Ophthalmol 133 (2), 133-139 (2015)
+   PUBMED   25356532
+  REMARK    GeneRIF: Deleterious mutations in RAB28 result in a classic CRD
+            phenotype and are an infrequent cause of CRD in the Spanish
+            population.
+REFERENCE   3  (bases 1 to 1732)
+  AUTHORS   Shaffer JR, Polk DE, Wang X, Feingold E, Weeks DE, Lee MK, Cuenco
+            KT, Weyant RJ, Crout RJ, McNeil DW and Marazita ML.
+  TITLE     Genome-wide association study of periodontal health measured by
+            probing depth in adults ages 18-49 years
+  JOURNAL   G3 (Bethesda) 4 (2), 307-314 (2014)
+   PUBMED   24347629
+REFERENCE   4  (bases 1 to 1732)
+  AUTHORS   Roosing S, Rohrschneider K, Beryozkin A, Sharon D, Weisschuh N,
+            Staller J, Kohl S, Zelinger L, Peters TA, Neveling K, Strom TM, van
+            den Born LI, Hoyng CB, Klaver CC, Roepman R, Wissinger B, Banin E,
+            Cremers FP and den Hollander AI.
+  CONSRTM   European Retinal Disease Consortium
+  TITLE     Mutations in RAB28, encoding a farnesylated small GTPase, are
+            associated with autosomal-recessive cone-rod dystrophy
+  JOURNAL   Am. J. Hum. Genet. 93 (1), 110-117 (2013)
+   PUBMED   23746546
+  REMARK    GeneRIF: Autosomal-recessive cone-rod dystrophy is associated with
+            RAB28 mutations.
+REFERENCE   5  (bases 1 to 1732)
+  AUTHORS   Comuzzie AG, Cole SA, Laston SL, Voruganti VS, Haack K, Gibbs RA
+            and Butte NF.
+  TITLE     Novel genetic loci identified for the pathophysiology of childhood
+            obesity in the Hispanic population
+  JOURNAL   PLoS ONE 7 (12), e51954 (2012)
+   PUBMED   23251661
+REFERENCE   6  (bases 1 to 1732)
+  AUTHORS   Yoshimura S, Gerondopoulos A, Linford A, Rigden DJ and Barr FA.
+  TITLE     Family-wide characterization of the DENN domain Rab GDP-GTP
+            exchange factors
+  JOURNAL   J. Cell Biol. 191 (2), 367-381 (2010)
+   PUBMED   20937701
+REFERENCE   7  (bases 1 to 1732)
+  AUTHORS   Lee SH, Baek K and Dominguez R.
+  TITLE     Large nucleotide-dependent conformational change in Rab28
+  JOURNAL   FEBS Lett. 582 (29), 4107-4111 (2008)
+   PUBMED   19026641
+  REMARK    GeneRIF: Crystal structures of Rab28 in the active (GppNHp-bound)
+            and inactive (GDP-3'P-bound) forms at 1.5 and 1.1A resolution were
+            reported.
+REFERENCE   8  (bases 1 to 1732)
+  AUTHORS   Stenmark H and Olkkonen VM.
+  TITLE     The Rab GTPase family
+  JOURNAL   Genome Biol. 2 (5), REVIEWS3007 (2001)
+   PUBMED   11387043
+  REMARK    Review article
+REFERENCE   9  (bases 1 to 1732)
+  AUTHORS   Pereira-Leal JB and Seabra MC.
+  TITLE     The mammalian Rab family of small GTPases: definition of family and
+            subfamily sequence motifs suggests a mechanism for functional
+            specificity in the Ras superfamily
+  JOURNAL   J. Mol. Biol. 301 (4), 1077-1087 (2000)
+   PUBMED   10966806
+REFERENCE   10 (bases 1 to 1732)
+  AUTHORS   Brauers A, Schurmann A, Massmann S, Muhl-Zurbes P, Becker W,
+            Kainulainen H, Lie C and Joost HG.
+  TITLE     Alternative mRNA splicing of the novel GTPase Rab28 generates
+            isoforms with different C-termini
+  JOURNAL   Eur. J. Biochem. 237 (3), 833-840 (1996)
+   PUBMED   8647132
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from DA369194.1, BC035054.2 and
+            BQ021120.1.
+            This sequence is a reference standard in the RefSeqGene project.
+
+            [WARNING] On Nov 22, 2018 this sequence was replaced by
+            NM_001017979.3.
+
+            On Apr 25, 2009 this sequence version replaced NM_001017979.1.
+
+            Summary: This gene encodes a member of the Rab subfamily of
+            Ras-related small GTPases. The encoded protein may be involved in
+            regulating intracellular trafficking. Alternative splicing results
+            in multiple transcript variants. Pseudogenes of this gene are found
+            on chromosomes 9 and X. [provided by RefSeq, Apr 2009].
+
+            Transcript Variant: This variant (1) encodes the longest isoform
+            (1).
+
+            ##Evidence-Data-START##
+            Transcript exon combination :: BC035054.2, SRR1163657.385257.1
+                                           [ECO:0000332]
+            RNAseq introns              :: mixed/partial sample support
+                                           SAMEA1965299, SAMEA1966682
+                                           [ECO:0000350]
+            ##Evidence-Data-END##
+            COMPLETENESS: complete on the 3' end.
+PRIMARY     REFSEQ_SPAN         PRIMARY_IDENTIFIER PRIMARY_SPAN        COMP
+            1-239               DA369194.1         1-239
+            240-1715            BC035054.2         213-1688
+            1716-1732           BQ021120.1         1-17                c
+FEATURES             Location/Qualifiers
+     source          1..1732
+                     /organism="Homo sapiens"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:9606"
+                     /chromosome="4"
+                     /map="4p15.33"
+     gene            1..1732
+                     /gene="RAB28"
+                     /gene_synonym="CORD18"
+                     /note="RAB28, member RAS oncogene family"
+                     /db_xref="GeneID:9364"
+                     /db_xref="HGNC:HGNC:9768"
+                     /db_xref="MIM:612994"
+     exon            1..290
+                     /gene="RAB28"
+                     /gene_synonym="CORD18"
+                     /inference="alignment:Splign:2.1.0"
+     CDS             216..881
+                     /gene="RAB28"
+                     /gene_synonym="CORD18"
+                     /note="isoform 1 is encoded by transcript variant 1;
+                     Ras-related protein Rab-28"
+                     /codon_start=1
+                     /product="ras-related protein Rab-28 isoform 1"
+                     /protein_id="NP_001017979.1"
+                     /db_xref="CCDS:CCDS33961.1"
+                     /db_xref="GeneID:9364"
+                     /db_xref="HGNC:HGNC:9768"
+                     /db_xref="MIM:612994"
+                     /translation="MSDSEEESQDRQLKIVVLGDGASGKTSLTTCFAQETFGKQYKQT
+                     IGLDFFLRRITLPGNLNVTLQIWDIGGQTIGGKMLDKYIYGAQGVLLVYDITNYQSFE
+                     NLEDWYTVVKKVSEESETQPLVALVGNKIDLEHMRTIKPEKHLRFCQENGFSSHFVSA
+                     KTGDSVFLCFQKVAAEILGIKLNKAEIEQSQRVVKADIVNYNQEPMSRTVNPPRSSMC
+                     AVQ"
+     misc_feature    219..221
+                     /gene="RAB28"
+                     /gene_synonym="CORD18"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="N-acetylserine. {ECO:0000244|PubMed:21406692};
+                     propagated from UniProtKB/Swiss-Prot (P51157.2); other
+                     site"
+     misc_feature    237..239
+                     /gene="RAB28"
+                     /gene_synonym="CORD18"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="Phosphoserine. {ECO:0000244|PubMed:21406692};
+                     propagated from UniProtKB/Swiss-Prot (P51157.2); other
+                     site"
+     misc_feature    336..362
+                     /gene="RAB28"
+                     /gene_synonym="CORD18"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (P51157.2);
+                     Region: Effector region. {ECO:0000250}"
+     misc_feature    867..869
+                     /gene="RAB28"
+                     /gene_synonym="CORD18"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="Cysteine methyl ester. {ECO:0000305}; propagated
+                     from UniProtKB/Swiss-Prot (P51157.2); other site"
+     exon            291..387
+                     /gene="RAB28"
+                     /gene_synonym="CORD18"
+                     /inference="alignment:Splign:2.1.0"
+     exon            388..476
+                     /gene="RAB28"
+                     /gene_synonym="CORD18"
+                     /inference="alignment:Splign:2.1.0"
+     exon            477..606
+                     /gene="RAB28"
+                     /gene_synonym="CORD18"
+                     /inference="alignment:Splign:2.1.0"
+     exon            607..710
+                     /gene="RAB28"
+                     /gene_synonym="CORD18"
+                     /inference="alignment:Splign:2.1.0"
+     exon            711..788
+                     /gene="RAB28"
+                     /gene_synonym="CORD18"
+                     /inference="alignment:Splign:2.1.0"
+     exon            789..1716
+                     /gene="RAB28"
+                     /gene_synonym="CORD18"
+                     /inference="alignment:Splign:2.1.0"
+     regulatory      1697..1702
+                     /regulatory_class="polyA_signal_sequence"
+                     /gene="RAB28"
+                     /gene_synonym="CORD18"
+     polyA_site      1716
+                     /gene="RAB28"
+                     /gene_synonym="CORD18"
+ORIGIN
+        1 gtgcgcgtag ggggcggggc cgcgcgcaga gggcggggag gtgggcaaga tggcgcttgc
+       61 cgagtgattc tcctcgaata cctcctgccg gcgcggagac accggggcgg gggtcctgcc
+      121 gcaactacct cccttcctcc tctcccccgc ccccggagcc ttcatccttc ccttcccccc
+      181 ccacctcgag gggcgggcct ggttcccggg acaccatgtc ggactctgag gaggagagcc
+      241 aggaccggca actgaaaatc gtcgtgctgg gggacggcgc ctccgggaag acctccttaa
+      301 ctacgtgttt tgctcaagaa acttttggga aacagtacaa acaaactata ggactggatt
+      361 tctttttgag aaggataaca ttgccaggaa acttgaatgt tacccttcaa atttgggata
+      421 taggagggca gacaatagga ggcaaaatgt tggataaata tatctatgga gcacagggag
+      481 tcctcttggt atatgatatt acaaattatc aaagctttga gaatttagaa gattggtata
+      541 ctgtggtgaa gaaagtgagc gaggagtcag aaactcagcc actggttgcc ttggtaggca
+      601 ataaaattga tttggagcat atgcgaacaa taaaacctga aaaacactta cggttttgcc
+      661 aggaaaatgg ttttagtagc cactttgtct cagccaagac aggagactct gtcttcctgt
+      721 gctttcagaa agttgctgct gaaatccttg ggatcaaatt aaacaaagca gaaatagaac
+      781 agtcacagag ggtggtgaag gcagatattg taaactacaa ccaggaacct atgtcaagga
+      841 ctgttaaccc tcctagaagc tctatgtgtg cagttcagtg agcgcatttt tcttttgtgt
+      901 tgatagttct ggctgccctt cacctctggg tgggcccgag gacttctagg aacttgtttt
+      961 atcagtgacc atctctgtag ttcagttaac actttactcc caacttgctt catcattgct
+     1021 attgcctcac agtggcaggc agctccttgg atttgaaaga attcaacttt gggaccacac
+     1081 actttgaatt caaaatggaa aacccattcc ctggaattag actgcttcat tgcaaaagaa
+     1141 tgatgttgtt tctttgtatg tccttgcttc ttttttcatt gatgtaaatt tttttaactt
+     1201 aatatgaaaa ctctccaagt cttgatcatc agccaggatt ttgccacagc aatttcattc
+     1261 tcttatcgga acttgtatgt gtcaaagtat acttcagagt gcaaacatta agcaagtaat
+     1321 atattttacc tacagatact tatgaagaca ttctttcgct atcgtgagta aaagtatata
+     1381 aagctgtttc taactgaaaa tgcttgaaat aagcctgtaa tagaaatatt ttttcatttt
+     1441 ttaaaaaagg gcctaaattg tttatattgt agtttgtaac tcacaaagta atatttgata
+     1501 ttgtattttt attactgtat cgttgtcgtt atgtattgtg taatactcag gtttgaaggc
+     1561 tttctgaatt ctgataaatg ttcagctgat gctccacgtg gaatttctct tgcaaactgc
+     1621 ataagagtac tcccgagaat gagttatgac attgtggatc agactgtacc tgatgttcag
+     1681 atgtttttct ttcacaaata aacttattta aattacaaaa aaaaaaaaaa aa
+//

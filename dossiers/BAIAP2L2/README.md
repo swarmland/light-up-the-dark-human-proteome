@@ -27,5 +27,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [78294a739909](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/78294a73990978ec2349046c13010b22eb40a150) | Mouse cochlear hair cells showed BAIAP2L2–EPS8 proximity-ligation signal enriched at row 2 tips. The separate pull-down uses tagged constructs. [Figs. 1–2](https://pmc.ncbi.nlm.nih.gov/articles/PMC9250357/) |
 | | | | |

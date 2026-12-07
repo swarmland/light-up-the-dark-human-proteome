@@ -26,5 +26,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [83cd2bd4667e](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/83cd2bd4667ef088f8f86af616169a9b79cfd152) | CNFN-deficient human epidermal sheets fragmented more easily after dispase and mechanical stress, and the oral model showed separation between keratinocytes. [Primary epithelial study](https://pubmed.ncbi.nlm.nih.gov/31129056/) |
 | | | | |

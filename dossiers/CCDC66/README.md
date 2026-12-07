@@ -27,5 +27,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [4983748400cf](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/4983748400cf3283581fe6278825b1ebd7499ed9) | The cone-rod dystrophy study excluded the CCDC66 variant by linkage and segregation in its pedigree. A separate study reported segregation of p.Gln58Ter with high myopia in one family. [Cone-rod dystrophy](https://pubmed.ncbi.nlm.nih.gov/28369829/) · [High myopia](https://pubmed.ncbi.nlm.nih.gov/37852749/) |
 | | | | |

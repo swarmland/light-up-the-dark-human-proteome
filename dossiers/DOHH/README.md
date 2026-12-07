@@ -24,4 +24,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [b5a3e719ac](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/b5a3e719ac2485968c635eb251ea1fa434ab7173) | Replayed ten sources and matched all 302 residues. Verified NM_031304.5 Tyr280Ter, both 4D4Z chain mappings and the original fibroblast eIF5A form measurements. |

@@ -24,6 +24,7 @@ assert len(sequence) == 425 and sequence == "".join(chain)
 model = next(m for m in record("model") if m["entryId"] == "AF-Q2WEN9-F1")
 assert (model["entryId"], model["latestVersion"]) == ("AF-Q2WEN9-F1", 6)
 assert (model["uniprotStart"], model["uniprotEnd"]) == (1, 425)
+assert model["sequence"] == sequence
 assert model["globalMetricValue"] == 90.25
 
 matches = {
@@ -44,4 +45,8 @@ assert atlas["RNA tissue specific nTPM"] == {"pancreas": "1.9"}
 edge = next(edge for edge in record("partners") if edge["preferredName_B"] == "TECTA")
 assert edge["stringId_A"] == "9606.ENSP00000466561" and edge["ncbiTaxonId"] == 9606
 assert (edge["score"], edge["tscore"], edge["escore"]) == (0.715, 0.704, 0.046)
+variant = next(feature for feature in identity["features"] if feature.get("featureId") == "VAR_067769")
+assert tuple(variant["location"][key]["value"] for key in ("start", "end")) == (140, 140)
+assert variant["alternativeSequence"] == {"originalSequence": "T", "alternativeSequences": ["P"]}
+assert sequence[139] == "T"
 print("CEACAM16 sequence, model, domain intervals, expression and STRING channels verified")

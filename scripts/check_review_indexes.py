@@ -49,7 +49,14 @@ def check(root):
             if gene in seen:
                 raise ValueError(f"Duplicate review row for {gene}")
             seen.add(gene)
-            for ref in ("HEAD", row["sha"]):
+            source_revision = row["sha"]
+            source_object = subprocess.run(
+                ["git", "cat-file", "-t", source_revision],
+                cwd=root, capture_output=True, text=True,
+            )
+            if source_object.returncode or source_object.stdout.strip() != "commit":
+                raise ValueError(f"{gene}: source revision {source_revision} is not a commit")
+            for ref in ("HEAD", source_revision):
                 tree = subprocess.check_output(
                     ["git", "rev-parse", "--verify", f"{ref}:dossiers/{gene}"],
                     cwd=root, text=True,

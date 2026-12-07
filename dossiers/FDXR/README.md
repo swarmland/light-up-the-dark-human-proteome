@@ -24,4 +24,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [59179b61df](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/59179b61df213ac86ad7b36abd4da7ecb1cafac8) | Replayed thirteen sources and verified the archived 491-residue match, current RefSeq Arg123/Gln123 discrepancy, Arg392 versus Arg386 isoform coordinates, bovine structural template and original patient fibroblast respiratory readouts. |

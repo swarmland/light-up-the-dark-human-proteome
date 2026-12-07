@@ -1,0 +1,28 @@
+dossier	record	source_url	result
+KPLCE	identity.json	https://rest.uniprot.org/uniprotkb/Q5T750.json	identical
+KPLCE	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q5T750	identical
+KPLCE	families.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q5T750/	identical
+KPLCE	atlas.json	https://www.proteinatlas.org/ENSG00000198854.json	identical
+KPLCE	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000357764&species=9606&limit=10&required_score=400	identical
+KPLCE	refseq.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001019850.1&rettype=fasta&retmode=text	outer whitespace only
+KPLCE	historical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=AAB83961.1&rettype=fasta&retmode=text	outer whitespace only
+KPLCE	verifier		saved and fresh passed
+CLUAP1	identity.json	https://rest.uniprot.org/uniprotkb/Q96AJ1.json	outer whitespace only
+CLUAP1	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q96AJ1	outer whitespace only
+CLUAP1	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q96AJ1/	outer whitespace only
+CLUAP1	atlas.json	https://www.proteinatlas.org/ENSG00000103351.json	identical
+CLUAP1	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000344392&species=9606&limit=10&required_score=400	outer whitespace only
+CLUAP1	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_055856.1&rettype=fasta&retmode=text	outer whitespace only
+CLUAP1	short.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_079069.1&rettype=fasta&retmode=text	outer whitespace only
+CLUAP1	zebrafish.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_998173.1&rettype=fasta&retmode=text	outer whitespace only
+CLUAP1	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=26820066,28679688&retmode=json	identical
+CLUAP1	verifier		saved and fresh passed
+RAX2	identity.json	https://rest.uniprot.org/uniprotkb/Q96IS3.json	outer whitespace only
+RAX2	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q96IS3	outer whitespace only
+RAX2	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q96IS3/	outer whitespace only
+RAX2	atlas.json	https://www.proteinatlas.org/ENSG00000173976.json	identical
+RAX2	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000450456&species=9606&limit=10&required_score=400	outer whitespace only
+RAX2	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_116142.1&rettype=fasta&retmode=text	outer whitespace only
+RAX2	alternate.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001306003.2&rettype=fasta&retmode=text	outer whitespace only
+RAX2	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=15028672,25789692,30377383&retmode=json	identical
+RAX2	verifier		saved and fresh passed

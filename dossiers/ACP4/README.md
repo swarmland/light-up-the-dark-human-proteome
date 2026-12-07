@@ -26,5 +26,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [67584af8f9](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/67584af8f9a3739e6df2e3bac9409cc56171033d) | Replayed seven source requests, checked the RefSeq chain and verified the founder allele against the results, pedigree figure and reference residue. Checked the mouse localization and knock-in readouts against the primary paper. |
 | | | | |

@@ -23,4 +23,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [8c9e26b0ca](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/8c9e26b0caea9e80dc02a754c3adfd9b972a11b9) | Replayed ten sources. Verified Arg417Ter on the human precursor and Arg417 mapping to 7TTR position 294, plus exact 707-residue match and the published disaggregation assay. |

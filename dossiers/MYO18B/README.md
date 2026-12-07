@@ -25,5 +25,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [d8cb87177c](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/d8cb87177ca1ca85fe0c17917559aff223652ba0) | Replayed all seven requests and verified the full sequence and model coverage. Checked the human biopsy, zebrafish muscle preparations, and recombinant assay scope against the primary studies. |
 | | | | |

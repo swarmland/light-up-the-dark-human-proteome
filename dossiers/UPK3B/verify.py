@@ -23,12 +23,19 @@ refseq = "".join(chain)
 assert len(sequence) == len(refseq) == 320
 assert [(i, a, b) for i, (a, b) in enumerate(zip(sequence, refseq), 1) if a != b] == [(319, "W", "R")]
 
+variant = next(feature for feature in identity["features"] if feature.get("featureId") == "VAR_047805")
+assert variant["type"] == "Natural variant"
+assert tuple(variant["location"][key]["value"] for key in ("start", "end")) == (319, 319)
+assert variant["alternativeSequence"] == {"originalSequence": "W", "alternativeSequences": ["R"]}
+assert {"database": "dbSNP", "id": "rs1799126"} in variant["featureCrossReferences"]
+
 models = {m["entryId"]: m for m in record("model")}
 model = models["AF-Q9BT76-F1"]
 alternative = models["AF-Q9BT76-3-F1"]
 assert (alternative["uniprotEnd"], alternative["globalMetricValue"]) == (276, 81.06)
 assert (model["entryId"], model["latestVersion"]) == ("AF-Q9BT76-F1", 6)
 assert (model["uniprotStart"], model["uniprotEnd"]) == (1, 320)
+assert model["sequence"] == sequence
 assert model["globalMetricValue"] == 52.72
 
 matches = {

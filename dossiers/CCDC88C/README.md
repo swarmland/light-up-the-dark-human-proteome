@@ -23,4 +23,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [5e928f98df](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/5e928f98df7da8e506375edd5a0a5287b5f3ec9a) | Replayed nine sources, matched all 2,028 residues and verified the 26th altered codon is a stop on both reference versions. Checked the human family finding against the independent tail-deletion pulldown experiments. |

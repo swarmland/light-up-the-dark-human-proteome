@@ -18,3 +18,5 @@ Ten dossier verifiers passed on 74 fresh records between 2026-12-07 05:05:27 UTC
 The first WDR72 PubMed request returned HTTP 429. I reran all seven WDR72 requests from the same checkout starting at 2026-12-07 05:06:17 UTC, and its verifier passed. The MINAR2 XML matched after applying the saved file’s line-end whitespace normalization.
 
 The [per-file transcript](FOURTH-TEN-LIVE-RESULTS.tsv) records the successful comparisons and verifier outcomes. Record independent scientific review in each dossier separately.
+
+The [verified review branch](https://github.com/swarmland/light-up-the-dark-human-proteome/tree/ade5e01933a96af9c84a97152dc526ae1ec7ee95) includes all forty pinned trees and the replay script. [Hosted CI](https://github.com/swarmland/light-up-the-dark-human-proteome/actions/runs/47753893023) ran the index checker and offline dossier verifiers.

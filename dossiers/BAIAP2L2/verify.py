@@ -24,7 +24,17 @@ assert len(sequence) == 529 and sequence == "".join(chain)
 model = record("model")[0]
 assert (model["entryId"], model["latestVersion"]) == ("AF-Q6UXY1-F1", 6)
 assert (model["uniprotStart"], model["uniprotEnd"]) == (1, 529)
+assert model["sequence"] == sequence
 assert model["globalMetricValue"] == 69.88 and model["fractionPlddtVeryLow"] == 0.403
+
+entry = record("pdb-entry")
+assert entry["rcsb_id"] == "3OK8"
+assert entry["exptl"][0]["method"] == "X-RAY DIFFRACTION"
+assert entry["rcsb_entry_info"]["resolution_combined"] == [2.25]
+entity = record("pdb-entity")
+assert entity["rcsb_id"] == "3OK8_1"
+assert entity["entity_poly"]["rcsb_sample_sequence_length"] == 222
+assert {source["ncbi_taxonomy_id"] for source in entity["rcsb_entity_source_organism"]} == {10090}
 
 matches = {
     (entry["metadata"]["accession"], fragment["start"], fragment["end"])
@@ -43,4 +53,4 @@ assert atlas["RNA tissue specific nTPM"] == {"intestine": "92.8", "kidney": "36.
 edge = next(edge for edge in record("partners") if edge["preferredName_B"] == "CLTCL1")
 assert edge["stringId_A"] == "9606.ENSP00000371085" and edge["ncbiTaxonId"] == 9606
 assert (edge["score"], edge["dscore"], edge["escore"]) == (0.901, 0.9, 0)
-print("BAIAP2L2 sequence, model, domain intervals, expression and STRING channels verified")
+print("BAIAP2L2 sequence, human model, mouse structure, domain intervals, expression and STRING channels verified")

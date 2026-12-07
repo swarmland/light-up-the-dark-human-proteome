@@ -1,0 +1,7 @@
+identity.json	https://rest.uniprot.org/uniprotkb/Q5T750.json
+model.json	https://alphafold.ebi.ac.uk/api/prediction/Q5T750
+families.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q5T750/
+atlas.json	https://www.proteinatlas.org/ENSG00000198854.json
+partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000357764&species=9606&limit=10&required_score=400
+refseq.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001019850.1&rettype=fasta&retmode=text
+historical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=AAB83961.1&rettype=fasta&retmode=text

@@ -25,5 +25,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [bc4dfe159e](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/bc4dfe159e2c3e4f26d38187ffc3dde7f0389d57) | Replayed nine source requests, verified the full 886-residue human reference and reconstructed all 524 deposited 8V3N chain residues. Checked the two Trp57Ter families, the human peptide assay and the mouse imaging phenotypes against the primary studies. |
 | | | | |

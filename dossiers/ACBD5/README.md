@@ -24,4 +24,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [c8ca798b72](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/c8ca798b727ae298f7aa61d96eea40149dfd4795) | Replayed eleven sources. Checked both isoform sequences and the Trp489Ter to canonical Trp498 mapping, the human 3FLV domain fragment, and separate VLCFA patient-cell and acyl-CoA binding reports. |

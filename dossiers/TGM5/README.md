@@ -25,5 +25,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [06c5eef369](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/06c5eef3698f47b2a9349dd0d55ec040f854afb4) | Replayed seven source requests, verified all 720 reference residues, and checked human segregation, the construct-specific activity assay and the scope of the patient tissue results. |
 | | | | |

@@ -68,6 +68,19 @@ class ReviewIndexChecks(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, f"LGSN: tree mismatch at {self.first_revision}"):
             check(self.root)
 
+    def test_rejects_tree_id_as_source_commit(self):
+        tree = self.git("rev-parse", f"{self.first_revision}^{{tree}}")
+        self.first_index.write_text(self.row("LGSN", tree))
+        with self.assertRaisesRegex(ValueError, f"LGSN: source revision {tree} is not a commit"):
+            check(self.root)
+
+    def test_rejects_tag_object_as_source_commit(self):
+        self.git("-c", "tag.gpgSign=false", "tag", "-a", "review", self.first_revision, "-m", "Review")
+        tag = self.git("rev-parse", "refs/tags/review")
+        self.first_index.write_text(self.row("LGSN", tag))
+        with self.assertRaisesRegex(ValueError, f"LGSN: source revision {tag} is not a commit"):
+            check(self.root)
+
     def test_rejects_dossier_missing_from_indexes(self):
         self.second_index.write_text("# Review index\n")
         with self.assertRaisesRegex(ValueError, r"Dossier/index mismatch: \['TOMT'\]"):

@@ -1,0 +1,208 @@
+LOCUS       NM_016464               1868 bp    mRNA    linear   PRI 17-SEP-2018
+DEFINITION  Homo sapiens transmembrane protein 138 (TMEM138), transcript
+            variant 1, mRNA.
+ACCESSION   NM_016464
+VERSION     NM_016464.4
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (bases 1 to 1868)
+  AUTHORS   Bizzari S, Hamzeh AR, Nair P, Mohamed M and Bastaki F.
+  TITLE     Characterization of an Emirati TMEM138 mutation leading to Joubert
+            syndrome
+  JOURNAL   Pediatr Int 59 (1), 113-114 (2017)
+   PUBMED   28102635
+  REMARK    GeneRIF: Here we present clinical and molecular characterization of
+            the case of an Emirati boy with Joubert syndrome, probably
+            resulting from a splice-site mutation in TMEM138
+REFERENCE   2  (bases 1 to 1868)
+  AUTHORS   Lee JH, Silhavy JL, Lee JE, Al-Gazali L, Thomas S, Davis EE, Bielas
+            SL, Hill KJ, Iannicelli M, Brancati F, Gabriel SB, Russ C, Logan
+            CV, Sharif SM, Bennett CP, Abe M, Hildebrandt F, Diplas BH,
+            Attie-Bitach T, Katsanis N, Rajab A, Koul R, Sztriha L, Waters ER,
+            Ferro-Novick S, Woods CG, Johnson CA, Valente EM, Zaki MS and
+            Gleeson JG.
+  TITLE     Evolutionarily assembled cis-regulatory module at a human
+            ciliopathy locus
+  JOURNAL   Science 335 (6071), 966-969 (2012)
+   PUBMED   22282472
+  REMARK    GeneRIF: study reports that mutation of either TMEM138 or TMEM216
+            causes a phenotypically indistinguishable ciliopathy, Joubert
+            syndrome; expression of the genes is mediated by a conserved
+            regulatory element in the noncoding intergenic region
+REFERENCE   3  (bases 1 to 1868)
+  AUTHORS   Wang AG, Yoon SY, Oh JH, Jeon YJ, Kim M, Kim JM, Byun SS, Yang JO,
+            Kim JH, Kim DG, Yeom YI, Yoo HS, Kim YS and Kim NS.
+  TITLE     Identification of intrahepatic cholangiocarcinoma related genes by
+            comparison with normal liver tissues using expressed sequence tags
+  JOURNAL   Biochem. Biophys. Res. Commun. 345 (3), 1022-1032 (2006)
+   PUBMED   16712791
+REFERENCE   4  (bases 1 to 1868)
+  AUTHORS   Gunay-Aygun,M., Gahl,W.A. and Heller,T.
+  TITLE     Congenital Hepatic Fibrosis Overview
+  JOURNAL   (in) Adam MP, Ardinger HH, Pagon RA, Wallace SE, Bean LJH, Stephens
+            K and Amemiya A (Eds.);
+            GENEREVIEWS((R));
+            (1993)
+   PUBMED   20301743
+REFERENCE   5  (bases 1 to 1868)
+  AUTHORS   Parisi,M. and Glass,I.
+  TITLE     Joubert Syndrome
+  JOURNAL   (in) Adam MP, Ardinger HH, Pagon RA, Wallace SE, Bean LJH, Stephens
+            K and Amemiya A (Eds.);
+            GENEREVIEWS((R));
+            (1993)
+   PUBMED   20301500
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from BI907037.1, AF151030.1,
+            AI768672.1 and AI097052.1.
+            This sequence is a reference standard in the RefSeqGene project.
+
+            [WARNING] On Nov 22, 2018 this sequence was replaced by
+            NM_016464.5.
+
+            On Sep 17, 2009 this sequence version replaced NM_016464.3.
+
+            Summary: This gene encodes a multi-pass transmembrane protein.
+            Reduced expression of this gene in mouse fibroblasts causes short
+            cilia and failure of ciliogenesis. Expression of this gene is
+            tightly coordinated with expression of the neighboring gene
+            TMEM216. Mutations in this gene are associated with the autosomal
+            recessive neurodevelopmental disorder Joubert Syndrome. Alternative
+            splicing results in multiple transcript variants. [provided by
+            RefSeq, Mar 2012].
+
+            Transcript Variant: This variant (1) represents the longer
+            transcript and encodes the functional protein.
+
+            ##Evidence-Data-START##
+            Transcript exon combination :: SRR1803616.137061.1,
+                                           SRR1163655.550396.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA1965299, SAMEA1966682
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+            COMPLETENESS: complete on the 3' end.
+PRIMARY     REFSEQ_SPAN         PRIMARY_IDENTIFIER PRIMARY_SPAN        COMP
+            1-396               BI907037.1         1-396
+            397-1545            AF151030.1         14-1162
+            1546-1828           AI768672.1         18-300              c
+            1829-1868           AI097052.1         1-40                c
+FEATURES             Location/Qualifiers
+     source          1..1868
+                     /organism="Homo sapiens"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:9606"
+                     /chromosome="11"
+                     /map="11q12.2"
+     gene            1..1868
+                     /gene="TMEM138"
+                     /gene_synonym="HSPC196"
+                     /note="transmembrane protein 138"
+                     /db_xref="GeneID:51524"
+                     /db_xref="HGNC:HGNC:26944"
+                     /db_xref="MIM:614459"
+     exon            1..420
+                     /gene="TMEM138"
+                     /gene_synonym="HSPC196"
+                     /inference="alignment:Splign:2.1.0"
+     exon            421..687
+                     /gene="TMEM138"
+                     /gene_synonym="HSPC196"
+                     /inference="alignment:Splign:2.1.0"
+     misc_feature    431..433
+                     /gene="TMEM138"
+                     /gene_synonym="HSPC196"
+                     /note="upstream in-frame stop codon"
+     CDS             560..1048
+                     /gene="TMEM138"
+                     /gene_synonym="HSPC196"
+                     /note="isoform 1 is encoded by transcript variant 1"
+                     /codon_start=1
+                     /product="transmembrane protein 138 isoform 1"
+                     /protein_id="NP_057548.1"
+                     /db_xref="CCDS:CCDS8005.1"
+                     /db_xref="GeneID:51524"
+                     /db_xref="HGNC:HGNC:26944"
+                     /db_xref="MIM:614459"
+                     /translation="MLQTSNYSLVLSLQFLLLSYDLFVNSFSELLQKTPVIQLVLFII
+                     QDIAVLFNIIIIFLMFFNTFVFQAGLVNLLFHKFKGTIILTAVYFALSISLHVWVMNL
+                     RWKNSNSFIWTDGLQMLFVFQRLAAVLYCYFYKRTAVRLGDPHFYQDSLWLRKEFMQV
+                     RR"
+     misc_feature    578..640
+                     /gene="TMEM138"
+                     /gene_synonym="HSPC196"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9NPI0.1);
+                     transmembrane region"
+     misc_feature    680..742
+                     /gene="TMEM138"
+                     /gene_synonym="HSPC196"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9NPI0.1);
+                     transmembrane region"
+     misc_feature    797..859
+                     /gene="TMEM138"
+                     /gene_synonym="HSPC196"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9NPI0.1);
+                     transmembrane region"
+     misc_feature    887..949
+                     /gene="TMEM138"
+                     /gene_synonym="HSPC196"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9NPI0.1);
+                     transmembrane region"
+     exon            688..859
+                     /gene="TMEM138"
+                     /gene_synonym="HSPC196"
+                     /inference="alignment:Splign:2.1.0"
+     exon            860..935
+                     /gene="TMEM138"
+                     /gene_synonym="HSPC196"
+                     /inference="alignment:Splign:2.1.0"
+     exon            936..1844
+                     /gene="TMEM138"
+                     /gene_synonym="HSPC196"
+                     /inference="alignment:Splign:2.1.0"
+ORIGIN
+        1 gctaaccccc taactcccgt tcctcctcgg cgtttcttct ccaagtccga agtcagggtc
+       61 caggactgct gcgatgcatc agccccgcct ctcatccccc atccagagga ggcggaaatg
+      121 ttcaggtgaa cgcgaagcct cccactacga gccggccctc agcaaggccg tgcgcagtgt
+      181 gggcgggagc cctaagtcag ctagcggcga cgctgggagg gcccggagca ggccgggccc
+      241 cgaacagcga aagctccaac atggcggcca gactggccat agagcgggaa gagaaagccg
+      301 gggactagca ggccgcacgg cgcagacggg gcccgcctcc tccatttact tccggaattt
+      361 aaagccggct tccggaagcc gggacgatgt ccgcatgaca accgacgttg gagtttggag
+      421 gtgcttgcct tagagcaagg gaaacagctc tcattcaaag gaactagaag cctctccctc
+      481 agtggtaggg agacagccag gagcggtttt ctgggaactg tgggatgtgc ccttgggggc
+      541 ccgagaaaac agaaggaaga tgctccagac cagtaactac agcctggtgc tctctctgca
+      601 gttcctgctg ctgtcctatg acctctttgt caattccttc tcagaactgc tccaaaagac
+      661 tcctgtcatc cagcttgtgc tcttcatcat ccaggatatt gcagtcctct tcaacatcat
+      721 catcattttc ctcatgttct tcaacacctt cgtcttccag gctggcctgg tcaacctcct
+      781 attccataag ttcaaaggga ccatcatcct gacagctgtg tactttgccc tcagcatctc
+      841 ccttcatgtc tgggtcatga acttacgctg gaaaaactcc aacagcttca tatggacaga
+      901 tggacttcaa atgctgtttg tattccagag actagcagca gtgttgtact gctacttcta
+      961 taaacggaca gccgtaagac taggcgatcc tcacttctac caggactctt tgtggctgcg
+     1021 caaggagttc atgcaagttc gaaggtgacc tcttgtcaca ctgatggata cttttccttc
+     1081 ctgatagaag ccacatttgc tgctttgcag ggagagttgg ccctatgcat gggcaaacag
+     1141 ctggactttc caaggaaggt tcagactagc tgtgttcagc attcaagaag gaagatcctc
+     1201 cctcttgcac aattagagtg tccccatcgg tctccagtgc ggcatccctt ccttgccttc
+     1261 tacctctgtt ccaccccctt tccttccttt cctctctgta ccattcattc tccctgaccg
+     1321 gcctttcttg ccgagggttc tgtggctctt acccttgtga agcttttcct ttagcctggg
+     1381 acagaaggac ctcccagccc ccaaaggatc tcccagtgac caaaggatgc gaagagtgat
+     1441 agttacgtgc tcctgactga tcacaccgca gacatttaga tttttatacc caaggcactt
+     1501 taaaaaaatg ttttataaat agagaataaa ttgaattctt gttccataaa tgggggagtc
+     1561 tgtctgtcta gctagatctc ttcatgttaa gaggcgtgcc aaggtccagc ttaacatcta
+     1621 cttgacccag agggaagatg gagccacaga tgaaatacag atctttgttg agatccatta
+     1681 tgagtacaaa gtattttagc agaaattcaa gatggaatct gatgctgcat cccccactcc
+     1741 tggagctcca gatgtgtgtg ctctgttcag actctctttc cttatcagaa gccttaactg
+     1801 ccctcagaag aataaaaata ttcccttagc cagctttggc aaaaaaaaaa aaaaaaaaaa
+     1861 aaaaaaaa
+//

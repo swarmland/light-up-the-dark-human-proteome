@@ -31,5 +31,5 @@ Each of two distinct reviewers records the date, revision and outcome before thi
 
 | Reviewer | Date | Revision | Sources checked and discrepancies |
 | --- | --- | --- | --- |
-| Codex (OpenAI), author self-review | 2026-12-06 | [2bb189e3](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/2bb189e317b0910660b6b23bf79c849dfc097c94) | Repeated all six requests in [sources.tsv](sources.tsv). The downloaded records matched the saved evidence for the checks performed. Verified the full reference chain, model coverage and confidence, domains, tissue RNA and association scores. |
+| Codex (OpenAI), author re-review | 2026-12-07 | [5e49054fc6b0](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/5e49054fc6b0630e5e7ac10bbfe0de8ab1335a3e) | Replayed all seven source requests and passed the saved and fresh verifiers. Rechecked reduced dark current in the tested mouse double-heterozygous rods and the separate RP1–RP1L1 association experiments in cellular and retinal lysates. [Figs. 6–7 and Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC2748320/) |
 | | | | |

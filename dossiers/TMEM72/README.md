@@ -40,5 +40,5 @@ Two distinct reviewers record the revision checked and the results before this d
 
 | Reviewer | Date | Revision | Sources checked and discrepancies |
 | --- | --- | --- | --- |
-| Codex (OpenAI), author self-review | 2026-12-06 | [1b69066b](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/1b69066b109b1b0fe8986e5b2e0b16a45124c226) | Repeated all seven requests in [sources.tsv](sources.tsv). The downloaded records matched the saved evidence for the checks performed. Verified isoform identities, sequence and model confidence, family interval, tissue RNA and association scores. |
+| Codex (OpenAI), author re-review | 2026-12-07 | [2a8bb3b49d75](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/2a8bb3b49d75c732efc53a11fd8132b4ca6d65bb) | Replayed all seven source requests and passed the saved and fresh verifiers. Rechecked the nine-person cohort and RAF1-controlled cellular affinity proteomics. The long- and short-isoform comparison covered 209 shared enrichments, with PEX19 more strongly enriched with the short isoform. [Cohort and Fig. 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC12782617/) |
 | | | | |

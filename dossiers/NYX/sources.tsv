@@ -1,0 +1,6 @@
+identity.json	https://rest.uniprot.org/uniprotkb/Q9GZU5.json
+model.json	https://alphafold.ebi.ac.uk/api/prediction/Q9GZU5
+domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q9GZU5/?page_size=200
+atlas.json	https://www.proteinatlas.org/ENSG00000188937.json
+partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000340328&species=9606&limit=10&required_score=400
+refseq.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_072089.2&rettype=fasta&retmode=text

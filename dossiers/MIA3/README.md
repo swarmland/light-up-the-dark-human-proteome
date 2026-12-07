@@ -24,4 +24,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [1ba1ff7eb4](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/1ba1ff7eb47e3dd9a15abc6a197ec6fb86eba0e1) | Replayed eleven public sources. Verified the canonical and longer references, the synonymous codon, the 22-base exon loss and tenth altered stop codon, plus independent 7R3M mapping and cell secretion results. |

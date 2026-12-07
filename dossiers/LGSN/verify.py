@@ -103,4 +103,13 @@ for channel, value in (("score", 0.932), ("tscore", 0.932), ("escore", 0)):
 studies = ElementTree.parse(root / "lens-studies.xml")
 pmids = sorted(p.text for p in studies.findall("./PubmedArticle/MedlineCitation/PMID"))
 check("study identifiers", pmids, ["12107413", "17010935"])
-print("Verified LGSN identity, human model, mouse map and assembly, domains, tissue RNA, interaction scores and study identifiers.")
+
+filament_study = ElementTree.parse(root / "filament-study.xml")
+study, = filament_study.findall("./PubmedArticle")
+check("filament study PMID", study.findtext("./MedlineCitation/PMID"), "18178558")
+check(
+    "filament study DOI",
+    study.findtext("./PubmedData/ArticleIdList/ArticleId[@IdType='doi']"),
+    "10.1074/jbc.M709144200",
+)
+print("Verified LGSN identity, isoforms, human model, mouse structure, domains, expression, associations and primary citations.")

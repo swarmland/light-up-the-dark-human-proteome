@@ -9,3 +9,4 @@ entry.json	https://data.rcsb.org/rest/v1/core/entry/2J9I
 entity.json	https://data.rcsb.org/rest/v1/core/polymer_entity/2J9I/1
 assembly.json	https://data.rcsb.org/rest/v1/core/assembly/2J9I/1
 map.json	https://www.ebi.ac.uk/emdb/api/entry/EMD-1290
+filament-study.xml	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=18178558&retmode=xml

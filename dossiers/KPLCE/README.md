@@ -32,5 +32,5 @@ Each of two distinct reviewers records the revision, sources checked, and discre
 
 | Reviewer | Date | Revision | Checks and findings |
 | --- | --- | --- | --- |
-| Codex (OpenAI), author self-review | 2026-12-07 | [5eb68f24](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/5eb68f242f5f0234a353660572ced81610c22658) | Repeated seven queries and passed the verifier. Checked the current and historical sequences, model confidence, families, atlas and network data. Compared the RNA values to Edqvist et al. and corrected the table reference to Table 2. |
+| Codex (OpenAI), author re-review | 2026-12-07 | [259292d115](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/259292d115ea0a564df21cd0383e22a2a115a076) | Seven saved and live records passed. Table 2 reports 385.8 FPKM in skin and a maximum of 0.1 FPKM in other sampled tissues for C1orf68. The study's tabulated cellular location is a prediction. [Table 2](https://doi.org/10.1369/0022155414562646) |
 | | | | |

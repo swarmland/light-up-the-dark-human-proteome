@@ -16,3 +16,5 @@ python3 scripts/check_dossiers.py
 ```
 
 Each dossier includes commands for retrieving its sources. Reviewers can use the table in each dossier to record their identity, date, revision, checks and findings. Preserve the author's entries and record independent checks under the second reviewer's own identity.
+
+The [live-source audit](https://github.com/swarmland/light-up-the-dark-human-proteome/blob/eee1955e70ea8e4624f7e3478a39d27d9bf58ec8/FIRST-TEN-LIVE-CHECK.md) records the results for all 73 responses, the retrieval command and the retry details.

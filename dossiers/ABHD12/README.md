@@ -25,5 +25,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [88e6ed5b36](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/88e6ed5b362476855f47b5cd4ab3a488a3ba5034) | Replayed seven source requests and checked all 398 reference residues. Verified the human allele coordinates and the recombinant and mouse brain comparisons. |
 | | | | |

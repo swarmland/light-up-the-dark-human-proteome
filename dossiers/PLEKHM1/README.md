@@ -25,4 +25,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [4b55575a26](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/4b55575a2697cb5aae69bea205453c4a48545624) | Replayed twelve public requests and verified all 1,056 human residues, the full 248-base exon and GT donor, and both segments of the 5DPS fusion. Checked the original splice products, dentine resorption and distinct purified binding and cellular fusion readouts. |

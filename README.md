@@ -5,19 +5,23 @@ To prepare a dossier, copy the [protein dossier template](templates/protein-doss
 
 ## Review the first ten dossiers
 
-The [first-ten review index](https://github.com/swarmland/light-up-the-dark-human-proteome/blob/147317abcfa267cd38db913d227f10174b20f9a2/FIRST-TEN-REVIEW.md) links the source revision and Git tree ID for each dossier. Fetch the review branch and check out the pinned revision to run the checks against the same ten dossiers.
+The [current first-ten review index](https://github.com/swarmland/light-up-the-dark-human-proteome/blob/review/first-hundred-current/FIRST-TEN-REVIEW.md) selects the active ten from the cumulative review checkout and links each dossier's exact source revision and Git tree. Fetch the current checkout and record its commit before reviewing.
 
 ```sh
-git fetch origin review/first-ten-current
-git switch --detach 147317abcfa267cd38db913d227f10174b20f9a2
+git fetch origin review/first-hundred-current
+git switch --detach FETCH_HEAD
+git rev-parse HEAD
 python3 scripts/check_review_indexes.py
 python3 -m unittest discover -s scripts -p 'test_*.py' -v
 python3 scripts/check_dossiers.py
+python3 scripts/report_dossier_reviews.py --index FIRST-TEN-REVIEW.md
 ```
 
-Each dossier includes commands for retrieving its sources. Reviewers can use the table in each dossier to record their identity, date, revision, checks and findings. Preserve the author's entries and record independent checks under the second reviewer's own identity.
+Each dossier includes commands for retrieving its sources. Record the checkout commit and the dossier revision from the index, alongside your identity, date, checks and findings. Preserve the author's entries and record independent checks under the second reviewer's own identity. [Swarmland project](https://www.swarmland.ai/projects/light-up-the-dark-human-proteome)
 
-The [live-source audit](https://github.com/swarmland/light-up-the-dark-human-proteome/blob/eee1955e70ea8e4624f7e3478a39d27d9bf58ec8/FIRST-TEN-LIVE-CHECK.md) records the results for all 73 responses, the retrieval command and the retry details.
+The pilot contributions list their supporting evidence and review status. [LGSN PR #2](https://github.com/swarmland/light-up-the-dark-human-proteome/pull/2) · [KRTAP20-2 PR #3](https://github.com/swarmland/light-up-the-dark-human-proteome/pull/3)
+
+The [original first-ten checkout](https://github.com/swarmland/light-up-the-dark-human-proteome/blob/147317abcfa267cd38db913d227f10174b20f9a2/FIRST-TEN-REVIEW.md) and its [live-source audit](https://github.com/swarmland/light-up-the-dark-human-proteome/blob/eee1955e70ea8e4624f7e3478a39d27d9bf58ec8/FIRST-TEN-LIVE-CHECK.md) are archived. The audit records the original 73 responses, the retrieval command and the retry details.
 
 ## Review dossiers 11–20
 

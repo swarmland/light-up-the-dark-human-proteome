@@ -27,5 +27,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [e618304a25](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/e618304a25855d90ddaabf55a7d37444b936c65a) | Replayed eight source requests, checked both RefSeq chains and confirmed that the pedigree, localization, ARL2 and knockout readouts are attributed to their primary studies. |
 | | | | |

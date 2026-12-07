@@ -25,4 +25,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [fad80f8477](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/fad80f84777888a538aedf43ffb2cec3b70f94dc) | Replayed twelve public source requests. Confirmed NP_443108.1, the archived CGG-to-TGG allele, the conserved mouse Arg284 region, the 8YZS BEN construct and DNA. Checked the original probands and the human expression and mouse electrophysiology endpoints. |

@@ -1,0 +1,48 @@
+dossier	record	source_url	result
+BAIAP2L2	identity.json	https://rest.uniprot.org/uniprotkb/Q6UXY1.json	identical
+BAIAP2L2	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q6UXY1	identical
+BAIAP2L2	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q6UXY1/	identical
+BAIAP2L2	atlas.json	https://www.proteinatlas.org/ENSG00000128298.json	identical
+BAIAP2L2	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000371085&species=9606&limit=10&required_score=400	identical
+BAIAP2L2	refseq.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_079321.3&rettype=fasta&retmode=text	outer whitespace only
+BAIAP2L2	pdb-entry.json	https://data.rcsb.org/rest/v1/core/entry/3OK8	identical
+BAIAP2L2	pdb-entity.json	https://data.rcsb.org/rest/v1/core/polymer_entity/3OK8/1	identical
+BAIAP2L2	verifier		saved and fresh passed
+CCDC66	identity.json	https://rest.uniprot.org/uniprotkb/A2RUB6.json	identical
+CCDC66	model.json	https://alphafold.ebi.ac.uk/api/prediction/A2RUB6	identical
+CCDC66	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/A2RUB6/	identical
+CCDC66	atlas.json	https://www.proteinatlas.org/ENSG00000180376.json	identical
+CCDC66	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000378167&species=9606&limit=10&required_score=400	identical
+CCDC66	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001135419.1&rettype=fasta&retmode=text	outer whitespace only
+CCDC66	studies.xml	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=28369829,37852749,19777273&retmode=xml	identical
+CCDC66	verifier		saved and fresh passed
+CEACAM16	identity.json	https://rest.uniprot.org/uniprotkb/Q2WEN9.json	identical
+CEACAM16	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q2WEN9	identical
+CEACAM16	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q2WEN9/?page_size=200	identical
+CEACAM16	atlas.json	https://www.proteinatlas.org/ENSG00000213892.json	identical
+CEACAM16	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000466561&species=9606&limit=10&required_score=400	identical
+CEACAM16	refseq.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001034302.2&rettype=fasta&retmode=text	outer whitespace only
+CEACAM16	verifier		saved and fresh passed
+CFAP418	identity.json	https://rest.uniprot.org/uniprotkb/Q96NL8.json	identical
+CFAP418	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q96NL8	identical
+CFAP418	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q96NL8/?page_size=200	identical
+CFAP418	atlas.json	https://www.proteinatlas.org/ENSG00000156172.json	identical
+CFAP418	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000286688&species=9606&limit=10&required_score=400	identical
+CFAP418	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_808880.1&rettype=fasta&retmode=text	outer whitespace only
+CFAP418	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=22177090,29440555,37971880&retmode=json	identical
+CFAP418	verifier		saved and fresh passed
+CLRN2	identity.json	https://rest.uniprot.org/uniprotkb/A0PK11.json	identical
+CLRN2	model.json	https://alphafold.ebi.ac.uk/api/prediction/A0PK11	identical
+CLRN2	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/A0PK11/?page_size=200	identical
+CLRN2	atlas.json	https://www.proteinatlas.org/ENSG00000249581.json	identical
+CLRN2	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000424711&species=9606&limit=10&required_score=400	identical
+CLRN2	canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001073296.1&rettype=fasta&retmode=text	outer whitespace only
+CLRN2	studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=33496845,31448880&retmode=json	identical
+CLRN2	verifier		saved and fresh passed
+CNFN	identity.json	https://rest.uniprot.org/uniprotkb/Q9BYD5.json	identical
+CNFN	model.json	https://alphafold.ebi.ac.uk/api/prediction/Q9BYD5	identical
+CNFN	domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q9BYD5/?page_size=200	identical
+CNFN	atlas.json	https://www.proteinatlas.org/ENSG00000105427.json	identical
+CNFN	partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000222032&species=9606&limit=10&required_score=400	identical
+CNFN	refseq.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_115877.2&rettype=fasta&retmode=text	outer whitespace only
+CNFN	verifier		saved and fresh passed

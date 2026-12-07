@@ -26,5 +26,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [b22d1d0e786d](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/b22d1d0e786d95c16039c9493fb3010bb10fd08e) | The family study reports cosegregation of human p.Thr140Pro with hearing loss. The separate tagged-protein experiment in HEK293T lysates recovered α-tectorin with CEACAM16. [Pedigree and Fig. 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC3054008/) |
 | | | | |

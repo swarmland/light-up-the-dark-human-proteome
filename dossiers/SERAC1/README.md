@@ -24,4 +24,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [db3fe7c367](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/db3fe7c367b55e1583dcd84d2aba3183652ae107) | Replayed nine source requests. Verified all 654 residues and aligned the full 95-base exon to the genomic splice donor. Checked original segregation and RT-PCR, partial correction of the patient lipid ratio, and the distinct neonatal imaging study. |

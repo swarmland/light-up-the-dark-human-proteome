@@ -25,5 +25,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [49d1eb4669](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/49d1eb4669e236d94dedf40b236f7271dd7001c4) | Replayed the seven source requests, compared the reference chains and checked the timing and paralog comparisons against the primary figures. |
 | | | | |

@@ -25,6 +25,19 @@ assert any(e.get("id") == "18087242" for item in tissue["texts"] for e in item["
 model = record("model")[0]
 assert (model["entryId"], model["latestVersion"]) == ("AF-A4D1Z8-F1", 6)
 assert (model["uniprotStart"], model["uniprotEnd"], model["globalMetricValue"]) == (1, 144, 87.0)
+assert model["sequence"] == sequence
+entry = record("pdb-entry")
+assert entry["rcsb_id"] == "5NMJ"
+assert entry["exptl"][0]["method"] == "X-RAY DIFFRACTION"
+assert entry["rcsb_entry_info"]["resolution_combined"] == [1.399]
+assert entry["exptl_crystal_grow"][0]["pH"] == 6.5
+protein = record("pdb-entity")
+assert protein["rcsb_id"] == "5NMJ_1"
+assert {source["ncbi_taxonomy_id"] for source in protein["rcsb_entity_source_organism"]} == {9031}
+lactose = record("pdb-lactose")
+assert lactose["rcsb_id"] == "5NMJ_2"
+assert lactose["rcsb_branched_entity_name_com"]["name"] == "alpha-lactose"
+
 domain = next(d for d in record("domains")["results"] if d["metadata"]["accession"] == "IPR001079")
 assert any(
     (fragment["start"], fragment["end"]) == (3, 133)
@@ -39,4 +52,4 @@ assert atlas["RNA tissue specific nTPM"] is None
 edge = next(edge for edge in record("partners") if edge["preferredName_B"] == "CRYBA4")
 assert (edge["stringId_A"], edge["ncbiTaxonId"]) == ("9606.ENSP00000481185", 9606)
 assert (edge["score"], edge["tscore"], edge["escore"]) == (0.607, 0.592, 0)
-print("Verified GRIFIN sequence, tissue citation, model, domain, expression and network evidence")
+print("Verified GRIFIN sequence, tissue citation, human model, chicken structure with lactose, domain, expression and network evidence")

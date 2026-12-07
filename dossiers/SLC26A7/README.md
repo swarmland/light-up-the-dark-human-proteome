@@ -24,5 +24,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [599328b581](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/599328b581791b4785b0379b96b2f193a9055c7e) | Replayed eleven exact requests, compared the archived clinical translation against the human canonical sequence, and verified both deposited chains and four iodide instances. Checked the family, localization and transport assays against the primary studies. |
 | | | | |

@@ -1,0 +1,436 @@
+LOCUS       NM_052985               4228 bp    mRNA    linear   PRI 12-NOV-2026
+DEFINITION  Homo sapiens intraflagellar transport 122 (IFT122), transcript
+            variant 1, mRNA.
+ACCESSION   NM_052985
+VERSION     NM_052985.4
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (bases 1 to 4228)
+  AUTHORS   Xun,Y., Jiang,Y., Xu,B., Tang,M., Ludwig,S., Nakamura,K.,
+            Mukhopadhyay,S., Liu,C., Beutler,B. and Zhang,Z.
+  TITLE     GPR45 modulates Galphas at primary cilia of the paraventricular
+            hypothalamus to control food intake
+  JOURNAL   Science 388 (6751), eadp3989 (2025)
+   PUBMED   40472089
+REFERENCE   2  (bases 1 to 4228)
+  AUTHORS   Schaffer,L.V., Hu,M., Qian,G., Moon,K.M., Pal,A., Soni,N.,
+            Latham,A.P., Pontano Vaites,L., Tsai,D., Mattson,N.M., Licon,K.,
+            Bachelder,R., Cesnik,A., Gaur,I., Le,T., Leineweber,W., Palar,A.,
+            Pulido,E., Qin,Y., Zhao,X., Churas,C., Lenkiewicz,J., Chen,J.,
+            Ono,K., Pratt,D., Zage,P., Echeverria,I., Sali,A., Harper,J.W.,
+            Gygi,S.P., Foster,L.J., Huttlin,E.L., Lundberg,E. and Ideker,T.
+  TITLE     Multimodal cell maps as a foundation for structural and functional
+            genomics
+  JOURNAL   Nature 642 (8066), 222-231 (2025)
+   PUBMED   40205054
+  REMARK    Erratum:[Nature. 2025 Oct;646(8086):E16. doi:
+            10.1038/s41586-025-09648-x. PMID: 41039152]
+REFERENCE   3  (bases 1 to 4228)
+  AUTHORS   Jiang,M., Palicharla,V.R., Miller,D., Hwang,S.H., Zhu,H.,
+            Hixson,P., Mukhopadhyay,S. and Sun,J.
+  TITLE     Human IFT-A complex structures provide molecular insights into
+            ciliary transport
+  JOURNAL   Cell Res 33 (4), 288-298 (2023)
+   PUBMED   36775821
+REFERENCE   4  (bases 1 to 4228)
+  AUTHORS   Huttlin,E.L., Bruckner,R.J., Navarrete-Perea,J., Cannon,J.R.,
+            Baltier,K., Gebreab,F., Gygi,M.P., Thornock,A., Zarraga,G., Tam,S.,
+            Szpyt,J., Gassaway,B.M., Panov,A., Parzen,H., Fu,S., Golbazi,A.,
+            Maenpaa,E., Stricker,K., Guha Thakurta,S., Zhang,T., Rad,R.,
+            Pan,J., Nusinow,D.P., Paulo,J.A., Schweppe,D.K., Vaites,L.P.,
+            Harper,J.W. and Gygi,S.P.
+  TITLE     Dual proteome-scale networks reveal cell-specific remodeling of the
+            human interactome
+  JOURNAL   Cell 184 (11), 3022-3040 (2021)
+   PUBMED   33961781
+REFERENCE   5  (bases 1 to 4228)
+  AUTHORS   Walczak-Sztulpa,J., Eggenschwiler,J., Osborn,D., Brown,D.A.,
+            Emma,F., Klingenberg,C., Hennekam,R.C., Torre,G., Garshasbi,M.,
+            Tzschach,A., Szczepanska,M., Krawczynski,M., Zachwieja,J.,
+            Zwolinska,D., Beales,P.L., Ropers,H.H., Latos-Bielenska,A. and
+            Kuss,A.W.
+  TITLE     Cranioectodermal Dysplasia, Sensenbrenner syndrome, is a ciliopathy
+            caused by mutations in the IFT122 gene
+  JOURNAL   Am J Hum Genet 86 (6), 949-956 (2010)
+   PUBMED   20493458
+  REMARK    GeneRIF: we found a homozygous missense mutation in the IFT122
+            (WDR10) gene that cosegregated with Sensenbrenner syndrome
+REFERENCE   6  (bases 1 to 4228)
+  AUTHORS   Ghosh,D., Lippert,D., Krokhin,O., Cortens,J.P. and Wilkins,J.A.
+  TITLE     Defining the membrane proteome of NK cells
+  JOURNAL   J Mass Spectrom 45 (1), 1-25 (2010)
+   PUBMED   19946888
+REFERENCE   7  (bases 1 to 4228)
+  AUTHORS   Girard,A., Sachidanandam,R., Hannon,G.J. and Carmell,M.A.
+  TITLE     A germline-specific class of small RNAs binds mammalian Piwi
+            proteins
+  JOURNAL   Nature 442 (7099), 199-202 (2006)
+   PUBMED   16751776
+REFERENCE   8  (bases 1 to 4228)
+  AUTHORS   Gross,C., De Baere,E., Lo,A., Chang,W. and Messiaen,L.
+  TITLE     Cloning and characterization of human WDR10, a novel gene located
+            at 3q21 encoding a WD-repeat protein that is highly expressed in
+            pituitary and testis
+  JOURNAL   DNA Cell Biol 20 (1), 41-52 (2001)
+   PUBMED   11242542
+REFERENCE   9  (bases 1 to 4228)
+  AUTHORS   Tan,W., Lin,A. and Keppler-Noreuil,K.
+  TITLE     Cranioectodermal Dysplasia
+  JOURNAL   (in) Adam MP, Bick S, Mirzaa GM, Wallace SE and Amemiya A (Eds.);
+            GENEREVIEWS(R);
+            (1993)
+   PUBMED   24027799
+REFERENCE   10 (bases 1 to 4228)
+  AUTHORS   Gunay-Aygun,M., Gahl,W.A. and Heller,T.
+  TITLE     Congenital Hepatic Fibrosis Overview horizontal line RETIRED
+            CHAPTER, FOR HISTORICAL REFERENCE ONLY
+  JOURNAL   (in) Adam MP, Bick S, Mirzaa GM, Wallace SE and Amemiya A (Eds.);
+            GENEREVIEWS(R);
+            (1993)
+   PUBMED   20301743
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from AF244931.1, AK298526.1,
+            DB516647.1 and BF941125.1.
+
+            On Jun 2, 2019 this sequence version replaced NM_052985.3.
+
+            Summary: This gene encodes a member of the WD repeat protein
+            family. WD repeats are minimally conserved regions of approximately
+            40 amino acids typically bracketed by gly-his and trp-asp (GH-WD),
+            which may facilitate formation of heterotrimeric or multiprotein
+            complexes. Members of this family are involved in a variety of
+            cellular processes, including cell cycle progression, signal
+            transduction, apoptosis, and gene regulation. This cytoplasmic
+            protein contains seven WD repeats and an AF-2 domain which function
+            by recruiting coregulatory molecules and in transcriptional
+            activation. Mutations in this gene cause cranioectodermal
+            dysplasia-1. A related pseudogene is located on chromosome 3.
+            Alternative splicing results in multiple transcript variants
+            encoding different isoforms. [provided by RefSeq, Jul 2013].
+
+            Transcript Variant: This variant (1) is the longest transcript and
+            encodes the longest isoform (1).
+
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+
+            ##Evidence-Data-START##
+            Transcript exon combination :: AF244931.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA1968968, SAMEA2142348
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+            COMPLETENESS: full length.
+PRIMARY     REFSEQ_SPAN         PRIMARY_IDENTIFIER PRIMARY_SPAN        COMP
+            1-2319              AF244931.1         86-2404
+            2320-2980           AK298526.1         1599-2259
+            2981-4066           AF244931.1         3066-4151
+            4067-4225           DB516647.1         262-420
+            4226-4228           BF941125.1         2-4                 c
+FEATURES             Location/Qualifiers
+     source          1..4228
+                     /organism="Homo sapiens"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:9606"
+                     /chromosome="3"
+                     /map="3q21.3-q22.1"
+     gene            1..4228
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /note="intraflagellar transport 122"
+                     /db_xref="GeneID:55764"
+                     /db_xref="HGNC:HGNC:13556"
+                     /db_xref="MIM:606045"
+     exon            1..148
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     misc_feature    9..11
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /note="upstream in-frame stop codon"
+     CDS             108..3986
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /note="isoform 1 is encoded by transcript variant 1; WD
+                     repeat domain 10; WD repeat-containing protein 140; WD
+                     repeat-containing protein 10; intraflagellar transport 122
+                     homolog"
+                     /codon_start=1
+                     /product="intraflagellar transport protein 122 homolog
+                     isoform 1"
+                     /protein_id="NP_443711.2"
+                     /db_xref="CCDS:CCDS3060.1"
+                     /db_xref="GeneID:55764"
+                     /db_xref="HGNC:HGNC:13556"
+                     /db_xref="MIM:606045"
+                     /translation="MRAVLTWRDKAEHCINDIAFKPDGTQLILAAGSRLLVYDTSDGT
+                     LLQPLKGHKDTVYCVAYAKDGKRFASGSADKSVIIWTSKLEGILKYTSWSVMSSLHLH
+                     LPFLGLHKTVRVTATDKAPKGQGGRIDCLRPSVQNQPGQKHNDAIQCVSYNPITHQLA
+                     SCSSSDFGLWSPEQKSVSKHKSSSKIICCSWTNDGQYLALGMFNGIISIRNKNGEEKV
+                     KIERPGGSLSPIWSICWNPSSRWESFWMNRENEDAEDVIVNRYIQEIPSTLKSAVYSS
+                     QGSEAEEEEPEEEDDSPRDDNLEERNDILAVADWGQKVSFYQLSGKQIGKDRALNFDP
+                     CCISYFTKGEYILLGGSDKQVSLFTKDGVRLGTVGEQNSWVWTCQAKPDSNYVVVGCQ
+                     DGTISFYQLIFSTVHGLYKDRYAYRDSMTDVIVQHLITEQKVRIKCKELVKKIAIYRN
+                     RLAIQLPEKILIYELYSEDLSDMHYRVKEKIIKKFECNLLVVCANHIILCQEKRLQCL
+                     SFSGVKEREWQMESLIRYIKVIGGPPGREGLLVGLKNGQILKIFVDNLFAIVLLKQAT
+                     AVRCLDMSASRKKLAVVDENDTCLVYDIDTKELLFQEPNANSVAWNTQCEDMLCFSGG
+                     GYLNIKASTFPVHRQKLQGFVVGYNGSKIFCLHVFSISAVEVPQSAPMYQYLDRKLFK
+                     EAYQIACLGVTDTDWRELAMEALEGLDFETAKKAFIRVQDLRYLELISSIEERKKRGE
+                     TNNDLFLADVFSYQGKFHEAAKLYKRSGHENLALEMYTDLCMFEYAKDFLGSGDPKET
+                     KMLITKQADWARNIKEPKAAVEMYISAGEHVKAIEICGDHGWVDMLIDIARKLDKAER
+                     EPLLLCATYLKKLDSPGYAAETYLKMGDLKSLVQLHVETQRWDEAFALGEKHPEFKDD
+                     IYMPYAQWLAENDRFEEAQKAFHKAGRQREAVQVLEQLTNNAVAESRFNDAAYYYWML
+                     SMQCLDIAQDPAQKDTMLGKFYHFQRLAELYHGYHAIHRHTEDPFSVHRPETLFNISR
+                     FLLHSLPKDTPSGISKVKILFTLAKQSKALGAYRLARHAYDKLRGLYIPARFQKSIEL
+                     GTLTIRAKPFHDSEELVPLCYRCSTNNPLLNNLGNVCINCRQPFIFSASSYDVLHLVE
+                     FYLEEGITDEEAISLIDLEVLRPKRDDRQLEIANNSSQILRLVETKDSIGDEDPFTAK
+                     LSFEQGGSEFVPVVVSRLVLRSMSRRDVLIKRWPPPLRWQYFRSLLPDASITMCPSCF
+                     QMFHSEDYELLVLQHGCCPYCRRCKDDPGP"
+     exon            149..215
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     exon            216..300
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     exon            301..379
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     exon            380..532
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     exon            533..609
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     exon            610..676
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     exon            677..823
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     exon            824..1000
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1001..1076
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1077..1268
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1269..1407
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1408..1610
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1611..1748
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1749..1913
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1914..2111
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2112..2252
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2253..2306
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2307..2468
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2469..2635
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2636..2807
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2808..2910
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     exon            2911..3051
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     exon            3052..3146
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     exon            3147..3247
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     exon            3248..3413
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     exon            3414..3525
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     exon            3526..3651
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     exon            3652..3731
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     exon            3732..3896
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     exon            3897..4228
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /inference="alignment:Splign:2.1.0"
+     regulatory      4050..4055
+                     /regulatory_class="polyA_signal_sequence"
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /note="hexamer: AATAAA"
+     polyA_site      4069
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+                     /note="major polyA site"
+     polyA_site      4228
+                     /gene="IFT122"
+                     /gene_synonym="CED; CED1; CFAP80; FAP80; SPG; WDR10;
+                     WDR10p; WDR140"
+ORIGIN
+        1 aacgcaggta gccaaagtgg cttgtggagt ggcgaccgtt agtgaggcgg ttgctgagac
+       61 agacgctgag gcgggtagga ggagcccgag ccgtaaggga agccgtgatg agggccgtgt
+      121 tgacgtggag agataaagcc gagcactgta taaatgacat cgcatttaag cctgatggaa
+      181 ctcaactgat tttggctgcc ggaagcagat tactggttta tgacacctct gatggcacct
+      241 tacttcagcc cctcaaggga cacaaagaca ctgtgtactg tgtggcatat gcgaaggatg
+      301 gcaagcgctt tgcttctgga tcagctgaca aaagcgttat tatctggaca tcaaaactgg
+      361 aaggcattct gaagtacaca tcttggtctg tgatgtcttc attgcacctc catcttccat
+      421 ttctgggcct ccacaaaaca gtaagagtaa cagccacaga taaagcacct aaaggccaag
+      481 gtgggaggat tgattgcttg aggccaagcg ttcaaaacca acctggccaa aagcacaatg
+      541 atgctataca atgtgtctcc tacaatccta ttactcatca actggcatct tgttcctcca
+      601 gtgactttgg gttgtggtct cctgaacaga agtctgtctc caaacacaaa tcaagcagca
+      661 agatcatctg ctgcagctgg acaaatgatg gtcagtacct ggcgctgggg atgttcaatg
+      721 ggatcatcag catacggaac aaaaatggcg aggagaaagt aaagatcgag cggccggggg
+      781 gctccctctc gccaatatgg tccatctgct ggaacccttc aagccgatgg gagagtttct
+      841 ggatgaacag agagaatgag gatgccgagg atgtcattgt caacagatat attcaggaaa
+      901 tcccttccac tctgaagtca gcagtgtaca gtagtcaggg tagtgaggca gaggaggaag
+      961 aaccagagga agaggacgac agtcccaggg acgacaactt agaggaacgt aatgacatcc
+     1021 tggctgtggc tgactgggga cagaaagttt ccttctacca gctgagtgga aaacagattg
+     1081 gaaaggatcg ggcactgaac tttgacccct gctgcatcag ctactttact aaaggcgagt
+     1141 acattttgct ggggggttca gacaagcaag tatctctttt caccaaggat ggagtgcggc
+     1201 ttgggactgt tggggagcag aactcctggg tgtggacgtg tcaagcgaaa ccggattcca
+     1261 actatgtggt ggtcggctgc caggacggca ccatttcctt ctaccagctt attttcagca
+     1321 cagtccatgg gctttacaag gaccgctatg cctacaggga tagcatgact gacgtcattg
+     1381 tgcagcacct gatcactgag cagaaagttc ggattaaatg caaagagctt gtcaagaaga
+     1441 ttgccatcta cagaaatcga ttggctatcc aactgccaga gaaaatcctc atctatgagt
+     1501 tgtattcaga ggacttatca gacatgcatt accgggtaaa ggagaagatt atcaagaagt
+     1561 ttgagtgcaa cctcctggtg gtgtgtgcca atcacatcat cctgtgccag gagaaacggc
+     1621 tgcagtgcct gtccttcagc ggagtgaagg agcgggagtg gcagatggag tctctcattc
+     1681 gttacatcaa ggtgatcggt ggccctcctg gaagagaagg cctcttagtg gggctgaaga
+     1741 atggacagat cctgaagatc ttcgtggaca atctctttgc tatcgtcctg ctgaagcagg
+     1801 ccacagctgt gcgctgcttg gacatgagtg cctcccgtaa gaagctggcc gtggtagatg
+     1861 aaaatgacac ttgcctggtg tatgacatcg acaccaagga gctgcttttt caggaaccaa
+     1921 acgccaacag tgtagcttgg aacacccagt gtgaggacat gctctgcttc tcgggaggag
+     1981 gctacctcaa catcaaagcc agcaccttcc ctgtgcaccg gcagaagctg cagggctttg
+     2041 tggtcggcta caatggctcc aagatcttct gcctccatgt cttctccatt tctgccgtgg
+     2101 aggtgccgca gtccgctccc atgtaccagt acctggatag gaaactgttc aaggaagcct
+     2161 accagattgc ttgcttgggt gtcacagaca ctgattggcg tgaactggcc atggaagcgc
+     2221 tagaaggttt agattttgaa acagcaaaga aggccttcat cagagtacaa gacctccgat
+     2281 atttagagct catcagcagc attgaggaga ggaagaagcg gggagagacc aacaatgacc
+     2341 tgtttctggc agatgtgttt tcctaccagg ggaagttcca tgaggccgcc aaactgtaca
+     2401 agaggagtgg gcacgagaac ctcgcgcttg aaatgtacac cgacctctgc atgtttgagt
+     2461 atgccaagga tttccttgga tctggagacc ccaaagaaac aaagatgcta atcaccaaac
+     2521 aggctgactg ggccagaaat atcaaggagc ccaaagccgc cgtggagatg tacatctcag
+     2581 caggagagca cgtcaaggcc atcgagatct gtggtgacca tggctgggtt gacatgttga
+     2641 tcgacatcgc ccgcaaactg gacaaggctg agcgcgagcc cctgctgctg tgcgctacct
+     2701 acctcaagaa gctggacagc cctggctatg ctgctgagac ctacctgaag atgggtgacc
+     2761 tcaagtccct ggtgcagctg cacgtggaga cccagcgctg ggatgaggcc tttgctttgg
+     2821 gtgagaagca tcctgagttt aaggatgaca tctacatgcc gtatgctcag tggctagcag
+     2881 agaacgatcg ctttgaggaa gcccagaaag cgttccacaa ggctgggcga cagagagaag
+     2941 cggtccaggt gctggagcag ctcacaaaca atgccgtggc ggagagcagg tttaatgatg
+     3001 ctgcctatta ttactggatg ctgtccatgc agtgcctcga tatagctcaa gatcctgccc
+     3061 agaaggacac aatgcttggc aagttctacc acttccagcg tttggcagag ctgtaccatg
+     3121 gttaccatgc catccatcgc cacacggaag atccgttcag tgtccatcgt cctgaaactc
+     3181 ttttcaacat ctccaggttc ctgctgcaca gcctgcccaa ggacaccccc tcgggcatct
+     3241 ctaaagtgaa aatactcttc accttggcca agcagagcaa ggccctcggt gcctacaggc
+     3301 tggcccggca cgcctatgac aagctgcgtg gcctgtacat ccctgccaga ttccaaaagt
+     3361 ccattgagct gggtaccctg accatccgcg ccaagccctt ccacgacagt gaggagttgg
+     3421 tgcccttgtg ctaccgctgc tccaccaaca acccgctgct caacaacctg ggcaacgtct
+     3481 gcatcaactg ccgccagccc ttcatcttct ccgcctcttc ctacgacgtg ctacacctgg
+     3541 ttgagttcta cctggaggaa gggatcactg atgaagaagc catctccctc atcgacctgg
+     3601 aggtgctgag acccaagcgg gatgacagac agctagagat tgcaaacaac agctcccaga
+     3661 ttctgcggct agtggagacc aaggactcca tcggagatga ggacccgttc acagctaagc
+     3721 tgagctttga gcaaggtggc tcagagttcg tgccagtggt ggtgagccgg ctggtgctgc
+     3781 gctccatgag ccgccgggat gtcctcatca agcgatggcc cccacccctg aggtggcaat
+     3841 acttccgctc actgctgcct gacgcctcca ttaccatgtg cccctcctgc ttccagatgt
+     3901 tccattctga ggactatgag ttgctggtgc ttcagcatgg ctgctgcccc tactgccgca
+     3961 ggtgcaagga tgaccctggc ccatgaccag catcctgggg acggcctgca ccctctgccc
+     4021 gccttggggt ctgctgggct gtgaaggaga ataaagagtt aaactgtcag aatgtgtttc
+     4081 ttgcccagat gaagtttgtg ttttgtgggg ggggccttgt gtaaccacgg aattcctatt
+     4141 tatggcattt catgccttgt aaatagcacc aggagatgag gaagagaatg tacatatatt
+     4201 ttctaaggaa aaaaatctgt tactttca
+//

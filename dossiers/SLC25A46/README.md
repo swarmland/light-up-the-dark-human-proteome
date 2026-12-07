@@ -25,4 +25,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [64ab933fc0](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/64ab933fc0bcc07945af816bea362080fa78f59c) | Replayed ten public requests. Verified the 418-residue human reference, clinical CGC-to-TGC substitution and the 8TMU ten-residue peptide. Checked the original fibroblast family, separate Leigh syndrome case, and variant-specific connectivity, cristae and lipid readouts. |

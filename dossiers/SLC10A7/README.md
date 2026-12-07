@@ -25,5 +25,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [b27428e676](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/b27428e6767970ca987f527a4439c473224e189b) | Replayed eight exact requests and checked both human isoforms. Verified the human, mouse and calcium results against the primary studies. |
 | | | | |

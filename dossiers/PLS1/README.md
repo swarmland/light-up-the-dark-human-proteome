@@ -25,5 +25,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [3aae765464](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/3aae765464ea29c821a50d04533aec3203276915) | Replayed seven source requests, checked all 629 residues, and verified the pedigrees, Glu269Lys modeling and mouse utricle measurements against the primary studies. |
 | | | | |

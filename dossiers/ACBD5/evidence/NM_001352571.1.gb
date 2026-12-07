@@ -1,0 +1,434 @@
+LOCUS       NM_001352571            4218 bp    mRNA    linear   PRI 27-APR-2025
+DEFINITION  Homo sapiens acyl-CoA binding domain containing 5 (ACBD5),
+            transcript variant 11, mRNA.
+ACCESSION   NM_001352571
+VERSION     NM_001352571.1
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (bases 1 to 4218)
+  AUTHORS   Costello,J.L., Koster,J., Silva,B.S.C., Worthy,H.L., Schrader,T.A.,
+            Hacker,C., Passmore,J., Kuypers,F.A., Waterham,H.R. and Schrader,M.
+  TITLE     Differential roles for ACBD4 and ACBD5 in peroxisome-ER
+            interactions and lipid metabolism
+  JOURNAL   J Biol Chem 299 (8), 105013 (2023)
+   PUBMED   37414147
+  REMARK    GeneRIF: Differential roles for ACBD4 and ACBD5 in peroxisome-ER
+            interactions and lipid metabolism.
+REFERENCE   2  (bases 1 to 4218)
+  AUTHORS   Kors,S., Hacker,C., Bolton,C., Maier,R., Reimann,L.,
+            Kitchener,E.J.A., Warscheid,B., Costello,J.L. and Schrader,M.
+  TITLE     Regulating peroxisome-ER contacts via the ACBD5-VAPB tether by FFAT
+            motif phosphorylation and GSK3beta
+  JOURNAL   J Cell Biol 221 (3) (2022)
+   PUBMED   35019937
+  REMARK    GeneRIF: Regulating peroxisome-ER contacts via the ACBD5-VAPB
+            tether by FFAT motif phosphorylation and GSK3beta.
+REFERENCE   3  (bases 1 to 4218)
+  AUTHORS   Gorukmez,O., Havali,C., Gorukmez,O. and Dorum,S.
+  TITLE     Newly defined peroxisomal disease with novel ACBD5 mutation
+  JOURNAL   J Pediatr Endocrinol Metab 35 (1), 11-18 (2021)
+   PUBMED   34668366
+  REMARK    GeneRIF: Newly defined peroxisomal disease with novel ACBD5
+            mutation.
+REFERENCE   4  (bases 1 to 4218)
+  AUTHORS   Bartlett,M., Nasiri,N., Pressman,R., Bademci,G. and Forghani,I.
+  TITLE     First reported adult patient with retinal dystrophy and
+            leukodystrophy caused by a novel ACBD5 variant: A case report and
+            review of literature
+  JOURNAL   Am J Med Genet A 185 (4), 1236-1241 (2021)
+   PUBMED   33427402
+  REMARK    GeneRIF: First reported adult patient with retinal dystrophy and
+            leukodystrophy caused by a novel ACBD5 variant: A case report and
+            review of literature.
+REFERENCE   5  (bases 1 to 4218)
+  AUTHORS   Luck,K., Kim,D.K., Lambourne,L., Spirohn,K., Begg,B.E., Bian,W.,
+            Brignall,R., Cafarelli,T., Campos-Laborie,F.J., Charloteaux,B.,
+            Choi,D., Cote,A.G., Daley,M., Deimling,S., Desbuleux,A., Dricot,A.,
+            Gebbia,M., Hardy,M.F., Kishore,N., Knapp,J.J., Kovacs,I.A.,
+            Lemmens,I., Mee,M.W., Mellor,J.C., Pollis,C., Pons,C.,
+            Richardson,A.D., Schlabach,S., Teeking,B., Yadav,A., Babor,M.,
+            Balcha,D., Basha,O., Bowman-Colin,C., Chin,S.F., Choi,S.G.,
+            Colabella,C., Coppin,G., D'Amata,C., De Ridder,D., De Rouck,S.,
+            Duran-Frigola,M., Ennajdaoui,H., Goebels,F., Goehring,L., Gopal,A.,
+            Haddad,G., Hatchi,E., Helmy,M., Jacob,Y., Kassa,Y., Landini,S.,
+            Li,R., van Lieshout,N., MacWilliams,A., Markey,D., Paulson,J.N.,
+            Rangarajan,S., Rasla,J., Rayhan,A., Rolland,T., San-Miguel,A.,
+            Shen,Y., Sheykhkarimli,D., Sheynkman,G.M., Simonovsky,E., Tasan,M.,
+            Tejeda,A., Tropepe,V., Twizere,J.C., Wang,Y., Weatheritt,R.J.,
+            Weile,J., Xia,Y., Yang,X., Yeger-Lotem,E., Zhong,Q., Aloy,P.,
+            Bader,G.D., De Las Rivas,J., Gaudet,S., Hao,T., Rak,J.,
+            Tavernier,J., Hill,D.E., Vidal,M., Roth,F.P. and Calderwood,M.A.
+  TITLE     A reference map of the human binary protein interactome
+  JOURNAL   Nature 580 (7803), 402-408 (2020)
+   PUBMED   32296183
+REFERENCE   6  (bases 1 to 4218)
+  AUTHORS   Nazarko,T.Y.
+  TITLE     Atg37 regulates the assembly of the pexophagic receptor protein
+            complex
+  JOURNAL   Autophagy 10 (7), 1348-1349 (2014)
+   PUBMED   24905344
+  REMARK    GeneRIF: Yeast Atg37, which is homologous to human ACBD5, is
+            involved in autophagy of peroxisomes.
+REFERENCE   7  (bases 1 to 4218)
+  AUTHORS   Nazarko,T.Y., Ozeki,K., Till,A., Ramakrishnan,G., Lotfi,P., Yan,M.
+            and Subramani,S.
+  TITLE     Peroxisomal Atg37 binds Atg30 or palmitoyl-CoA to regulate
+            phagophore formation during pexophagy
+  JOURNAL   J Cell Biol 204 (4), 541-557 (2014)
+   PUBMED   24535825
+REFERENCE   8  (bases 1 to 4218)
+  AUTHORS   Abu-Safieh,L., Alrashed,M., Anazi,S., Alkuraya,H., Khan,A.O.,
+            Al-Owain,M., Al-Zahrani,J., Al-Abdi,L., Hashem,M., Al-Tarimi,S.,
+            Sebai,M.A., Shamia,A., Ray-Zack,M.D., Nassan,M., Al-Hassnan,Z.N.,
+            Rahbeeni,Z., Waheeb,S., Alkharashi,A., Abboud,E., Al-Hazzaa,S.A.
+            and Alkuraya,F.S.
+  TITLE     Autozygome-guided exome sequencing in retinal dystrophy patients
+            reveals pathogenetic mutations and novel candidate disease genes
+  JOURNAL   Genome Res 23 (2), 236-247 (2013)
+   PUBMED   23105016
+REFERENCE   9  (bases 1 to 4218)
+  AUTHORS   Punzo,F., Mientjes,E.J., Rohe,C.F., Scianguetta,S., Amendola,G.,
+            Oostra,B.A., Bertoli-Avella,A.M. and Perrotta,S.
+  TITLE     A mutation in the acyl-coenzyme A binding domain-containing protein
+            5 gene (ACBD5) identified in autosomal dominant thrombocytopenia
+  JOURNAL   J Thromb Haemost 8 (9), 2085-2087 (2010)
+   PUBMED   20626622
+  REMARK    GeneRIF: A mutation in the acyl-coenzyme A binding
+            domain-containing protein 5 gene (ACBD5 ) may have a role in
+            autosomal dominant thrombocytopenia
+REFERENCE   10 (bases 1 to 4218)
+  AUTHORS   Ghosh,D., Lippert,D., Krokhin,O., Cortens,J.P. and Wilkins,J.A.
+  TITLE     Defining the membrane proteome of NK cells
+  JOURNAL   J Mass Spectrom 45 (1), 1-25 (2010)
+   PUBMED   19946888
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from AL160291.31, KF459530.2,
+            AL133064.1 and AI453384.1.
+
+            Summary: This gene encodes a member of the acyl-Coenzyme A binding
+            protein family, known to function in the transport and distribution
+            of long chain acyl-Coenzyme A in cells. This gene may play a role
+            in the differentiation of megakaryocytes and formation of
+            platelets. A related protein in yeast is involved in autophagy of
+            peroxisomes. A mutation in this gene has been associated with
+            autosomal dominant thrombocytopenia. Alternative splicing results
+            in multiple transcript variants. [provided by RefSeq, Jul 2014].
+
+            Sequence Note: This RefSeq record was created from transcript and
+            genomic sequence data to make the sequence consistent with the
+            reference genome assembly. The genomic coordinates used for the
+            transcript record were based on transcript alignments.
+
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+
+            ##Evidence-Data-START##
+            Transcript exon combination :: SRR1803615.162947.1,
+                                           SRR1660807.58297.1 [ECO:0000332]
+            RNAseq introns              :: mixed sample support SAMEA1965299,
+                                           SAMEA1966682 [ECO:0006172]
+            ##Evidence-Data-END##
+            COMPLETENESS: complete on the 3' end.
+PRIMARY     REFSEQ_SPAN         PRIMARY_IDENTIFIER PRIMARY_SPAN        COMP
+            1-74                AL160291.31        113108-113181       c
+            75-436              KF459530.2         1-362
+            437-561             AL160291.31        112621-112745       c
+            562-682             AL160291.31        107394-107514       c
+            683-755             AL160291.31        104050-104122       c
+            756-870             AL160291.31        95640-95754         c
+            871-903             AL160291.31        95509-95541         c
+            904-1038            AL160291.31        92025-92159         c
+            1039-1242           AL160291.31        90282-90485         c
+            1243-1349           AL160291.31        87837-87943         c
+            1350-1617           AL160291.31        83116-83383         c
+            1618-1817           AL160291.31        80548-80747         c
+            1818-1868           AL160291.31        77500-77550         c
+            1869-1978           AL160291.31        76742-76851         c
+            1979-3603           AL160291.31        68120-69744         c
+            3604-4033           AL133064.1         2463-2892
+            4034-4218           AI453384.1         1-185               c
+FEATURES             Location/Qualifiers
+     source          1..4218
+                     /organism="Homo sapiens"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:9606"
+                     /chromosome="10"
+                     /map="10p12.1"
+     gene            1..4218
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /note="acyl-CoA binding domain containing 5"
+                     /db_xref="GeneID:91452"
+                     /db_xref="HGNC:HGNC:23338"
+                     /db_xref="MIM:616618"
+     exon            1..561
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /inference="alignment:Splign:2.1.0"
+     misc_feature    327..329
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /note="upstream in-frame stop codon"
+     CDS             387..1991
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /note="isoform 19 is encoded by transcript variant 11;
+                     acyl-Coenzyme A binding domain containing 5;
+                     membrane-associated diazepam binding inhibitor;
+                     endozepine-related protein"
+                     /codon_start=1
+                     /product="acyl-CoA-binding domain-containing protein 5
+                     isoform 19"
+                     /protein_id="NP_001339500.1"
+                     /db_xref="CCDS:CCDS86078.1"
+                     /db_xref="GeneID:91452"
+                     /db_xref="HGNC:HGNC:23338"
+                     /db_xref="MIM:616618"
+                     /translation="MFQFHAGSWESWCCCCLIPADRPWDRGQHWQLEMADTRSVHETR
+                     FEAAVKVIQSLPKNGSFQPTNEMMLKFYSFYKQATEGPCKLSRPGFWDPIGRYKWDAW
+                     SSLGDMTKEEAMIAYVEEMKKIIETMPMTEKVEELLRVIGPFYEIVEDKKSGRSSDIT
+                     SVRLEKISKCLEDLGNVLTSTPNAKTVNGKAESSDSGAESEEEEAQEEVKGAEQSDND
+                     KKMMKKSADHKNLEVIVTNGYDKDGFVQDIQNDIHASSSLNGRSTEEVKPIDENLGQT
+                     GKSAVCIHQDINDDHVEDVTGIQHLTSDSDSEVYCDSMEQFGQEESLDSFTSNNGPFQ
+                     YYLGGHSSQPMENSGFREDIQVPPGNGNIGNMQVVAVEGKGEVKHGGEDGRNNSGAPH
+                     REKRGGETDEFSNVRRGRGHRMQHLSEGTKGRQVGSGGDGERWGSDRGSRGSLNEQIA
+                     LVLMRLQEDMQNVLQRLQKLETLTALQAKSSTSTLQTAPQPTSQRPSWWPFEMSPGVL
+                     TFAIIWPFIAQWLVYLYYQRRRRKLN"
+     misc_feature    573..575
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /note="Phosphothreonine.
+                     /evidence=ECO:0007744|PubMed:18669648,
+                     ECO:0007744|PubMed:19690332; propagated from
+                     UniProtKB/Swiss-Prot (Q5T8D3.1); phosphorylation site"
+     misc_feature    795..797
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /note="Phosphothreonine.
+                     /evidence=ECO:0007744|PubMed:18669648,
+                     ECO:0007744|PubMed:19690332; propagated from
+                     UniProtKB/Swiss-Prot (Q5T8D3.1); phosphorylation site"
+     misc_feature    900..902
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /note="Phosphothreonine.
+                     /evidence=ECO:0007744|PubMed:18669648,
+                     ECO:0007744|PubMed:19690332; propagated from
+                     UniProtKB/Swiss-Prot (Q5T8D3.1); phosphorylation site"
+     misc_feature    927..1061
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q5T8D3.1);
+                     Region: Disordered. /evidence=ECO:0000256|SAM:MobiDB-lite"
+     misc_feature    963..965
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:18669648; propagated from
+                     UniProtKB/Swiss-Prot (Q5T8D3.1); phosphorylation site"
+     misc_feature    966..968
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:18669648; propagated from
+                     UniProtKB/Swiss-Prot (Q5T8D3.1); phosphorylation site"
+     misc_feature    972..974
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:18669648; propagated from
+                     UniProtKB/Swiss-Prot (Q5T8D3.1); phosphorylation site"
+     misc_feature    984..986
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:17081983,
+                     ECO:0007744|PubMed:18318008, ECO:0007744|PubMed:18669648,
+                     ECO:0007744|PubMed:18691976, ECO:0007744|PubMed:23186163;
+                     propagated from UniProtKB/Swiss-Prot (Q5T8D3.1);
+                     phosphorylation site"
+     misc_feature    1029..1031
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:24275569; propagated from
+                     UniProtKB/Swiss-Prot (Q5T8D3.1); phosphorylation site"
+     misc_feature    1221..1223
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:24275569; propagated from
+                     UniProtKB/Swiss-Prot (Q5T8D3.1); phosphorylation site"
+     misc_feature    1323..1325
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:24275569; propagated from
+                     UniProtKB/Swiss-Prot (Q5T8D3.1); phosphorylation site"
+     misc_feature    1512..1712
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q5T8D3.1);
+                     Region: Disordered. /evidence=ECO:0000256|SAM:MobiDB-lite"
+     misc_feature    1584..1586
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /note="Phosphothreonine.
+                     /evidence=ECO:0007744|PubMed:18691976; propagated from
+                     UniProtKB/Swiss-Prot (Q5T8D3.1); phosphorylation site"
+     misc_feature    1668..1670
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:18691976; propagated from
+                     UniProtKB/Swiss-Prot (Q5T8D3.1); phosphorylation site"
+     misc_feature    1791..1793
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0000250|UniProtKB:Q5XG73; propagated from
+                     UniProtKB/Swiss-Prot (Q5T8D3.1); acetylation site"
+     misc_feature    1902..1964
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q5T8D3.1);
+                     transmembrane region"
+     exon            562..682
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /inference="alignment:Splign:2.1.0"
+     exon            683..755
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /inference="alignment:Splign:2.1.0"
+     exon            756..870
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /inference="alignment:Splign:2.1.0"
+     exon            871..903
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /inference="alignment:Splign:2.1.0"
+     exon            904..1038
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1039..1242
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1243..1349
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1350..1617
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1618..1817
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1818..1868
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1869..1978
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /inference="alignment:Splign:2.1.0"
+     exon            1979..4207
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /inference="alignment:Splign:2.1.0"
+     polyA_site      3093
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /note="major polyA site"
+     regulatory      4185..4190
+                     /regulatory_class="polyA_signal_sequence"
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /note="hexamer: AATAAA"
+     polyA_site      4207
+                     /gene="ACBD5"
+                     /gene_synonym="RDLKD"
+                     /note="major polyA site"
+ORIGIN
+        1 tgcactgctg ctgcggcggc ggcggcgcca gtgggtcctc cggtgactct ggggcggggc
+       61 tgtggggagg gcacggactg acagacggac tccggcggaa tggggggtgt ggctgctccg
+      121 ccagggtccc cagggtggga gagcggctcc gcggccaccg atgcccggac cccctctgtc
+      181 ttctgctaga catgctcttc ctctcggtga gttgttttgc tgtcgtcgcg ggccggattc
+      241 gtggccttag tcacgccccg ggggaggagg aaggagccgg gccgcttcga tctgtgtggc
+      301 ctggataggg cagggcaaag gggaactgac ccgcttcgct cccgggcctc ctccttttgg
+      361 ggcatgttga tccgcggctg cgctccatgt tccagtttca tgcaggctct tgggaaagct
+      421 ggtgctgctg ctgcctgatt cccgccgaca gaccttggga ccggggccaa cactggcagc
+      481 tggagatggc ggacacgaga tccgtgcacg agactaggtt tgaggcggcc gtgaaggtga
+      541 tccagagttt gccgaagaat ggttcattcc agccaacaaa tgaaatgatg cttaaatttt
+      601 atagcttcta taagcaggca actgaaggac cctgtaaact ttcaaggcct ggattttggg
+      661 atcctattgg aagatataaa tgggatgctt ggagttcact gggtgatatg accaaagagg
+      721 aagccatgat tgcatatgtt gaagaaatga aaaagattat tgaaactatg ccaatgactg
+      781 agaaagttga agaattgctg cgtgtcatag gtccatttta tgaaattgtc gaggacaaaa
+      841 agagtggcag gagttctgat ataacctcag tccgactgga gaaaatctct aaatgtttag
+      901 aagatcttgg taatgttctc acttctactc caaacgccaa aaccgttaat ggtaaagctg
+      961 aaagcagtga cagtggagcc gagtctgagg aagaagaggc ccaagaagaa gtgaaaggag
+     1021 cagaacaaag tgataatgat aagaaaatga tgaagaagtc agcagaccat aagaatttgg
+     1081 aagtcattgt cactaatggc tatgataaag atggctttgt tcaggatata cagaatgaca
+     1141 ttcatgccag ttcttccctg aatggcagaa gcactgaaga agtaaagccc attgatgaaa
+     1201 acttggggca aactggaaaa tctgctgttt gcattcacca agatataaat gatgatcatg
+     1261 ttgaagatgt tacaggaatt cagcatttga caagcgattc agacagtgaa gtttactgtg
+     1321 attctatgga acaatttgga caagaagagt ctttagacag ctttacgtcc aacaatggac
+     1381 catttcagta ttacttgggt ggtcattcca gtcaacccat ggaaaattct ggatttcgtg
+     1441 aagatattca agtacctcct ggaaatggca acattgggaa tatgcaggtg gttgcagttg
+     1501 aaggaaaagg tgaagtcaag catggaggag aagatggcag gaataacagc ggagcaccac
+     1561 accgggagaa gcgaggcgga gaaactgacg aattctctaa tgttagaaga ggaagaggac
+     1621 ataggatgca acacttgagc gaaggaacca agggccggca ggtgggaagt ggaggtgatg
+     1681 gggagcgctg gggctccgac agagggtccc gaggcagcct caatgagcag atcgccctcg
+     1741 tgctgatgag actgcaggag gacatgcaga atgtccttca gagactgcag aaactggaaa
+     1801 cgctgactgc tttgcaggca aaatcatcaa catcaacatt gcagactgct cctcagccca
+     1861 cctcacagag accatcttgg tggcccttcg agatgtctcc tggtgtgcta acgtttgcca
+     1921 tcatatggcc ttttattgca cagtggttgg tgtatttata ctatcaaaga aggagaagaa
+     1981 aactgaactg aggaaaatgg tgttttcctc aagaagacta ctggaactgg atgacctcag
+     2041 aatgaactgg attgtggtgt tcacaagaaa atcttagttt gtgatgatta cattgctttt
+     2101 tgttgtccag tagtttagtt tgtgtacata tatacacata tatattttgc actacacaaa
+     2161 cgataacatt ttaaggacta atattgctga tacttgaata atcaatctct actaggttat
+     2221 aagtagtata cacagattta ccctgccctt gaacttgaag gacattaaat tattaatgat
+     2281 catttggtaa catgtttacc tgattatctt ccatagagta acataagctg cttttcaaag
+     2341 gtaccattgt gataatgaga tcaaatttat aagttattat ttttaatttt ctaaattaaa
+     2401 taaaagaaag aatgcaaacc aggagtgaat ttcaaatgag atgtaatcga ctttatatct
+     2461 tagtcacgga gttgccatgg catgtagtag aaaaccacag gaagaatggt catattcact
+     2521 ttgtgggctg cccataatct ttcttgggca ttcacaactc ttgagtttgg tgttcaggca
+     2581 tcattattaa aaagtggagt cctatgtacc agactgagtt tttacaaatg atttgcaggc
+     2641 tagacataac ccactgatgg aaatggtgaa gaatgagctt catgtaggtt taaaagtgta
+     2701 ttctgagcct gtagatgatt aatcaggttt ttattcaatc atataaatgt attcctttgt
+     2761 aatcattttt gtttaactga ggatatctag tgtctgcttc atagggtgct ttgaaatata
+     2821 aaatgaaaac ttatttatac tgtttttaca acagtcaaaa aggaaacaca cgaaaatcac
+     2881 ttttctgcaa ctgatgaact atatagactg gactcttaac ctcttagtgc ctcagttttt
+     2941 ccttcggggt atactatttt agatacacct acttcacagg agtactggag ggatttgcaa
+     3001 gctaacgggc caaatgcttc cataggaata aggcatgccc agctaacaga aatttaagtc
+     3061 cctcttcccc acctctctca tctagaccaa aaagaagact acaatttaga tccttggaga
+     3121 cttttcctgt atgccttcca aaacttcctg ctcacttaga tgtaccttgt gctttgaaga
+     3181 tttctttgat gcagtctttg taacaaataa tttttttttt taaatggagt ttctctcttg
+     3241 ttgcccaggc tggagggcaa tggcgtgatc ttggctcact gcaacttcca cctcctgggt
+     3301 tcaagtgatt ctcctgcctc actcccaagt agctgggatt acaggcatgc accaccatgc
+     3361 ctggctaatt ttgtattttt agtagagacg gggtttctcc atgttggtaa ggctgatctc
+     3421 aaactcccaa cctcaggtga tctgcctgcc tcggcctccc aaagtgctgg gattagaggc
+     3481 gtgagccact gcacctggcc tgtagcaaat aatttttaag cattctcaag atgtatgatg
+     3541 ttgggtttaa catcatatgt tcacagtgtt ttaaataaga aataatctgt ctttagtata
+     3601 caggatggtt ctttgtttgc ctgaaaagta taagaataca atttactttt cccaaactct
+     3661 ttttccttat ttttttcttt caaataactt taattattta atcccatact gattaaaata
+     3721 tgtctgtcta aagggatcta ctactatttg cttttaaaaa agtgttccct atttatttag
+     3781 gaaaaagtga agcaagcaac tgaatttata tgtaaaaata acatttagac ctgtggatca
+     3841 aagattattt tcaaaaatga gatatcaatt tggtatcagt aaaaagtgtc ttttctctta
+     3901 gtatataaat aaataaaatg caaattaaga gtgtaagcag ttgtgaatca ttacaagcag
+     3961 tctgggataa ctaactccta gggataacca tttctatcct gttccaaagt cttattttat
+     4021 agtttgaaaa gcactttgca cacagttctt gtatataaaa gtaaagatgt aattatagga
+     4081 tatagtgttc ctgctttgtt taataagaac ctcatttaaa cttgacagct atggtatttt
+     4141 tttaatgata acttcttttc tgtttattgt aaaactaagt taaaaataaa aggttaatga
+     4201 gaaatgaaaa aaaaaaaa
+//

@@ -1,0 +1,293 @@
+LOCUS       NM_015692               5996 bp    mRNA    linear   PRI 29-APR-2017
+DEFINITION  Homo sapiens C3 and PZP like, alpha-2-macroglobulin domain
+            containing 8 (CPAMD8), mRNA.
+ACCESSION   NM_015692
+VERSION     NM_015692.2
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (bases 1 to 5996)
+  AUTHORS   Cheong SS, Hentschel L, Davidson AE, Gerrelli D, Davie R, Rizzo R,
+            Pontikos N, Plagnol V, Moore AT, Sowden JC, Michaelides M, Snead M,
+            Tuft SJ and Hardcastle AJ.
+  TITLE     Mutations in CPAMD8 Cause a Unique Form of Autosomal-Recessive
+            Anterior Segment Dysgenesis
+  JOURNAL   Am. J. Hum. Genet. 99 (6), 1338-1352 (2016)
+   PUBMED   27839872
+REFERENCE   2  (bases 1 to 5996)
+  AUTHORS   Kenny EE, Pe'er I, Karban A, Ozelius L, Mitchell AA, Ng SM, Erazo
+            M, Ostrer H, Abraham C, Abreu MT, Atzmon G, Barzilai N, Brant SR,
+            Bressman S, Burns ER, Chowers Y, Clark LN, Darvasi A, Doheny D,
+            Duerr RH, Eliakim R, Giladi N, Gregersen PK, Hakonarson H, Jones
+            MR, Marder K, McGovern DP, Mulle J, Orr-Urtreger A, Proctor DD,
+            Pulver A, Rotter JI, Silverberg MS, Ullman T, Warren ST, Waterman
+            M, Zhang W, Bergman A, Mayer L, Katz S, Desnick RJ, Cho JH and
+            Peter I.
+  TITLE     A genome-wide scan of Ashkenazi Jewish Crohn's disease suggests
+            novel susceptibility loci
+  JOURNAL   PLoS Genet. 8 (3), E1002559 (2012)
+   PUBMED   22412388
+REFERENCE   3  (bases 1 to 5996)
+  AUTHORS   Bailey SD, Xie C, Do R, Montpetit A, Diaz R, Mohan V, Keavney B,
+            Yusuf S, Gerstein HC, Engert JC and Anand S.
+  CONSRTM   DREAM investigators
+  TITLE     Variation at the NFATC2 locus increases the risk of
+            thiazolidinedione-induced edema in the Diabetes REduction
+            Assessment with ramipril and rosiglitazone Medication (DREAM) study
+  JOURNAL   Diabetes Care 33 (10), 2250-2253 (2010)
+   PUBMED   20628086
+  REMARK    GeneRIF: Observational study of gene-disease association,
+            gene-environment interaction, and pharmacogenomic / toxicogenomic.
+            (HuGE Navigator)
+REFERENCE   4  (bases 1 to 5996)
+  AUTHORS   Talmud PJ, Drenos F, Shah S, Shah T, Palmen J, Verzilli C, Gaunt
+            TR, Pallas J, Lovering R, Li K, Casas JP, Sofat R, Kumari M,
+            Rodriguez S, Johnson T, Newhouse SJ, Dominiczak A, Samani NJ,
+            Caulfield M, Sever P, Stanton A, Shields DC, Padmanabhan S,
+            Melander O, Hastie C, Delles C, Ebrahim S, Marmot MG, Smith GD,
+            Lawlor DA, Munroe PB, Day IN, Kivimaki M, Whittaker J, Humphries SE
+            and Hingorani AD.
+  CONSRTM   ASCOT investigators; NORDIL investigators; BRIGHT Consortium
+  TITLE     Gene-centric association signals for lipids and apolipoproteins
+            identified via the HumanCVD BeadChip
+  JOURNAL   Am. J. Hum. Genet. 85 (5), 628-642 (2009)
+   PUBMED   19913121
+  REMARK    GeneRIF: Observational study of gene-disease association. (HuGE
+            Navigator)
+REFERENCE   5  (bases 1 to 5996)
+  AUTHORS   Baranzini SE, Wang J, Gibson RA, Galwey N, Naegelin Y, Barkhof F,
+            Radue EW, Lindberg RL, Uitdehaag BM, Johnson MR, Angelakopoulou A,
+            Hall L, Richardson JC, Prinjha RK, Gass A, Geurts JJ, Kragt J,
+            Sombekke M, Vrenken H, Qualley P, Lincoln RR, Gomez R, Caillier SJ,
+            George MF, Mousavi H, Guerrero R, Okuda DT, Cree BA, Green AJ,
+            Waubant E, Goodin DS, Pelletier D, Matthews PM, Hauser SL, Kappos
+            L, Polman CH and Oksenberg JR.
+  TITLE     Genome-wide association analysis of susceptibility and clinical
+            phenotype in multiple sclerosis
+  JOURNAL   Hum. Mol. Genet. 18 (4), 767-778 (2009)
+   PUBMED   19010793
+REFERENCE   6  (bases 1 to 5996)
+  AUTHORS   Li ZF, Wu XH and Engvall E.
+  TITLE     Identification and characterization of CPAMD8, a novel member of
+            the complement 3/alpha2-macroglobulin family with a C-terminal
+            Kazal domain
+  JOURNAL   Genomics 83 (6), 1083-1093 (2004)
+   PUBMED   15177561
+  REMARK    GeneRIF: a novel member of the complement 3/alpha(2)-macroglobulin
+            (C3/alpha(2)M) family named CPAMD8 has been identified and
+            characterized.
+REFERENCE   7  (bases 1 to 5996)
+  AUTHORS   Lambeir AM, Durinx C, Proost P, Van Damme J, Scharpe S and De
+            Meester I.
+  TITLE     Kinetic study of the processing by dipeptidyl-peptidase IV/CD26 of
+            neuropeptides involved in pancreatic insulin secretion
+  JOURNAL   FEBS Lett. 507 (3), 327-330 (2001)
+   PUBMED   11696365
+  REMARK    Erratum:[FEBS Lett 2002 Feb 13;512(1-3):353]
+REFERENCE   8  (bases 1 to 5996)
+  AUTHORS   Felley CP, Qian JM, Mantey S, Pradhan T and Jensen RT.
+  TITLE     Chief cells possess a receptor with high affinity for PACAP and VIP
+            that stimulates pepsinogen release
+  JOURNAL   Am. J. Physiol. 263 (6 PT 1), G901-G907 (1992)
+   PUBMED   1335692
+COMMENT     VALIDATED REFSEQ: This record has undergone validation or
+            preliminary review. The reference sequence was derived from
+            BC067854.1, BP302427.1, AY101765.1, AC020908.7, AC008737.11,
+            BF726092.1, CA421477.1 and AI670110.1.
+
+            [WARNING] On May 18, 2017 this sequence was replaced by
+            NM_015692.3.
+
+            On Dec 2, 2006 this sequence version replaced NM_015692.1.
+
+            Summary: CPAMD8 belongs to the complement component-3 (C3; MIM
+            120700)/alpha-2-macroglobulin (A2M; MIM 103950) family of proteins,
+            which are involved in innate immunity and damage control.
+            Complement components recognize and eliminate pathogens by direct
+            binding or by mediating opsonization/phagocytosis and intracellular
+            killing, and A2M is a broad-spectrum protease inhibitor (Li et al.,
+            2004 [PubMed 15177561]).[supplied by OMIM, Mar 2008].
+
+            ##Evidence-Data-START##
+            Transcript exon combination :: AY101765.1, AB033109.1 [ECO:0000332]
+            RNAseq introns              :: mixed/partial sample support
+                                           SAMEA1965299, SAMEA1966682
+                                           [ECO:0000350]
+            ##Evidence-Data-END##
+PRIMARY     REFSEQ_SPAN         PRIMARY_IDENTIFIER PRIMARY_SPAN        COMP
+            1-931               BC067854.1         1-931
+            932-1215            BP302427.1         133-416
+            1216-1439           AY101765.1         1060-1283
+            1440-1568           AC020908.7         60663-60791         c
+            1569-3959           AY101765.1         1413-3803
+            3960-4034           AC008737.11        230158-230232       c
+            4035-5127           AY101765.1         3879-4971
+            5128-5448           BF726092.1         99-419
+            5449-5952           CA421477.1         48-551              c
+            5953-5996           AI670110.1         1-44                c
+FEATURES             Location/Qualifiers
+     source          1..5996
+                     /organism="Homo sapiens"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:9606"
+                     /chromosome="19"
+                     /map="19p13.11"
+     gene            1..5996
+                     /gene="CPAMD8"
+                     /gene_synonym="ASGD8; K-CAP; VIP"
+                     /note="C3 and PZP like, alpha-2-macroglobulin domain
+                     containing 8"
+                     /db_xref="GeneID:27151"
+                     /db_xref="HGNC:HGNC:23228"
+                     /db_xref="MIM:608841"
+     CDS             33..5831
+                     /gene="CPAMD8"
+                     /gene_synonym="ASGD8; K-CAP; VIP"
+                     /note="alpha-2 macroglobulin family protein VIP"
+                     /codon_start=1
+                     /product="C3 and PZP-like alpha-2-macroglobulin
+                     domain-containing protein 8"
+                     /protein_id="NP_056507.2"
+                     /db_xref="CCDS:CCDS42519.1"
+                     /db_xref="GeneID:27151"
+                     /db_xref="HGNC:HGNC:23228"
+                     /db_xref="MIM:608841"
+                     /translation="MAPGALRGGCEQRAPGGGARTAALGPWPWPSPGPAPSPGAAPPR
+                     SRKMSGALLWPLLPLLLLLLSARDGVRAAQPQAPGYLIAAPSVFRAGVEEVISVTIFN
+                     SPREVTVQAQLVAQGEPVVQSQGAILDKGTIKLKVPTGLRGQALLKVWGRGWQAEEGP
+                     LFHNQTSVTVDGRGASVFIQTDKPVYRPQHRVLISIFTVSPNLRPVNEKLEAYILDPR
+                     GSRMIEWRHLKPFCCGITNMSFPLSDQPVLGEWFIFVEMQGHAYNKSFEVQKYVLPKF
+                     ELLIDPPRYIQDLDACETGTVRARYTFGKPVAGALMINMTVNGVGYYSHEVGRPVLRT
+                     TKILGSRDFDICVRDMIPADVPEHFRGRVSIWAMVTSVDGSQQVAFDDSTPVQRQLVD
+                     IRYSKDTRKQFKPGLAYVGKVELSYPDGSPAEGVTVQIKAELTPKDNIYTSEVVSQRG
+                     LVGFEIPSIPTSAQHVWLETKVMALNGKPVGAQYLPSYLSLGSWYSPSQCYLQLQPPS
+                     HPLQVGEEAYFSVKSTCPCNFTLYYEVAARGNIVLSGQQPAHTTQQRSKRAAPALEKP
+                     IRLTHLSETEPPPAPEAEVDVCVTSLHLAVTPSMVPLGRLLVFYVRENGEGVADSLQF
+                     AVETFFENQVSVTYSANETQPGEVVDLRIRAARGSCVCVAAVDKSVYLLRSGFRLTPA
+                     QVFQELEDYDVSDSFGVSREDGPFWWAGLTAQRRRRSSVFPWPWGITKDSGFAFTETG
+                     LVVMTDRVSLNHRQDGGLYTDEAVPAFQPHTGSLVAVAPSRHPPRTEKRKRTFFPETW
+                     IWHCLNISDPSGEGTLSVKVPDSITSWVGEAVALSTSQGLGIAEPSLLKTFKPFFVDF
+                     MLPALIIRGEQVKIPLSVYNYMGTCAEVYMKLSVPKGIQFVGHPGKRHVTKKMCVAPG
+                     EAEPIWVVLSFSDLGLNNITAKALAYGDTNCCRDGRSSKHPEENHADRRVPIGVDHVR
+                     RSVMVEAEGVPRAYTYSAFFCPSERVHISTPNKYEFQYVQRPLRLTRFDVAVRAHNDA
+                     RVALSSGPQDTAGMIEIVLGGHQNTRSWISTSKMGEPVASAHTAKILSWDEFRTFWIS
+                     WRGGLIQVGHGPEPSNESVIVAWTLPRPPEVQFIGFSTGWGSMGEFRIWRKMEVDESY
+                     SEAFTLGVPHGAIPGSERATASIIGDVMGPTLNHLNNLLRLPFGCGEQNMIHFAPNVF
+                     VLKYLQKTQQLSPEVERETTDYLVQGYQRQLTYKRQDGSYSAFGERDASGSMWLTAFV
+                     LKSFAQARSFIFVDPRELAAAKSWIIQQQQADGSFLAVGRVLNKDIQGGIHGTVPLTA
+                     YVVVALLETGTASEEERGSTDKARHFLESAAPLAMDPYSCALTTYALTLLRSPAAPEA
+                     LRKLRSLAIMRDGVTHWSLSNSWDVDKGTFLSFSDRVSQSVVSAEVEMTAYALLTYTL
+                     LGDVAAALPVVKWLSQQRNALGGFSSTQDTCVALQALAEYAILSYAGGINLTVSLAST
+                     NLDYQETFELHRTNQKVLQTAAIPSLPTGLFVSAKGDGCCLMQIDVTYNVPDPVAKPA
+                     FQLLVSLQEPEAQGRPPPMPASAAEGSRGDWPPADDDDPAADQHHQEYKVMLEVCTRW
+                     LHAGSSNMAVLEVPLLSGFRADIESLEQLLLDKHMGMKRYEVAGRRVLFYFDEIPSRC
+                     LTCVRFRALRECVVGRTSALPVSVYDYYEPAFEATRFYNVSTHSPLARELCAGPACNE
+                     VERAPARGPGWFPGESGPAVAPEEGAAIARCGCDHDCGAQGNPVCGSDGVVYASACRL
+                     REAACRQAAPLEPAPPSCCALEQRLPASSSSTYGDDLASVAPGPLQQDVKLNGAGLEV
+                     EDSDPEPEGEAEDRVTAGPRPPVSSGNLESSTQSASPFHRWGQTPAPQRHSGRVVGAH
+                     RPGLLSPVFVYSPAFQSGGEEGLWMSNTCTLR"
+ORIGIN
+        1 gccccagctt ggccgggcgc ggagcggggc gcatggcgcc gggcgcactg cgcgggggct
+       61 gcgaacaaag ggcccccggc ggcggcgcga ggacggccgc gctcggaccc tggccctggc
+      121 ccagccctgg cccggccccc tccccaggcg cggcgccccc caggagccga aaaatgagcg
+      181 gcgccctgct ctggccgttg ctcccgctcc tgctcctgct gctgtcggcg cgggacggcg
+      241 tgcgcgccgc gcagcctcag gccccgggtt acttgattgc agctccctct gtttttcgcg
+      301 cgggcgtgga ggaagtcatc agcgtgacca tctttaactc tccaagggaa gtcacggtcc
+      361 aggctcagct ggtggcccag ggtgagccgg tggtgcagag ccagggagcc atcctggata
+      421 aagggacaat caaactcaag gtgcccacgg gcctccgggg ccaagcgctt ctgaaagtgt
+      481 ggggccgcgg ctggcaggcg gaggaggggc ccctctttca caaccagacc tcggtgaccg
+      541 tggacggccg gggcgcttct gtattcatcc agacggacaa gcctgtgtac agaccccagc
+      601 accgagtgct cataagcatc ttcaccgtct ctccaaatct gaggcctgtc aacgagaagc
+      661 tggaagccta catcctggac ccccgaggct ctcggatgat agagtggaga cacttaaagc
+      721 cgttctgctg cggcatcacc aacatgagct tccccttgtc cgaccagcct gtgttgggag
+      781 aatggttcat ttttgttgaa atgcaaggcc acgcgtacaa caagtctttt gaagttcaga
+      841 agtatgtgtt gcccaagttt gagcttctga ttgacccgcc ccggtatatc caagacctgg
+      901 acgcctgtga gacaggcact gtgcgggcca ggtatacctt tgggaaacct gtggctggtg
+      961 ccttaatgat caacatgact gttaatggtg tagggtacta cagccacgag gtgggacgcc
+     1021 ctgtcctcag aacaaccaag atcctcggct cccgggactt cgacatctgc gtgagggaca
+     1081 tgatcccagc ggacgtccct gagcacttcc ggggcagggt cagcatctgg gccatggtga
+     1141 ccagtgtgga cgggagccag caggtcgcgt tcgatgactc cacccccgtg cagaggcagc
+     1201 tggtggacat ccggtactcc aaggacacga ggaagcagtt caagccgggc ctggcctacg
+     1261 tggggaaggt ggagctatcc taccccgatg gcagcccagc tgagggggtg acggtccaga
+     1321 ttaaggcaga gctgacacca aaggataaca tctacaccag tgaagttgtg tcccagcgtg
+     1381 gactagtggg gtttgaaatc ccctccatcc ccacgtcagc ccagcacgtg tggctggaga
+     1441 ccaaggtgat ggcactgaac gggaagcctg tgggggctca gtacctgccc agctacctct
+     1501 ccctcggcag ctggtactcc cccagccagt gctacctgca gctgcagcca ccctcccacc
+     1561 cactgcaggt tggggaagaa gcctattttt ctgtgaagtc cacatgtccc tgcaacttta
+     1621 ccctgtacta cgaggtggct gcacggggca atattgtgct atcgggccag cagcctgccc
+     1681 acaccaccca gcagcgaagc aagcgggcgg cccctgccct ggagaaaccg attcgtttaa
+     1741 cacacctttc tgagacagag cccccaccag ccccagaagc tgaggtcgac gtgtgtgtga
+     1801 cctctcttca tctggccgtg acccccagca tggtccccct tggtcgcctg ctggtcttct
+     1861 acgtcaggga gaatggagaa ggggtcgccg acagccttca gtttgcagtc gagaccttct
+     1921 tcgaaaacca ggtttcagtg acgtattcag caaatgagac ccaacctggg gaggttgtcg
+     1981 acctgcggat cagggctgca aggggcagct gtgtgtgcgt cgccgcagtt gataagagtg
+     2041 tctacctgct caggtctggg ttccggctga ctcctgccca ggttttccag gaactggaag
+     2101 attatgatgt ttctgattcc tttggcgtgt ccagggagga tggtcctttt tggtgggctg
+     2161 ggctgacggc acaacgacgc cggcgctcct ctgtcttccc gtggccttgg ggcatcacca
+     2221 aggactctgg gtttgccttc accgaaacgg gactggtggt gatgaccgac cgagtgagcc
+     2281 tgaaccaccg gcaggacggt ggcctctaca ccgatgaggc tgtccccgct ttccagcccc
+     2341 acacagggag cctggtggca gtggctcctt ccaggcaccc ccccagaaca gagaagagaa
+     2401 aaaggacttt cttccccgaa acatggattt ggcattgtct caacatcagt gacccatctg
+     2461 gtgaggggac actcagtgtg aaggtcccgg actccatcac cagctgggtg ggtgaggccg
+     2521 tggccctgtc cacctctcag ggcttaggca tcgccgagcc ctccctgctg aagaccttca
+     2581 agcccttctt cgtggacttc atgctccccg ctctcatcat ccgtggggag caggtcaaga
+     2641 tcccgctcag tgtctacaac tacatgggca cctgcgctga ggtgtacatg aagctctcgg
+     2701 ttcccaaggg catccagttt gttgggcatc ctggcaaacg ccatgtgacc aagaagatgt
+     2761 gtgtggcccc cggggaggct gagcccatct gggtcgttct gtccttcagc gacctgggac
+     2821 tcaacaacat cacggccaaa gcccttgctt acggagacac aaattgctgc cgggatggga
+     2881 ggtccagcaa acaccctgag gagaatcacg ccgacaggag ggtccccatc ggggtggatc
+     2941 acgtcaggcg cagtgtgatg gttgaggcgg aaggagtccc ccgggcgtac acctacagcg
+     3001 cattcttctg tcccagtgag agagtccaca tctccacccc caacaagtat gagttccagt
+     3061 atgtgcagcg gccactgcgc ctcacccgct ttgatgtggc tgtgcgagct cacaatgatg
+     3121 cccgtgtggc cttgtcttct gggccccagg acacagcagg catgatcgag atcgtcctgg
+     3181 gggggcatca gaacaccagg tcatggatct ccaccagcaa gatgggagag cccgtggcca
+     3241 gtgcacacac ggccaagatc ctctcctggg atgaattcag aacattctgg atcagctggc
+     3301 gtggtggcct tatccaggtt ggccatggtc cagagccatc caatgagtct gtcattgtgg
+     3361 cctggaccct cccgaggcca ccagaggtcc agttcattgg cttttccacc ggctggggct
+     3421 ccatgggtga attccgaatc tggaggaaga tggaggtgga cgagagctac agcgaggcct
+     3481 tcaccctggg ggtcccacac ggcgccatcc ctgggtctga gcgagccacc gcctccatca
+     3541 tcggggacgt catggggcca accctgaacc acctcaacaa cctcctgcgg ctgccgtttg
+     3601 gctgtggaga gcagaacatg atccactttg cacccaacgt ctttgtcttg aagtatcttc
+     3661 agaaaaccca gcagctcagc cctgaggtgg agagagagac caccgactac ctagtacaag
+     3721 gctaccagcg ccagctgacc tacaagcgcc aggatggctc ctacagcgcg tttggggagc
+     3781 gggacgcatc ggggagcatg tggctcacag cctttgtcct gaagtccttc gcacaggctc
+     3841 gcagctttat cttcgtggac ccccgggagc tggctgccgc caagagctgg atcatccagc
+     3901 agcagcaggc cgatggctcc ttcctggccg tgggcagggt cctgaacaag gacatccagg
+     3961 gtgggatcca cggcactgtc ccgctgacag cctacgtggt ggttgctctc ctggaaacag
+     4021 gcacagcctc agaggaggag agaggctcca ctgacaaagc gaggcacttc ctggagtctg
+     4081 ctgcgcccct ggccatggac ccttatagct gtgccctgac tacctacgcg ctgaccctgc
+     4141 tccgcagccc ggcagcccct gaggcactgc gcaagctccg tagcctggcc atcatgcgag
+     4201 atggggtcac ccactggagc ctgtcaaatt cctgggacgt ggacaagggc acattcttga
+     4261 gcttcagtga cagggtctct cagtcagtgg tctcggccga ggtggaaatg acagcctacg
+     4321 cccttctgac ctacactctg ctgggtgacg tggctgccgc cctgcctgtg gtgaagtggc
+     4381 tgtcccagca gcgaaatgca cttgggggct tctcctccac tcaggacacc tgcgtggctc
+     4441 tgcaggcctt ggctgaatat gccatcttgt cctatgctgg aggcatcaac ctcactgtct
+     4501 ccctggcctc caccaacctg gactaccagg aaaccttcga gctgcacagg accaaccaga
+     4561 aggttctgca gacagcagcg atccccagcc tccccacggg gctgtttgtg agtgccaagg
+     4621 gggacggctg ctgcctgatg cagattgatg tcacctacaa tgtgcctgac ccggtggcca
+     4681 agccagcttt ccagctgctc gtaagcctcc aggagcctga ggcccaggga cgcccgcccc
+     4741 ccatgcctgc ctccgcagct gagggttccc gaggagactg gcccccagct gacgatgatg
+     4801 acccagcggc cgatcagcat caccaggaat acaaggtgat gctggaggtg tgcaccaggt
+     4861 ggctgcatgc agggtcttcc aatatggctg tcctggaggt gcccctgctg tcaggcttcc
+     4921 gggcagacat cgagagcctg gagcagctgc tccttgacaa gcacatgggg atgaagaggt
+     4981 atgaagtggc tggacgccga gtgctcttct actttgatga gatccccagc cggtgcctga
+     5041 cgtgcgtgcg gttccgtgct ctccgggagt gcgtggtggg caggacgtcg gcgctgccag
+     5101 tctccgtgta cgactactac gaacccgcct tcgaggccac tcgcttctac aacgtcagca
+     5161 cccacagccc actcgcccgg gaactgtgcg ccggacccgc gtgcaacgaa gtggagcgcg
+     5221 cccctgcccg gggcccgggc tggttccccg gcgagtcggg ccctgccgtg gcccctgagg
+     5281 agggggcggc gatcgcgcga tgcggctgcg accacgactg cggcgcccag gggaacccgg
+     5341 tgtgcggctc cgacggggtg gtctacgcca gcgcctgccg cctgcgggag gccgcctgcc
+     5401 gccaggccgc gcccctggag cccgcgcctc ccagctgctg cgccctcgag cagcggctgc
+     5461 cggcctcgtc gtcctccacc tacggggatg acctggcttc tgtggccccg gggcctttac
+     5521 agcaggacgt gaagctgaat ggagccggcc ttgaggtgga ggactcagac cctgagcctg
+     5581 aaggggaggc ggaggacagg gtcacagccg ggcctcggcc tcctgtgagc agcgggaacc
+     5641 tggaaagcag cacccagagc gccagcccgt tccacagatg gggccagact ccggcccctc
+     5701 agagacatag tggccgggtg gtgggggccc acaggccagg gcttctgagc cctgtcttcg
+     5761 tctacagccc agcctttcag agtggtgggg aggagggttt atggatgtca aacacctgca
+     5821 ccttgagata atcctacaac cacatgcagt tgtgggaccg cagtttggtc ctggggacca
+     5881 ttcataccca cacacccagc ttgtgcctgt ggttaacatc tcagaaaact ctggtaaatg
+     5941 atcactccag gatattgaca agaatacacg ttactgatct tactcacaaa aaaaaa
+//

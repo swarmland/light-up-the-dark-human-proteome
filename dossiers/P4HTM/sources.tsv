@@ -1,0 +1,15 @@
+identity.json	https://rest.uniprot.org/uniprotkb/Q9NXG6.json
+model.json	https://alphafold.ebi.ac.uk/api/prediction/Q9NXG6
+domains.json	https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/uniprot/Q9NXG6/
+atlas.json	https://www.proteinatlas.org/ENSG00000178467.json
+partners.json	https://string-db.org/api/json/interaction_partners?identifiers=9606.ENSP00000341422&species=9606&limit=10&required_score=400
+canonical.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_808808.1&rettype=fasta&retmode=text
+studies.json	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=30940925,33334883,35908151,17726031&retmode=json
+long.fa	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_808807.2&rettype=fasta&retmode=text
+long.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_177938.2&rettype=gb&retmode=text
+structure.json	https://data.rcsb.org/rest/v1/core/entry/6TP5
+chain.json	https://data.rcsb.org/rest/v1/core/polymer_entity/6TP5/1
+short.gb	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_177939.3&rettype=gb&retmode=text
+calcium.json	https://data.rcsb.org/rest/v1/core/nonpolymer_entity/6TP5/9
+iron.json	https://data.rcsb.org/rest/v1/core/nonpolymer_entity/6TP5/6
+analogue.json	https://data.rcsb.org/rest/v1/core/nonpolymer_entity/6TP5/5

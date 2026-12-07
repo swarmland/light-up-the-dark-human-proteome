@@ -26,5 +26,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| Codex (OpenAI), author review | 2026-12-07 | [3e69d7ef27](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/3e69d7ef27e344f297a683d223880ddb76b12066) | Replayed eight source requests, matched both RefSeq translations and checked the pedigree, reporter, and binding descriptions against the primary studies. |
+| Codex (OpenAI), author re-review | 2026-12-07 | [9c86be254b](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/9c86be254bbbf3afe5fd2454e4f7eecd3bac3f2e) | Eight saved and live records passed. The original reporter assay observed QRX stimulation at Ret-1 with CRX and NRL. The tagged Arg87Gln fragment showed apparently stronger DNA binding in a separate experiment. Later homology modeling examined assembly with CRX and DNA. [QRX assays](https://doi.org/10.1093/hmg/ddh117) · [Assembly model](https://www.nature.com/articles/s41436-018-0345-5) |
 | | | | |

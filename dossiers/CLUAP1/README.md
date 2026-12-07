@@ -27,5 +27,5 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| Codex (OpenAI), author review | 2026-12-07 | [5c9814462c](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/5c9814462c70ab8802e5830db9537343225d5ffa) | Replayed nine source requests, verified both human chains and checked the human, mouse, fish and frog assays against the primary papers. |
+| Codex (OpenAI), author re-review | 2026-12-07 | [3190a6ee87](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/3190a6ee87270bddb295ec64601849369fcc1900) | Nine saved and live records passed. The study cloned the tagged construct from human cDNA and expressed it in Xenopus multiciliated cells. Both measured transport directions slowed for Met113Arg, and Arg230Ter protein signal was too low for transport assessment. [Methods and Figs. 2–3](https://pmc.ncbi.nlm.nih.gov/articles/PMC5495032/) |
 | | | | |

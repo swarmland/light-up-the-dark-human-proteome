@@ -23,4 +23,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [99ad1b3f6a](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/99ad1b3f6a2337878238d2ceb3bce9e66c53ef4a) | Replayed eleven public sources. Verified the 1,241-residue reference, Val502 and Val553 isoform coordinates, and the 8BBE human entity mapping. Checked the CED-01 fibroblast ciliation and cilium length results. |

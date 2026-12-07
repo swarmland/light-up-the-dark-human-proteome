@@ -4,14 +4,14 @@ This checkout combines the [first ten](FIRST-TEN-REVIEW.md), [second ten](SECOND
 
 | Dossier | Source revision | Dossier tree |
 | --- | --- | --- |
-| [WDR72](dossiers/WDR72/README.md) | [d5db5eb041](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/d5db5eb0416a64da7ed8d496631af9d45efcc418) | `4b7bd94859caf0785536175a61a1ca47d7a2e905` |
-| [TPRN](dossiers/TPRN/README.md) | [7cc128150f](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/7cc128150f746be6062d0e3ed34e6d6c50914df8) | `501889e17ae33bbe9c4ba39e09f18633e452a066` |
-| [TOMT](dossiers/TOMT/README.md) | [659d55e520](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/659d55e520ec660405321cad722452ef29b954b0) | `2bc17467a4f9fd072e4f7ea1bab0ad4638fdbed0` |
-| [IMPG2](dossiers/IMPG2/README.md) | [dcd9e196f1](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/dcd9e196f13b5f759ce32227fd92c22b4d51f0f2) | `e9e81bd385f10539af908eeacd37735141fa8f9c` |
-| [CYS1](dossiers/CYS1/README.md) | [b9a1015498](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/b9a1015498f726a748268b33cfe2d850d47e3626) | `f95fca321b25cc6d2186a51b0141cf7385edb8e8` |
-| [POC1B](dossiers/POC1B/README.md) | [64fbce4574](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/64fbce45746dbbd361652f18f044115dddac76fc) | `aa317db66af95210db19aea192b21668ab0b7146` |
-| [CCDC66](dossiers/CCDC66/README.md) | [4983748400](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/4983748400cf3283581fe6278825b1ebd7499ed9) | `4a8c5e3c0420061300ba5d83600b312dac83d1f7` |
-| [LCA5](dossiers/LCA5/README.md) | [4492904b60](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/4492904b6047665a246d19c247e0f2a2feb11155) | `ba20416d459a02c8d58e1a0a4ddf690866441953` |
+| [WDR72](dossiers/WDR72/README.md) | [4ad19af82e](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/4ad19af82e300f94730d77aae0e4899042e28102) | `3688fdc0ffbbe82bcb904494e1759c8140761b47` |
+| [TPRN](dossiers/TPRN/README.md) | [4ad19af82e](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/4ad19af82e300f94730d77aae0e4899042e28102) | `bebeeaa287bdcb6af96f39e89cdae32cc7adf9c9` |
+| [TOMT](dossiers/TOMT/README.md) | [3d1b76d32e](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/3d1b76d32eb16e3c446a9e57756ed40589709099) | `e58f702f701e755f6931932abafa9c5c7706e258` |
+| [IMPG2](dossiers/IMPG2/README.md) | [84950d89b0](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/84950d89b06aeeb16f2f9aec7925a2b48eb1486d) | `8513756cc6b30a7fd71eee9fd326dca2fb2c2b7f` |
+| [CYS1](dossiers/CYS1/README.md) | [84950d89b0](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/84950d89b06aeeb16f2f9aec7925a2b48eb1486d) | `c19aabe18a8226d8548b99f5a069343fd2655a0d` |
+| [POC1B](dossiers/POC1B/README.md) | [f5dd1acd74](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/f5dd1acd749781a6afff66406fa2766ea1d5cd51) | `95dd270c026fb1abeaac86ec345eeaabfb37318d` |
+| [CCDC66](dossiers/CCDC66/README.md) | [307544a4e5](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/307544a4e5019ea6bb8e68e69a36f933322f6402) | `768ce36e2e72052625f12dd74849b7285ea91028` |
+| [LCA5](dossiers/LCA5/README.md) | [84950d89b0](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/84950d89b06aeeb16f2f9aec7925a2b48eb1486d) | `6b4710332b5b5904d894c99fb8b8cc03f9d9840e` |
 | [MINAR2](dossiers/MINAR2/README.md) | [c974c9cc6a](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/c974c9cc6ac789419f1e7a1de649f91e101c33ad) | `4e1b279ce2653696cb967517774aee416775d11d` |
 | [CLUAP1](dossiers/CLUAP1/README.md) | [3190a6ee87](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/3190a6ee87270bddb295ec64601849369fcc1900) | `4d3e9de490e804bacc418da7e7aa560a2fb078e7` |
 

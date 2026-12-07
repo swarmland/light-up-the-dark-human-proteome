@@ -4,16 +4,16 @@ This checkout contains twenty distinct human UniProt accessions. The [first-ten 
 
 | Dossier | Source revision | Dossier tree |
 | --- | --- | --- |
-| [PCARE](dossiers/PCARE/README.md) | [942815b67a](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/942815b67a736dc82acdbfbd26ae81ad2ec3c53c) | `6cd5c2af3402135bf05610f76c086be2016aac47` |
-| [PRCD](dossiers/PRCD/README.md) | [2e1a4eb4cc](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/2e1a4eb4ccbc967bc3342630ee12f2e2ff250a1e) | `1b45a851a3cc84541e1b69955a2beb9e1e079d99` |
-| [BAIAP2L2](dossiers/BAIAP2L2/README.md) | [d257a875c2](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/d257a875c2bf9146c8cf83007b9f333d3127d1ff) | `c486c825faf2632b6920088826b1cee0d380d577` |
-| [GRIFIN](dossiers/GRIFIN/README.md) | [45ba3ad03c](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/45ba3ad03c41dc09327cf879a53b9cea205331a1) | `59efda92ffa5a4bfa34c58e449a5a6317796d8c0` |
-| [FAM161A](dossiers/FAM161A/README.md) | [2fc4fb7e67](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/2fc4fb7e6703361384e4514987252b7e77aca173) | `e1c5b4a0c3add699111e469dc3a1ebeac9322962` |
-| [EYS](dossiers/EYS/README.md) | [2f68fe9018](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/2f68fe901858021682c0d6b9f442bd847f5a6596) | `7bed7d634579f7ee91f68be517e4bfd783afbaf9` |
-| [STRC](dossiers/STRC/README.md) | [aeec7a51cc](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/aeec7a51cc993fd91b97f284621f5b4d03bf2fa1) | `0357302610729753a5aaab11363394aee66f0ab7` |
-| [CNFN](dossiers/CNFN/README.md) | [018da2487c](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/018da2487ce848b262e89074f4e0759fef07dade) | `1055e0809f6fec118ef3c07980797d741c7dc5e2` |
-| [UPK3B](dossiers/UPK3B/README.md) | [dac6a90c52](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/dac6a90c5232fee2af39cf492b5ec8c810464745) | `cc0d1a1ae1536c7d04f664b05a11b4e35e5679ee` |
-| [NYX](dossiers/NYX/README.md) | [7fefe54f58](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/7fefe54f5895c547ad0edd0291f691132b74d1eb) | `2dbc8cf22ee0c68843cadcab32d745bf2eacc486` |
+| [PCARE](dossiers/PCARE/README.md) | [f5dd1acd74](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/f5dd1acd749781a6afff66406fa2766ea1d5cd51) | `b2b9c4f585c0fc27df0aa0d19a9fd4b09fc31c0f` |
+| [PRCD](dossiers/PRCD/README.md) | [f5dd1acd74](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/f5dd1acd749781a6afff66406fa2766ea1d5cd51) | `4ec2e9f5abedac1dfb7e3b381fe0d66ac2fa273b` |
+| [BAIAP2L2](dossiers/BAIAP2L2/README.md) | [307544a4e5](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/307544a4e5019ea6bb8e68e69a36f933322f6402) | `7ae337c2a065864eb6d43248e11cd5dcc40ac414` |
+| [GRIFIN](dossiers/GRIFIN/README.md) | [84950d89b0](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/84950d89b06aeeb16f2f9aec7925a2b48eb1486d) | `366f7e640affcfa4efbb4fdf1aca03c293344d4e` |
+| [FAM161A](dossiers/FAM161A/README.md) | [84950d89b0](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/84950d89b06aeeb16f2f9aec7925a2b48eb1486d) | `e4395ffeadb49684326158cb325d81211dc667e1` |
+| [EYS](dossiers/EYS/README.md) | [84950d89b0](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/84950d89b06aeeb16f2f9aec7925a2b48eb1486d) | `19645ecb5ae931bbcd960e926f24d0bed89105a2` |
+| [STRC](dossiers/STRC/README.md) | [4ad19af82e](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/4ad19af82e300f94730d77aae0e4899042e28102) | `d96fbd7e9d5e0f7b5c4ffdf204c00f4a89f5d09d` |
+| [CNFN](dossiers/CNFN/README.md) | [307544a4e5](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/307544a4e5019ea6bb8e68e69a36f933322f6402) | `4f9fcb7af858aceb4c99bdf58d4b373a38772d36` |
+| [UPK3B](dossiers/UPK3B/README.md) | [4ad19af82e](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/4ad19af82e300f94730d77aae0e4899042e28102) | `120af23c0f260bd465a1c5ae5b0bd6a78af12e2a` |
+| [NYX](dossiers/NYX/README.md) | [f5dd1acd74](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/f5dd1acd749781a6afff66406fa2766ea1d5cd51) | `c998184f8919f154c14cf9a51307928e9cddb329` |
 
 The rows pin the submitted heads of PRs #12–#21. Independent scientific review remains open for all ten additions. Author checks and branch CI are recorded on their Swarmland ideas. To review a dossier, repeat the commands in its README, check each experimental claim against its primary study and record the findings with the revision examined.
 

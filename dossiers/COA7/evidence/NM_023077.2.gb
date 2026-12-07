@@ -1,0 +1,184 @@
+LOCUS       NM_023077               2114 bp    mRNA    linear   PRI 21-OCT-2018
+DEFINITION  Homo sapiens cytochrome c oxidase assembly factor 7 (putative)
+            (COA7), mRNA.
+ACCESSION   NM_023077
+VERSION     NM_023077.2
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (bases 1 to 2114)
+  AUTHORS   Martinez Lyons A, Ardissone A, Reyes A, Robinson AJ, Moroni I,
+            Ghezzi D, Fernandez-Vizarra E and Zeviani M.
+  TITLE     COA7 (C1orf163/RESA1) mutations associated with mitochondrial
+            leukoencephalopathy and cytochrome c oxidase deficiency
+  JOURNAL   J. Med. Genet. 53 (12), 846-849 (2016)
+   PUBMED   27683825
+  REMARK    GeneRIF: The first patient carrying pathogenic mutations of COA7,
+            causative of isolated COX deficiency and progressive neurological
+            impairment is reported. It is also shown that COA7 is a soluble
+            protein localized to the matrix, rather than in the intermembrane
+            space as previously suggested.
+REFERENCE   2  (bases 1 to 2114)
+  AUTHORS   Kozjak-Pavlovic V, Prell F, Thiede B, Gotz M, Wosiek D, Ott C and
+            Rudel T.
+  TITLE     C1orf163/RESA1 is a novel mitochondrial intermembrane space protein
+            connected to respiratory chain assembly
+  JOURNAL   J. Mol. Biol. 426 (4), 908-920 (2014)
+   PUBMED   24333015
+  REMARK    GeneRIF: C1orf163 is a novel factor important for the assembly of
+            respiratory chain complexes in human mitochondria.
+COMMENT     VALIDATED REFSEQ: This record has undergone validation or
+            preliminary review. The reference sequence was derived from
+            AK022501.1, BC015313.1 and AC099784.2.
+
+            [WARNING] On Nov 22, 2018 this sequence was replaced by
+            NM_023077.3.
+
+            On Dec 30, 2009 this sequence version replaced NM_023077.1.
+
+            Sequence Note: This RefSeq record was created from transcript and
+            genomic sequence data to make the sequence consistent with the
+            reference genome assembly. The genomic coordinates used for the
+            transcript record were based on transcript alignments.
+
+            ##Evidence-Data-START##
+            Transcript exon combination :: AK022501.1, SRR1660807.23143.1
+                                           [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA1965299, SAMEA1966682
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+PRIMARY     REFSEQ_SPAN         PRIMARY_IDENTIFIER PRIMARY_SPAN        COMP
+            1-268               AK022501.1         1-268
+            269-695             BC015313.1         235-661
+            696-2114            AC099784.2         135750-137168
+FEATURES             Location/Qualifiers
+     source          1..2114
+                     /organism="Homo sapiens"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:9606"
+                     /chromosome="1"
+                     /map="1p32.3"
+     gene            1..2114
+                     /gene="COA7"
+                     /gene_synonym="C1orf163; RESA1; SELRC1"
+                     /note="cytochrome c oxidase assembly factor 7 (putative)"
+                     /db_xref="GeneID:65260"
+                     /db_xref="HGNC:HGNC:25716"
+                     /db_xref="MIM:615623"
+     exon            1..146
+                     /gene="COA7"
+                     /gene_synonym="C1orf163; RESA1; SELRC1"
+                     /inference="alignment:Splign:2.1.0"
+     CDS             41..736
+                     /gene="COA7"
+                     /gene_synonym="C1orf163; RESA1; SELRC1"
+                     /note="hcp beta-lactamase-like protein C1orf163; sel1
+                     repeat-containing protein 1; beta-lactamase hcp-like
+                     protein; Sel1 repeat containing 1; respiratory chain
+                     assembly 1; respiratory chain assembly factor 1;
+                     epididymis secretory sperm binding protein"
+                     /codon_start=1
+                     /product="cytochrome c oxidase assembly factor 7"
+                     /protein_id="NP_075565.2"
+                     /db_xref="CCDS:CCDS570.1"
+                     /db_xref="GeneID:65260"
+                     /db_xref="HGNC:HGNC:25716"
+                     /db_xref="MIM:615623"
+                     /translation="MAGMVDFQDEEQVKSFLENMEVECNYHCYHEKDPDGCYRLVDYL
+                     EGIRKNFDEAAKVLKFNCEENQHSDSCYKLGAYYVTGKGGLTQDLKAAARCFLMACEK
+                     PGKKSIAACHNVGLLAHDGQVNEDGQPDLGKARDYYTRACDGGYTSSCFNLSAMFLQG
+                     APGFPKDMDLACKYSMKACDLGHIWACANASRMYKLGDGVDKDEAKAEVLKNRAQQLH
+                     KEQQKGVQPLTFG"
+     misc_feature    44..46
+                     /gene="COA7"
+                     /gene_synonym="C1orf163; RESA1; SELRC1"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="N-acetylalanine. {ECO:0000244|PubMed:19413330};
+                     propagated from UniProtKB/Swiss-Prot (Q96BR5.2); other
+                     site"
+     misc_feature    140..238
+                     /gene="COA7"
+                     /gene_synonym="C1orf163; RESA1; SELRC1"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q96BR5.2);
+                     Region: Sel1-like 1"
+     misc_feature    242..352
+                     /gene="COA7"
+                     /gene_synonym="C1orf163; RESA1; SELRC1"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q96BR5.2);
+                     Region: Sel1-like 2"
+     misc_feature    362..478
+                     /gene="COA7"
+                     /gene_synonym="C1orf163; RESA1; SELRC1"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q96BR5.2);
+                     Region: Sel1-like 3"
+     misc_feature    479..589
+                     /gene="COA7"
+                     /gene_synonym="C1orf163; RESA1; SELRC1"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q96BR5.2);
+                     Region: Sel1-like 4"
+     misc_feature    590..697
+                     /gene="COA7"
+                     /gene_synonym="C1orf163; RESA1; SELRC1"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q96BR5.2);
+                     Region: Sel1-like 5"
+     exon            147..287
+                     /gene="COA7"
+                     /gene_synonym="C1orf163; RESA1; SELRC1"
+                     /inference="alignment:Splign:2.1.0"
+     exon            288..2114
+                     /gene="COA7"
+                     /gene_synonym="C1orf163; RESA1; SELRC1"
+                     /inference="alignment:Splign:2.1.0"
+ORIGIN
+        1 tccgccggct cacgtgaccg tctttgggcc ggcgcgaacc atggccggca tggtggactt
+       61 ccaggatgag gagcaggtca agtccttttt ggagaacatg gaggtggagt gcaactacca
+      121 ctgctaccac gagaaggacc cggacggttg ctatcggctg gtggactatt tggaagggat
+      181 ccggaagaat tttgatgagg ctgccaaggt gttgaagttt aactgtgaag agaaccagca
+      241 cagtgatagc tgctacaaac tgggggccta ctatgtgact ggaaaaggtg gtctgaccca
+      301 ggacctgaaa gctgccgcca ggtgcttttt gatggcgtgt gagaagcctg gaaagaagtc
+      361 aatagcagca tgtcacaacg ttggcctcct ggcacatgat ggacaggtta atgaggatgg
+      421 ccagcctgac ttgggaaagg ccagggacta ctacacaagg gcctgtgatg gtggctatac
+      481 ttccagttgc ttcaacctca gtgccatgtt cctgcagggt gccccaggct ttcccaagga
+      541 catggacctg gcatgtaaat actccatgaa agcctgtgac ctgggtcata tctgggcctg
+      601 tgccaatgcc agtcgcatgt acaagctggg ggatggtgtt gataaggatg aggccaaggc
+      661 cgaggtgcta aaaaatcgag cccagcagct acacaaagaa cagcagaaag gtgtccaacc
+      721 cttaacattt gggtaatgtg gtccaccctc cctcccaggc aacaaactgc ttgaggctgg
+      781 cagctcctgt ttctgaagac tgatgcagcc cttgaaggtc aacctgctgg agcaaaaaaa
+      841 cttgggactt gaatttgtag ctccatttac atggatccat tgccccagct actggagtat
+      901 agcctacaat gtttatttca gtcaatattc ctttatctgg gtgttctgta caatgtttat
+      961 tacagtcaat attccttcat ctggatgttc tgtgaagata gccatgttta tgggggtctt
+     1021 agttttcaaa ctctggcaac tctgtgaaaa ataggagcaa actagagagc cctggagatt
+     1081 ggtagtaggg aagggaggat agcaggaagt ttgaaaaatt agcagccccg gggcctaaag
+     1141 gaatcagctg tcatcatttt catcattatt attttggtta ggatggcttg aaaatcagaa
+     1201 cgtatcttgg tttacgtaat tgaggtctta aagaactaag aacagttaaa tagtcacaac
+     1261 taccaccctc tgacttacat aatcattggt gtgggcttcg ttttgccttt agagtcacat
+     1321 ctttcagtaa attcacagag atcaagaggg acgtgcaaca tacagcttaa aggctgttat
+     1381 gcttcagggt tgctgaagaa gatgaaacat cagcctgcca tcgtctagaa gagacattgg
+     1441 cagttaaaaa ttagcacctc cagtgtagtc gcctggcact gcccatcatg ctgagggagc
+     1501 agattcttcc caaggcagct tcagctagga gtttgtaagc aaggactttg tgacacattt
+     1561 gtcccctgga actgagcctt tttaactgtc cctgtgaatg aacaattttg agtgacctac
+     1621 ggtttgtgtt aattagtgtt ctttccagat tccaggtacc gtagagagta tgttctttgt
+     1681 ggtggttgtg ccttttaaga acatttgtgg ccgggcacgg tggctcacgc ctgtaacccc
+     1741 agcactttgg gtggccaagg cgggtggatc acgagatcag gagatcatga ccatcctggc
+     1801 taacacgggg aaaccccatc tctactaaaa aatacaaaaa attagccggg cgtggtggca
+     1861 ggcgcctgta gtcccagcta ctggggaggc tgaggcagga gaattgcttg aacccgggag
+     1921 gcggagcttg cagtgagctg agattgcgcc actgccctcc agcctgggcg atagagtgag
+     1981 actccgtctc aaaaaaaaaa aaaaatttgc tttttctgtt gtctccccag cttgtcacca
+     2041 gggggcgagc ttgccatttc cctgctggta acaataccat tctgtcacca tctactgttt
+     2101 taggcttccg tttt
+//

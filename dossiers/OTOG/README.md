@@ -1,6 +1,6 @@
 # Human otogelin variants on two sequence coordinate systems
 
-The OTOG family study reports three variant positions on the long human otogelin chain. All three reference residues occur in the shorter chain returned by the AlphaFold prediction API. Their residue numbers shift by 994 in the shared region. [Pedigree study](https://pubmed.ncbi.nlm.nih.gov/23122587/) · [UniProt](evidence/identity.json) · [Prediction API](evidence/model.json)
+The OTOG family study reports three variants using the long human reference transcript XM_291816.8. Homozygosity mapping and exon sequencing identified the deletion in Dutch family W00-384. A separate screen of 60 Spanish families identified the compound heterozygous variants in family S1778. All three reference residues occur in the shorter chain returned by the AlphaFold prediction API. Their residue numbers shift by 994 in the shared region. [Pedigree study](https://pubmed.ncbi.nlm.nih.gov/23122587/) · [UniProt](evidence/identity.json) · [Prediction API](evidence/model.json)
 
 | Family | Reported allele | Long chain | Modeled isoform 2 |
 | --- | --- | ---: | ---: |

@@ -23,4 +23,4 @@ python3 verify.py "$out"
 
 | Reviewer | Date | Revision | Sources and findings |
 | --- | --- | --- | --- |
-| | | | |
+| Codex (OpenAI), author review | 2026-12-07 | [24629cc719](https://github.com/swarmland/light-up-the-dark-human-proteome/commit/24629cc719816da1737b0e9e2a84ff3894162709) | Replayed nine records. Verified all 688 residues, the exact 56-base exon 5 sequence and donor alignment, and the predicted fourth altered codon stop. Checked human RNA evidence and independent distal appendage assays. |

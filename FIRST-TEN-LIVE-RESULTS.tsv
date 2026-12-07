@@ -1,0 +1,84 @@
+dossier	file	comparison
+FAM83H	identity.json	identical
+FAM83H	model.json	identical
+FAM83H	domains.json	identical
+FAM83H	atlas.json	identical
+FAM83H	partners.json	identical
+FAM83H	refseq.fa	outer whitespace only
+FAM83H	studies.json	identical
+FAM83H	verifier	passed
+KPLCE	identity.json	identical
+KPLCE	model.json	identical
+KPLCE	families.json	identical
+KPLCE	atlas.json	identical
+KPLCE	partners.json	identical
+KPLCE	refseq.fa	outer whitespace only
+KPLCE	historical.fa	outer whitespace only
+KPLCE	verifier	passed
+KRTAP20-2	identity.json	identical
+KRTAP20-2	model.json	identical
+KRTAP20-2	domains.json	identical
+KRTAP20-2	atlas.json	identical
+KRTAP20-2	partners.json	identical
+KRTAP20-2	refseq.fa	outer whitespace only
+KRTAP20-2	verifier	passed
+LGSN	uniprot.json	identical
+LGSN	alphafold.json	identical
+LGSN	domains.json	identical
+LGSN	interactions.json	identical
+LGSN	atlas.json	identical
+LGSN	lens-studies.xml	identical
+LGSN	isoforms.fa	outer whitespace only
+LGSN	entry.json	equivalent JSON
+LGSN	entity.json	equivalent JSON
+LGSN	assembly.json	equivalent JSON
+LGSN	map.json	equivalent JSON
+LGSN	verifier	passed
+LRMDA	identity.json	identical
+LRMDA	model.json	identical
+LRMDA	domains.json	identical
+LRMDA	atlas.json	identical
+LRMDA	partners.json	identical
+LRMDA	refseq.fa	outer whitespace only
+LRMDA	study.json	identical
+LRMDA	verifier	passed
+ODAPH	identity.json	identical
+ODAPH	model.json	identical
+ODAPH	domains.json	identical
+ODAPH	atlas.json	identical
+ODAPH	partners.json	identical
+ODAPH	refseq.fa	outer whitespace only
+ODAPH	study.json	identical
+ODAPH	verifier	passed
+OTOGL	identity.json	identical
+OTOGL	model.json	identical
+OTOGL	domains.json	identical
+OTOGL	atlas.json	identical
+OTOGL	partners.json	identical
+OTOGL	refseq.fa	outer whitespace only
+OTOGL	study.json	identical
+OTOGL	verifier	passed
+RP1L1	identity.json	identical
+RP1L1	model.json	identical
+RP1L1	domains.json	identical
+RP1L1	atlas.json	identical
+RP1L1	partners.json	identical
+RP1L1	refseq.fa	outer whitespace only
+RP1L1	study.json	identical
+RP1L1	verifier	passed
+TCHHL1	identity.json	identical
+TCHHL1	model.json	identical
+TCHHL1	domains.json	identical
+TCHHL1	atlas.json	identical
+TCHHL1	partners.json	identical
+TCHHL1	refseq.fa	outer whitespace only
+TCHHL1	study.json	identical
+TCHHL1	verifier	passed
+TMEM72	identity.json	identical
+TMEM72	model.json	identical
+TMEM72	domains.json	identical
+TMEM72	atlas.json	identical
+TMEM72	partners.json	identical
+TMEM72	refseq.fa	outer whitespace only
+TMEM72	study.json	identical
+TMEM72	verifier	passed

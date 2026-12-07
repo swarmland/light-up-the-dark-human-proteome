@@ -1,0 +1,124 @@
+LOCUS       NM_152906               2329 bp    mRNA    linear   PRI 28-MAR-2016
+DEFINITION  Homo sapiens transport and golgi organization 2 homolog (TANGO2),
+            transcript variant 2, mRNA.
+ACCESSION   NM_152906
+VERSION     NM_152906.5
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (bases 1 to 2329)
+  AUTHORS   Collins JE, Wright CL, Edwards CA, Davis MP, Grinham JA, Cole CG,
+            Goward ME, Aguado B, Mallya M, Mokrab Y, Huckle EJ, Beare DM and
+            Dunham I.
+  TITLE     A genome annotation-driven approach to cloning the human ORFeome
+  JOURNAL   Genome Biol. 5 (10), R84 (2004)
+   PUBMED   15461802
+COMMENT     VALIDATED REFSEQ: This record has undergone validation or
+            preliminary review. The reference sequence was derived from
+            DC318353.1, DA176876.1, BC041339.1, AK297922.1 and AA969089.1.
+
+            [WARNING] On Apr 6, 2016 this sequence was replaced by NM_152906.6.
+
+            On Sep 25, 2013 this sequence version replaced NM_152906.4.
+
+            Transcript Variant: This variant (2) differs in the 5' UTR compared
+            to variant 1. Variants 1, 2 and 3 all encode isoform a.
+
+            ##Evidence-Data-START##
+            Transcript exon combination :: BC041339.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA1965299, SAMEA1966682
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+            COMPLETENESS: complete on the 3' end.
+PRIMARY     REFSEQ_SPAN         PRIMARY_IDENTIFIER PRIMARY_SPAN        COMP
+            1-5                 DC318353.1         1-5
+            6-39                DA176876.1         3-36
+            40-589              BC041339.1         3-552
+            590-597             AK297922.1         436-443
+            598-814             BC041339.1         561-777
+            815-820             AK297922.1         661-666
+            821-1745            BC041339.1         784-1708
+            1746-2279           BC041339.1         1710-2243
+            2280-2329           AA969089.1         1-50                c
+FEATURES             Location/Qualifiers
+     source          1..2329
+                     /organism="Homo sapiens"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:9606"
+                     /chromosome="22"
+                     /map="22q11.21"
+     gene            1..2329
+                     /gene="TANGO2"
+                     /gene_synonym="C22orf25; MECRCN"
+                     /note="transport and golgi organization 2 homolog"
+                     /db_xref="GeneID:128989"
+                     /db_xref="HGNC:HGNC:25439"
+                     /db_xref="MIM:616830"
+     misc_feature    101..103
+                     /gene="TANGO2"
+                     /gene_synonym="C22orf25; MECRCN"
+                     /note="upstream in-frame stop codon"
+     CDS             218..1048
+                     /gene="TANGO2"
+                     /gene_synonym="C22orf25; MECRCN"
+                     /note="isoform a is encoded by transcript variant 2;
+                     transport and Golgi organization protein 2 homolog"
+                     /codon_start=1
+                     /product="transport and Golgi organization protein 2
+                     homolog isoform a"
+                     /protein_id="NP_690870.3"
+                     /db_xref="CCDS:CCDS13772.1"
+                     /db_xref="GeneID:128989"
+                     /db_xref="HGNC:HGNC:25439"
+                     /db_xref="MIM:616830"
+                     /translation="MCIIFFKFDPRPVSKNAYRLILAANRDEFYSRPSKLADFWGNNN
+                     EILSGLDMEEGKEGGTWLGISTRGKLAALTNYLQPQLDWQARGRGELVTHFLTTDVDS
+                     LSYLKKVSMEGHLYNGFNLIAADLSTAKGDVICYYGNRGEPDPIVLTPGTYGLSNALL
+                     ETPWRKLCFGKQLFLEAVERSQALPKDVLIASLLDVLNNEEAQLPDPAIEDQGGEYVQ
+                     PMLSKYAAVCVRCPGYGTRTNTIILVDADGHVTFTERSMMDKDLSHWETRTYEFTLQS
+                     "
+ORIGIN
+        1 ggtactgggc tggctgcggt ggcgcgcggg cgcggcaccc ggaagtcggc ggcggtggcg
+       61 gaggcggtga gtgcgcggct ccggggctgg ccgactccgc tagtggcccg gccggcctgg
+      121 gctcgggggc tccgggctct gggctctggg tgcgcggacc gggccaggct gcttgaagac
+      181 ctcgcgacct gtgtcagcag agccgccctg caccaccatg tgcatcatct tctttaagtt
+      241 tgatcctcgc cctgtttcca aaaacgcgta caggctcatc ttggcagcca acagggatga
+      301 attctacagc cgaccctcca agttagctga cttctggggg aacaacaacg agatcctcag
+      361 tgggctggac atggaggaag gcaaggaagg aggcacatgg ctgggcatca gcacacgtgg
+      421 caagctggca gcactcacca actacctgca gccgcagctg gactggcagg cccgagggcg
+      481 aggtgaactt gtcacccact ttctgaccac tgacgtggac agcttgtcct acctgaagaa
+      541 ggtctctatg gagggccatc tgtacaatgg cttcaacctc atagcagccg acctgagcac
+      601 agcaaaggga gacgtcattt gctactatgg gaaccgaggg gagcctgatc ctatcgtttt
+      661 gacgccaggc acctacgggc tgagcaacgc gctgctggag actccctgga ggaagctgtg
+      721 ctttgggaag cagctcttcc tggaggctgt ggaacggagc caggcgctgc ccaaggatgt
+      781 gctcatcgcc agcctcctgg atgtgctcaa caatgaagag gcgcagctgc cagacccggc
+      841 catcgaggac cagggtgggg agtacgtgca gcccatgctg agcaagtacg cggctgtgtg
+      901 cgtgcgctgc cctggctacg gcaccagaac caacactatc atcctggtag atgcggacgg
+      961 ccacgtgacc ttcactgagc gtagcatgat ggacaaggac ctctcccact gggagaccag
+     1021 aacctatgag ttcacactgc agagctaacc ccacctctgg gcctggccag tgggctcctg
+     1081 gggggccctg ccttgagggg cactgtggac aggaaacctt cctttgccat actgcattgc
+     1141 actgcccgtg gcttggccag catcccccgg atcagggccc tgtggtttgc gtgttaccca
+     1201 tctgtgtccc catgcccagt tcagggtctg cctttatgcc agtgaggagc agcagagtct
+     1261 gatactaggt ctaggaccgg ccgaggtata ccatgaacat gtggatacac ctgagcccac
+     1321 tcttgcacat gtacacaggc actcacatgg cacacacata cactcctgcg tgtgcacaag
+     1381 cacacacatg caagccatat acatggacac cgacacaggc acatgtacgt gcacaggtgt
+     1441 gctacacatg tgcacacatg cacagttgca cagacacaca cacacaggtg cacacacacg
+     1501 atgccgaaca aggcagaagg gcgactctca cctctcatgt gcttctggcc agtaggtctt
+     1561 tgttctggtc caacgacagg agtaggcttg tatttaaaag cggcccctcc tctcctgtgg
+     1621 ccacagaaca caggcgtgct tggactcttg acaagcagac ctgctcctgc agaggagaca
+     1681 gccacatttg gaattgggca ccgagaagac ctgagaaaaa cccactctct cttttttttt
+     1741 tttttgagac ggagtcttgc tctgtcaccc aggctggagt gcagtggcac gatctcggct
+     1801 cactgcaacc tccgcctccc aagttcaagc aattctcctg ccccagcctc ctgattagct
+     1861 gggattacag gcgtgtgcca ccatgcccag ctaatttttg tgtttttagt agagacgggg
+     1921 tttcaccatg ttggtcaggc tggtcttgaa ctcctgacgt ggtgatccac ctgcctcggc
+     1981 ctcccaaagt gctgggatta caggcgtgag ccaccacgcc tggccgaaaa acccactctc
+     2041 ataacagaag tgcagactca ttgctagatt cagtgccctt gagtgtgcca gaggtcctct
+     2101 gtgtttgaga caatcctgtg tgtgccagga ggctccgtgt gcaccagggg ctctcagaat
+     2161 cccgcttacc cagctggaga ccatgcctct ggcagcccca tctcagccag ccctgctctc
+     2221 tccctcttcc ctccaggtga ggcaaacttc ataggaatct gtacctgaat gtgagctcct
+     2281 gataataaaa ctctgaggct ttggtgagcg caaaaaaaaa aaaaaaaaa
+//
